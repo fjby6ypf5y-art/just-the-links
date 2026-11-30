@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-11-30T16:04:00Z</updated>
+  <updated>2026-11-30T17:49:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>江戸時代の経路検索｜Edo-Era Journey Planner</title>
+    <link rel="alternate" type="text/html" href="https://maps.chizutodesign.com/edo-routing?lang=en"/>
+    <id>urn:sha256:cc69afa984cec2d976f6</id>
+    <summary type="text">街道と宿場をもとにした江戸時代の旅程。徒歩・馬・早駕籠・継飛脚での所要日数を計算します。</summary>
+    <content type="html">&lt;p&gt;街道と宿場をもとにした江戸時代の旅程。徒歩・馬・早駕籠・継飛脚での所要日数を計算します。&lt;/p&gt;&lt;p&gt;&lt;em&gt;chizutodesign&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-11-30T17:49:00Z</published>
+    <updated>2026-11-30T17:49:00Z</updated>
+  </entry>
   <entry>
     <title>Pro Life Death Penalty</title>
     <link rel="alternate" type="text/html" href="https://www.theatlantic.com/magazine/2027/01/pro-life-death-penalty/689406?gift=j9r7avb6p-KY8zdjhsiSZ6ssKVwmdIn7Nf5bTxKIAXc"/>
@@ -867,14 +876,5 @@
     <id>urn:sha256:cbc422ce1bda9a072383</id>
     <published>2026-11-10T16:41:00Z</published>
     <updated>2026-11-10T16:41:00Z</updated>
-  </entry>
-  <entry>
-    <title>What Are the Biggest Questions in Science Today? 100 Scientists Weigh In.</title>
-    <link rel="alternate" type="text/html" href="https://www.nytimes.com/2026/10/05/science/100-unanswered-questions-science.html?unlocked_article_code=1.PVE.RIgr.Fn-OD_5kkTE9"/>
-    <id>urn:sha256:2f14122c57732efa9d09</id>
-    <summary type="text">We asked 100 scientists about unsolved problems in their fields. They sent back provocations — on the origins of life, the possibilities for human progress and much more.</summary>
-    <content type="html">&lt;p&gt;We asked 100 scientists about unsolved problems in their fields. They sent back provocations — on the origins of life, the possibilities for human progress and much more.&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://en.wikipedia.org/wiki/Sabatier_principle&quot;&gt;en.wikipedia.org&lt;/a&gt;&lt;/p&gt;</content>
-    <published>2026-11-10T15:44:00Z</published>
-    <updated>2026-11-10T15:44:00Z</updated>
   </entry>
 </feed>
