@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-02T20:58:00Z</updated>
+  <updated>2026-12-02T21:42:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Krillion · the daily dive</title>
+    <link rel="alternate" type="text/html" href="https://krillion.io"/>
+    <id>urn:sha256:8efbc7c3db043f18974d</id>
+    <summary type="text">Seven prompts a day. Rare answers sink you deeper. How far down can you go?</summary>
+    <content type="html">&lt;p&gt;Seven prompts a day. Rare answers sink you deeper. How far down can you go?&lt;/p&gt;&lt;p&gt;&lt;em&gt;Krillion&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-02T21:42:00Z</published>
+    <updated>2026-12-02T21:42:00Z</updated>
+  </entry>
   <entry>
     <title>Manual Play: People-powered music discovery</title>
     <link rel="alternate" type="text/html" href="https://manualplay.com"/>
@@ -867,14 +876,5 @@
     <content type="html">&lt;p&gt;In an age of surveillance and hyper-connectivity, a secretive subculture still finds freedom in the open road.&lt;/p&gt;</content>
     <published>2026-11-12T19:58:00Z</published>
     <updated>2026-11-12T19:58:00Z</updated>
-  </entry>
-  <entry>
-    <title>Astro Spiral: The Greatest Car Stunt Was Also The World’s First Computer-Modeled Stunt</title>
-    <link rel="alternate" type="text/html" href="https://boldentrance.com/astro-spiral-the-greatest-car-stunt"/>
-    <id>urn:sha256:ca9b860400480e27125d</id>
-    <summary type="text">And it&#x27;s no surprise James Bond was behind the wheel The corkscrew car jump in The Man With The Golden Gun is the coolest car stunt in any movie series. Following Bond tradition, the car stunt was done</summary>
-    <content type="html">&lt;p&gt;And it&amp;#x27;s no surprise James Bond was behind the wheel The corkscrew car jump in The Man With The Golden Gun is the coolest car stunt in any movie series. Following Bond tradition, the car stunt was done&lt;/p&gt;&lt;p&gt;&lt;em&gt;Bold Entrance | Behind-the-Scenes of Hollywood&amp;#x27;s Biggest Franchises&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-12T18:48:00Z</published>
-    <updated>2026-11-12T18:48:00Z</updated>
   </entry>
 </feed>
