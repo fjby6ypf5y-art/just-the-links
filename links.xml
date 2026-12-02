@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-01T23:08:00Z</updated>
+  <updated>2026-12-01T23:55:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Pantone’s Color of the Year for 2027: ‘Aqua Splash’</title>
+    <link rel="alternate" type="text/html" href="https://www.nytimes.com/2026/12/01/style/pantone-2027-color-aqua-splash.html?unlocked_article_code=1.UlE.s4yX.A5S-kfmN_wah"/>
+    <id>urn:sha256:a27965661021bef1ef95</id>
+    <summary type="text">Dive into 2027.</summary>
+    <content type="html">&lt;p&gt;Dive into 2027.&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://en.wikipedia.org/wiki/Tiffany_Blue&quot;&gt;en.wikipedia.org&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-01T23:55:00Z</published>
+    <updated>2026-12-01T23:55:00Z</updated>
+  </entry>
   <entry>
     <title>UI style guides</title>
     <link rel="alternate" type="text/html" href="https://aresluna.org/ui-style-guides"/>
@@ -867,14 +876,5 @@
     <content type="html">&lt;p&gt;Follow &amp;lt;a href=&amp;quot;https://micro.blog/therealadam&amp;quot;&amp;gt;@therealadam on Micro.blog&amp;lt;/a&amp;gt;.&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://members.specialprojects.jp&quot;&gt;members.specialprojects.jp&lt;/a&gt;, &lt;a href=&quot;https://bookshop.org/book/9780593851029&quot;&gt;bookshop.org&lt;/a&gt;, &lt;a href=&quot;https://craigmod.com/essays/lets_fly&quot;&gt;craigmod.com&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-11-11T20:51:00Z</published>
     <updated>2026-11-11T20:51:00Z</updated>
-  </entry>
-  <entry>
-    <title>Scientists discover first new penguin species in more than 100 years</title>
-    <link rel="alternate" type="text/html" href="https://www.sciencedaily.com/releases/2026/09/260920222410.htm"/>
-    <id>urn:sha256:c8f50eb89609c8b9d004</id>
-    <summary type="text">Genetic evidence has revealed a previously unknown gentoo penguin species on the remote Kerguelen Islands and shown that gentoos actually consist of four distinct species. The discovery also highlights a growing threat, as warming oceans could leave several island populations with little suitable habitat by 2050.</summary>
-    <content type="html">&lt;p&gt;Genetic evidence has revealed a previously unknown gentoo penguin species on the remote Kerguelen Islands and shown that gentoos actually consist of four distinct species. The discovery also highlights a growing threat, as warming oceans could leave several island populations with little suitable habitat by 2050.&lt;/p&gt;&lt;p&gt;&lt;em&gt;ScienceDaily&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-11T20:04:00Z</published>
-    <updated>2026-11-11T20:04:00Z</updated>
   </entry>
 </feed>
