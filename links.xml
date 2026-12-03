@@ -2,9 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-03T19:40:00Z</updated>
+  <updated>2026-12-03T20:21:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Paper Trail</title>
+    <link rel="alternate" type="text/html" href="https://vimeo.com/1234190827"/>
+    <id>urn:sha256:d4993326cfdead7f1024</id>
+    <content type="html">&lt;p&gt;&lt;em&gt;Vimeo · don hertzfeldt&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.bitterfilms.com&quot;&gt;bitterfilms.com&lt;/a&gt;, &lt;a href=&quot;https://www.youtube.com/watch?v=4PUIxEWmsvI&quot;&gt;youtube.com&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-03T20:21:00Z</published>
+    <updated>2026-12-03T20:21:00Z</updated>
+  </entry>
   <entry>
     <title>See the sky you were born under</title>
     <link rel="alternate" type="text/html" href="https://swayanta.com"/>
@@ -868,13 +876,5 @@
     <content type="html">&lt;p&gt;A free, secure way to watch videos together on the web (no server needed).&lt;/p&gt;&lt;p&gt;&lt;em&gt;Aboard · Paul Ford&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-13T19:59:00Z</published>
     <updated>2026-11-13T19:59:00Z</updated>
-  </entry>
-  <entry>
-    <title>The Surma Boys of Afghanistan</title>
-    <link rel="alternate" type="text/html" href="https://www.danielmalikyar.com"/>
-    <id>urn:sha256:27cfcc6990c79225b504</id>
-    <content type="html">&lt;p&gt;&lt;em&gt;DANIEL MALIKYAR&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.instagram.com/p/DfnIOiCiC-d&quot;&gt;instagram.com&lt;/a&gt;, &lt;a href=&quot;https://danielmalikyar.shop/products/afghanistan-book&quot;&gt;danielmalikyar.shop&lt;/a&gt;, &lt;a href=&quot;https://www.youtube.com/watch?v=c5PnkdpFr9M&quot;&gt;youtube.com&lt;/a&gt;, &lt;a href=&quot;https://www.instagram.com/dmalikyar&quot;&gt;instagram.com&lt;/a&gt;&lt;/p&gt;</content>
-    <published>2026-11-13T18:54:00Z</published>
-    <updated>2026-11-13T18:54:00Z</updated>
   </entry>
 </feed>
