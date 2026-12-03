@@ -2,9 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-03T15:29:04Z</updated>
+  <updated>2026-12-03T17:16:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>90% of Americans wanted background checks. The Senate said no. Ireland solved a 35-year deadlock in under two years by taking politicians out of the equation.</title>
+    <link rel="alternate" type="text/html" href="https://thefulcrum.us/governance-legislation/citizen-assemblies"/>
+    <id>urn:sha256:1059dbff4a806f6893a6</id>
+    <summary type="text">In April 2013, four months after the Sandy Hook Elementary shooting killed twenty children, the US Senate voted on the Manchin-Toomey Act to expand background checks and to include gun-show and internet sales of firearms. Roughly nine in ten Americans, including a majority of gun owners, supported t...</summary>
+    <content type="html">&lt;p&gt;In April 2013, four months after the Sandy Hook Elementary shooting killed twenty children, the US Senate voted on the Manchin-Toomey Act to expand background checks and to include gun-show and internet sales of firearms. Roughly nine in ten Americans, including a majority of gun owners, supported t...&lt;/p&gt;&lt;p&gt;&lt;em&gt;The Fulcrum&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-03T17:16:00Z</published>
+    <updated>2026-12-03T17:16:00Z</updated>
+  </entry>
+  <entry>
+    <title>‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption</title>
+    <link rel="alternate" type="text/html" href="https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"/>
+    <id>urn:sha256:8f29d373edd0ab4108ea</id>
+    <summary type="text">Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries</summary>
+    <content type="html">&lt;p&gt;Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries&lt;/p&gt;&lt;p&gt;&lt;em&gt;the Guardian&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-03T16:22:00Z</published>
+    <updated>2026-12-03T16:22:00Z</updated>
+  </entry>
   <entry>
     <title>The rest is chat: how we became obsessed with watching people talk</title>
     <link rel="alternate" type="text/html" href="https://www.theguardian.com/news/2026/dec/01/the-rest-is-chat-how-we-became-obsessed-with-watching-people-talk"/>
@@ -858,23 +876,5 @@
     <content type="html">&lt;p&gt;It’s day four. Yesterday’s voting knocked out a few shows I was convinced would make it at least another round or two. And they almost did: The vote tallies were very, very close in a f…&lt;/p&gt;&lt;p&gt;&lt;em&gt;Literary Hub&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-13T17:04:00Z</published>
     <updated>2026-11-13T17:04:00Z</updated>
-  </entry>
-  <entry>
-    <title>Sicily and the Family Tree of Citrus</title>
-    <link rel="alternate" type="text/html" href="https://www.notesfromtheroad.com/europa/citrus-kingdom.html"/>
-    <id>urn:sha256:9e730643041fd35b880a</id>
-    <summary type="text">How a weirdo fruit from the far end of the known world made Palermo the capital of a citrus kingdom. Part I of The Citrus Kingdom.</summary>
-    <content type="html">&lt;p&gt;How a weirdo fruit from the far end of the known world made Palermo the capital of a citrus kingdom. Part I of The Citrus Kingdom.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Notes from the Road · Erik Gauger&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://notes-from-the-road-shop.fourthwall.com/products/the-citrus-of-sicily-hand-illustrated-poster&quot;&gt;notes-from-the-road-shop.fourthwall.com&lt;/a&gt;&lt;/p&gt;</content>
-    <published>2026-11-13T15:58:00Z</published>
-    <updated>2026-11-13T15:58:00Z</updated>
-  </entry>
-  <entry>
-    <title>The 100 Best Indie Rock Albums of All Time</title>
-    <link rel="alternate" type="text/html" href="https://pitchfork.com/story/the-100-best-indie-rock-albums-of-all-time"/>
-    <id>urn:sha256:c31433380008a6f889fc</id>
-    <summary type="text">We rank the genre’s greatest records in an attempt to define its sound and spirit.</summary>
-    <content type="html">&lt;p&gt;We rank the genre’s greatest records in an attempt to define its sound and spirit.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Pitchfork&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-13T15:14:00Z</published>
-    <updated>2026-11-13T15:14:00Z</updated>
   </entry>
 </feed>
