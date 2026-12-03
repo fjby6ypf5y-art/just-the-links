@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-03T17:16:00Z</updated>
+  <updated>2026-12-03T17:58:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Transcript: What Actually Changes People’s Minds About Politics</title>
+    <link rel="alternate" type="text/html" href="https://newrepublic.com/article/217115/transcript-actually-changes-people-minds-politics"/>
+    <id>urn:sha256:54d804b4a78b4967e5a2</id>
+    <summary type="text">Author Sarah Stein Lubrano says that communities and relationships shape our political views far more than op-eds and debates.</summary>
+    <content type="html">&lt;p&gt;Author Sarah Stein Lubrano says that communities and relationships shape our political views far more than op-eds and debates.&lt;/p&gt;&lt;p&gt;&lt;em&gt;The New Republic · Right Now With Perry Bacon&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-03T17:58:00Z</published>
+    <updated>2026-12-03T17:58:00Z</updated>
+  </entry>
   <entry>
     <title>90% of Americans wanted background checks. The Senate said no. Ireland solved a 35-year deadlock in under two years by taking politicians out of the equation.</title>
     <link rel="alternate" type="text/html" href="https://thefulcrum.us/governance-legislation/citizen-assemblies"/>
@@ -867,14 +876,5 @@
     <content type="html">&lt;p&gt;The first release ever to come out on Bad Boy Records was “Flava In Ya Ear,” the late Long Island rapper Craig Mack’s 1994 debut single. It’s a classic piece of ’90s New York rap expressionism, driven by a dusty boom-bap beat from the great producer Easy Mo Bee. It quickly became a huge crossover…&lt;/p&gt;</content>
     <published>2026-11-13T18:01:00Z</published>
     <updated>2026-11-13T18:01:00Z</updated>
-  </entry>
-  <entry>
-    <title>What is the Best Literary TV Adaptation of All Time? Day Four</title>
-    <link rel="alternate" type="text/html" href="https://lithub.com/what-is-the-best-literary-tv-adaptation-of-all-time-day-four"/>
-    <id>urn:sha256:510ee22b32b28d79b086</id>
-    <summary type="text">It’s day four. Yesterday’s voting knocked out a few shows I was convinced would make it at least another round or two. And they almost did: The vote tallies were very, very close in a f…</summary>
-    <content type="html">&lt;p&gt;It’s day four. Yesterday’s voting knocked out a few shows I was convinced would make it at least another round or two. And they almost did: The vote tallies were very, very close in a f…&lt;/p&gt;&lt;p&gt;&lt;em&gt;Literary Hub&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-13T17:04:00Z</published>
-    <updated>2026-11-13T17:04:00Z</updated>
   </entry>
 </feed>
