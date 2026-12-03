@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-03T17:58:00Z</updated>
+  <updated>2026-12-03T19:40:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>See the sky you were born under</title>
+    <link rel="alternate" type="text/html" href="https://swayanta.com"/>
+    <id>urn:sha256:200297d7ab2f5cf40bf0</id>
+    <summary type="text">A free journey through real space, made from your birthday: the Moon that night, the stars your light has reached, and your birthday star.</summary>
+    <content type="html">&lt;p&gt;A free journey through real space, made from your birthday: the Moon that night, the stars your light has reached, and your birthday star.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Swayanta&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://swayanta.com/solar-system&quot;&gt;swayanta.com&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-03T19:40:00Z</published>
+    <updated>2026-12-03T19:40:00Z</updated>
+  </entry>
   <entry>
     <title>Transcript: What Actually Changes People’s Minds About Politics</title>
     <link rel="alternate" type="text/html" href="https://newrepublic.com/article/217115/transcript-actually-changes-people-minds-politics"/>
@@ -867,14 +876,5 @@
     <content type="html">&lt;p&gt;&lt;em&gt;DANIEL MALIKYAR&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.instagram.com/p/DfnIOiCiC-d&quot;&gt;instagram.com&lt;/a&gt;, &lt;a href=&quot;https://danielmalikyar.shop/products/afghanistan-book&quot;&gt;danielmalikyar.shop&lt;/a&gt;, &lt;a href=&quot;https://www.youtube.com/watch?v=c5PnkdpFr9M&quot;&gt;youtube.com&lt;/a&gt;, &lt;a href=&quot;https://www.instagram.com/dmalikyar&quot;&gt;instagram.com&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-11-13T18:54:00Z</published>
     <updated>2026-11-13T18:54:00Z</updated>
-  </entry>
-  <entry>
-    <title>“Flava In Ya Ear” Sample Finally Identified After 32 Years</title>
-    <link rel="alternate" type="text/html" href="https://stereogum.com/2517720/flava-in-ya-ear-sample-finally-identified-after-32-years/news"/>
-    <id>urn:sha256:eeb4f29aeeced7ca4092</id>
-    <summary type="text">The first release ever to come out on Bad Boy Records was “Flava In Ya Ear,” the late Long Island rapper Craig Mack’s 1994 debut single. It’s a classic piece of ’90s New York rap expressionism, driven by a dusty boom-bap beat from the great producer Easy Mo Bee. It quickly became a huge crossover…</summary>
-    <content type="html">&lt;p&gt;The first release ever to come out on Bad Boy Records was “Flava In Ya Ear,” the late Long Island rapper Craig Mack’s 1994 debut single. It’s a classic piece of ’90s New York rap expressionism, driven by a dusty boom-bap beat from the great producer Easy Mo Bee. It quickly became a huge crossover…&lt;/p&gt;</content>
-    <published>2026-11-13T18:01:00Z</published>
-    <updated>2026-11-13T18:01:00Z</updated>
   </entry>
 </feed>
