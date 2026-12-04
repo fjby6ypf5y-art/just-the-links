@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-03T23:57:03Z</updated>
+  <updated>2026-12-04T00:46:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>AI and the Necessary Pain of Creation</title>
+    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=_Jm620Z6wyo"/>
+    <id>urn:sha256:464e5be1554147a6bf85</id>
+    <summary type="text">Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.</summary>
+    <content type="html">&lt;p&gt;Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.&lt;/p&gt;&lt;p&gt;&lt;em&gt;YouTube · Kurzgesagt – In a Nutshell&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-04T00:46:00Z</published>
+    <updated>2026-12-04T00:46:00Z</updated>
+  </entry>
   <entry>
     <title>The World’s Largest Wildlife Crossing Opens Near Los Angeles</title>
     <link rel="alternate" type="text/html" href="https://www.nytimes.com/2026/12/02/us/wildlife-crossing-los-angeles.html?unlocked_article_code=1.VFE.vSlB.890vrZ4oph9O"/>
@@ -868,14 +877,5 @@
     <content type="html">&lt;p&gt;Do you agree with this theory?&lt;/p&gt;&lt;p&gt;&lt;em&gt;Brooke Barker&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-16T14:17:00Z</published>
     <updated>2026-11-16T14:17:00Z</updated>
-  </entry>
-  <entry>
-    <title>Just 2 More Years Until We’re Done With Floppy Disks, F.A.A. Says</title>
-    <link rel="alternate" type="text/html" href="https://www.nytimes.com/2026/11/06/us/faa-floppy-disks-atc-2028.html?unlocked_article_code=1.Q1E.DbqX.uRhOL84WYanz"/>
-    <id>urn:sha256:52ffa8635c126efa62ef</id>
-    <summary type="text">Decades after the computer industry moved on, federal officials plan to finally ground the once-vaunted tech relic at the nation’s air traffic control centers.</summary>
-    <content type="html">&lt;p&gt;Decades after the computer industry moved on, federal officials plan to finally ground the once-vaunted tech relic at the nation’s air traffic control centers.&lt;/p&gt;</content>
-    <published>2026-11-16T04:37:00Z</published>
-    <updated>2026-11-16T04:37:00Z</updated>
   </entry>
 </feed>
