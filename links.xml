@@ -2,9 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-04T00:46:00Z</updated>
+  <updated>2026-12-04T01:40:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Audio Twin Project &lt;3</title>
+    <link rel="alternate" type="text/html" href="https://docs.google.com/spreadsheets/u/1/d/1Gx6_LwDbX9tgn_m0VieGOaTuU7NbMgyewf7T7CCKLE8/htmlview#gid=1174771684"/>
+    <id>urn:sha256:fc933760fa2ca67c46d0</id>
+    <content type="html">&lt;p&gt;&lt;em&gt;Google Docs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://findmyaudiotwin.com&quot;&gt;findmyaudiotwin.com&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-04T01:40:00Z</published>
+    <updated>2026-12-04T01:40:00Z</updated>
+  </entry>
   <entry>
     <title>AI and the Necessary Pain of Creation</title>
     <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=_Jm620Z6wyo"/>
@@ -868,14 +876,5 @@
     <content type="html">&lt;p&gt;If Trump vetoes them all, Republicans will have to answer for it.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Mother Jones · Michael Mechanic&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-16T16:35:00Z</published>
     <updated>2026-11-16T16:35:00Z</updated>
-  </entry>
-  <entry>
-    <title>My best tip for how to make real friends</title>
-    <link rel="alternate" type="text/html" href="https://brooke.substack.com/p/my-best-tip-for-how-to-make-real"/>
-    <id>urn:sha256:78b1f476ac92dd3db125</id>
-    <summary type="text">Do you agree with this theory?</summary>
-    <content type="html">&lt;p&gt;Do you agree with this theory?&lt;/p&gt;&lt;p&gt;&lt;em&gt;Brooke Barker&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-16T14:17:00Z</published>
-    <updated>2026-11-16T14:17:00Z</updated>
   </entry>
 </feed>
