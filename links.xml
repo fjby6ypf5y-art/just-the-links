@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-04T18:11:00Z</updated>
+  <updated>2026-12-04T18:55:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>We gave Colin Farrell a Special Gift!</title>
+    <link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/s3Cd71jUjnw"/>
+    <id>urn:sha256:7e7ca62d546768a77bfa</id>
+    <summary type="text">Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.</summary>
+    <content type="html">&lt;p&gt;Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.&lt;/p&gt;&lt;p&gt;&lt;em&gt;YouTube · JOLLY&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-04T18:55:00Z</published>
+    <updated>2026-12-04T18:55:00Z</updated>
+  </entry>
   <entry>
     <title>Immigrant Can’t Write Poetry</title>
     <link rel="alternate" type="text/html" href="https://poets.org/poem/immigrant-cant-write-poetry"/>
@@ -865,14 +874,5 @@
     <content type="html">&lt;p&gt;Link to the song: https://www.youtube.com/watch?v=2pofmJV4Ne0Big thanks to Garx for the isolation!&lt;/p&gt;&lt;p&gt;&lt;em&gt;YouTube · DJPasta&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-16T19:32:00Z</published>
     <updated>2026-11-16T19:32:00Z</updated>
-  </entry>
-  <entry>
-    <title>The Color of Sky After Rain: Ru Celadon雨过天青云破处-汝瓷#countryside #china #production #中国传统技艺</title>
-    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=LGj7ECffGRw"/>
-    <id>urn:sha256:6cc62aaa1226591722a0</id>
-    <summary type="text">The phrase &quot;The color of sky after rain, where clouds break apart&quot; was Emperor Huizong of Song&#x27;s poetic praise for Ru kiln porcelain. This line captures the ...</summary>
-    <content type="html">&lt;p&gt;The phrase &amp;quot;The color of sky after rain, where clouds break apart&amp;quot; was Emperor Huizong of Song&amp;#x27;s poetic praise for Ru kiln porcelain. This line captures the ...&lt;/p&gt;&lt;p&gt;&lt;em&gt;YouTube · 山白Shanbai&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-16T18:59:00Z</published>
-    <updated>2026-11-16T18:59:00Z</updated>
   </entry>
 </feed>
