@@ -2,9 +2,25 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-04T16:59:00Z</updated>
+  <updated>2026-12-04T18:11:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Immigrant Can’t Write Poetry</title>
+    <link rel="alternate" type="text/html" href="https://poets.org/poem/immigrant-cant-write-poetry"/>
+    <id>urn:sha256:68a0f609b451dc8b70b1</id>
+    <summary type="text">She walk to table</summary>
+    <content type="html">&lt;p&gt;She walk to table&lt;/p&gt;&lt;p&gt;&lt;em&gt;Poets.org&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-04T18:11:00Z</published>
+    <updated>2026-12-04T18:11:00Z</updated>
+  </entry>
+  <entry>
+    <title>“The Door Problem”</title>
+    <link rel="alternate" type="text/html" href="https://lizengland.com/blog/the-door-problem"/>
+    <id>urn:sha256:0a0f4041d7bd58f05618</id>
+    <published>2026-12-04T17:41:00Z</published>
+    <updated>2026-12-04T17:41:00Z</updated>
+  </entry>
   <entry>
     <title>Attention Kmart shoppers</title>
     <link rel="alternate" type="text/html" href="https://www.attentionshoppers.net"/>
@@ -858,23 +874,5 @@
     <content type="html">&lt;p&gt;The phrase &amp;quot;The color of sky after rain, where clouds break apart&amp;quot; was Emperor Huizong of Song&amp;#x27;s poetic praise for Ru kiln porcelain. This line captures the ...&lt;/p&gt;&lt;p&gt;&lt;em&gt;YouTube · 山白Shanbai&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-16T18:59:00Z</published>
     <updated>2026-11-16T18:59:00Z</updated>
-  </entry>
-  <entry>
-    <title>What Robert Caro Has Learned About Power</title>
-    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=f0J_EeW42Lo"/>
-    <id>urn:sha256:c51f7945d1a5b89d1ecb</id>
-    <summary type="text">𝐄𝐏𝐈𝐒𝐎𝐃𝐄 𝐋𝐈𝐍𝐊𝐒* Transcript: https://www.dwarkesh.com/p/robert-caro* Apple Podcasts: https://podcasts.apple.com/us/podcast/robert-caro-the-master-b...</summary>
-    <content type="html">&lt;p&gt;𝐄𝐏𝐈𝐒𝐎𝐃𝐄 𝐋𝐈𝐍𝐊𝐒* Transcript: https://www.dwarkesh.com/p/robert-caro* Apple Podcasts: https://podcasts.apple.com/us/podcast/robert-caro-the-master-b...&lt;/p&gt;&lt;p&gt;&lt;em&gt;YouTube · Dwarkesh Patel&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.dwarkesh.com/p/robert-caro&quot;&gt;dwarkesh.com&lt;/a&gt;&lt;/p&gt;</content>
-    <published>2026-11-16T17:42:00Z</published>
-    <updated>2026-11-16T17:42:00Z</updated>
-  </entry>
-  <entry>
-    <title>What the Retail Greeting ‘Welcome in’ Says About What Customers Really Want</title>
-    <link rel="alternate" type="text/html" href="https://www.nytimes.com/2026/11/12/magazine/welcome-in-retail.html?unlocked_article_code=1.Q1E.3_8B.Q-SYDQmDGAFC"/>
-    <id>urn:sha256:fc2755abd5f10835f73e</id>
-    <summary type="text">The phrase has started showing up everywhere. It reveals a lot about our discomforts with both human and robotic interactions.</summary>
-    <content type="html">&lt;p&gt;The phrase has started showing up everywhere. It reveals a lot about our discomforts with both human and robotic interactions.&lt;/p&gt;</content>
-    <published>2026-11-16T17:09:00Z</published>
-    <updated>2026-11-16T17:09:00Z</updated>
   </entry>
 </feed>
