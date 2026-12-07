@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-07T19:42:07Z</updated>
+  <updated>2026-12-07T22:20:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>First Mind-Boggling Images From NASA’s Nancy Grace Roman Space Telescope</title>
+    <link rel="alternate" type="text/html" href="https://science.nasa.gov/mission/roman-space-telescope/first-images"/>
+    <id>urn:sha256:ba6fb65c95e9fd61c3c1</id>
+    <summary type="text">NASA Science presents early high-resolution imagery captured by the Nancy Grace Roman Space Telescope. Visitors can explore interactive, wide-field views of celestial targets, including nebulae, star-forming regions, and distant galaxy clusters, demonstrating the observatory&#x27;s ability to capture vast expanses of deep space in fine detail.</summary>
+    <content type="html">&lt;p&gt;NASA Science presents early high-resolution imagery captured by the Nancy Grace Roman Space Telescope. Visitors can explore interactive, wide-field views of celestial targets, including nebulae, star-forming regions, and distant galaxy clusters, demonstrating the observatory&amp;#x27;s ability to capture vast expanses of deep space in fine detail.&lt;/p&gt;&lt;blockquote&gt;Roman took a sneak peek of its upcoming Galactic Plane Survey by viewing a large segment of the Carina Nebula Complex. The billion-pixel image shows how Roman&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;NASA Science&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope&quot;&gt;en.wikipedia.org&lt;/a&gt;, &lt;a href=&quot;https://science.nasa.gov/mission/roman-space-telescope/galactic-bulge-time-domain-survey&quot;&gt;science.nasa.gov&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-07T22:20:00Z</published>
+    <updated>2026-12-07T22:20:00Z</updated>
+  </entry>
   <entry>
     <title>Translating Dune into Morse Code</title>
     <link rel="alternate" type="text/html" href="https://www.neatorama.com/2026/12/07/Translating-Dune-into-Morse-Code"/>
@@ -864,13 +873,5 @@
     <content type="html">&lt;p&gt;When Salon launched in 1995, the web was still finding its voice. One of the first major publications born on the internet, Salon helped define a new kind of digital journalism, bringing together politics, culture, criticism, and ideas for a generation of online readers. After 31 years, Salon has announced that it is ceasing publication.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Internet Archive Blogs - Updates from the Internet Archive · Chris Freeland&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://wayback-labs.sf.archive.org/salon-explorer&quot;&gt;wayback-labs.sf.archive.org&lt;/a&gt;, &lt;a href=&quot;https://www.salon.com/2026/11/05/goodbye-from-salon&quot;&gt;salon.com&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-11-17T16:18:00Z</published>
     <updated>2026-11-17T16:18:00Z</updated>
-  </entry>
-  <entry>
-    <title>CHIMERA</title>
-    <link rel="alternate" type="text/html" href="https://www.chimera.audio"/>
-    <id>urn:sha256:3e64785c52eda7e76970</id>
-    <content type="html">&lt;p&gt;Also linked: &lt;a href=&quot;https://www.instagram.com/reels/DfiMIkrpYpQ&quot;&gt;instagram.com&lt;/a&gt;, &lt;a href=&quot;https://www.instagram.com/reels/Dflc-6iR2_J&quot;&gt;instagram.com&lt;/a&gt;&lt;/p&gt;</content>
-    <published>2026-11-17T15:28:00Z</published>
-    <updated>2026-11-17T15:28:00Z</updated>
   </entry>
 </feed>
