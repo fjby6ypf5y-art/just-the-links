@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-09T19:30:00Z</updated>
+  <updated>2026-12-09T20:18:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>A Look Back at 10 Years of Billie Eilish | Vanity Fair</title>
+    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=KYTr1BAa9bU"/>
+    <id>urn:sha256:fd38a899befe754876e1</id>
+    <summary type="text">In this Vanity Fair video, musician Billie Eilish revisits highlights from ten years of annual time-capsule interviews. She reflects on her career milestones, personal evolution, and memories while watching footage of her younger self.</summary>
+    <content type="html">&lt;p&gt;In this Vanity Fair video, musician Billie Eilish revisits highlights from ten years of annual time-capsule interviews. She reflects on her career milestones, personal evolution, and memories while watching footage of her younger self. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;A decade of memories, milestones, and moments worth looking back on. For this year&amp;#x27;s Time Capsule, Billie Eilish revisits the past, reflects on how much has ...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · Vanity Fair&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-09T20:18:00Z</published>
+    <updated>2026-12-09T20:18:00Z</updated>
+  </entry>
   <entry>
     <title>Little Kids’ Drawings Become Holiday Decorations</title>
     <link rel="alternate" type="text/html" href="https://www.threads.com/@miraklemax/post/DgYFDUcmsWP"/>
@@ -883,13 +892,5 @@
     <id>urn:sha256:9a091ce0427ce99483ef</id>
     <published>2026-11-18T19:44:00Z</published>
     <updated>2026-11-18T19:44:00Z</updated>
-  </entry>
-  <entry>
-    <title>The life of a composer</title>
-    <link rel="alternate" type="text/html" href="https://composer.pablostanley.com"/>
-    <id>urn:sha256:05c0f1f67191100a9724</id>
-    <content type="html">&lt;p&gt;Also linked: &lt;a href=&quot;https://unsung.aresluna.org/ive-spent-years-on-it-years-on-a-box&quot;&gt;unsung.aresluna.org&lt;/a&gt;&lt;/p&gt;</content>
-    <published>2026-11-18T18:48:00Z</published>
-    <updated>2026-11-18T18:48:00Z</updated>
   </entry>
 </feed>
