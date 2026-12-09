@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-09T18:31:00Z</updated>
+  <updated>2026-12-09T19:30:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Little Kids’ Drawings Become Holiday Decorations</title>
+    <link rel="alternate" type="text/html" href="https://www.threads.com/@miraklemax/post/DgYFDUcmsWP"/>
+    <id>urn:sha256:18d2e4eeadb0f0fbb543</id>
+    <summary type="text">A post by Chris Kubica on Threads showcases festive Christmas lights displayed in a Prague neighborhood. The holiday decorations were custom-made based on drawings created by local children.</summary>
+    <content type="html">&lt;p&gt;A post by Chris Kubica on Threads showcases festive Christmas lights displayed in a Prague neighborhood. The holiday decorations were custom-made based on drawings created by local children. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;They put up Christmas lights in my Prague neighborhood that were definitely designed by children and this is the kind of holiday cheer the world needs right now ￼ ￼&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Threads&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-09T19:30:00Z</published>
+    <updated>2026-12-09T19:30:00Z</updated>
+  </entry>
   <entry>
     <title>NAZA | the official documentary</title>
     <link rel="alternate" type="text/html" href="https://www.theguardian.com/film/ng-interactive/2026/dec/07/naza-the-official-documentary"/>
@@ -882,14 +891,5 @@
     <content type="html">&lt;p&gt;Also linked: &lt;a href=&quot;https://unsung.aresluna.org/ive-spent-years-on-it-years-on-a-box&quot;&gt;unsung.aresluna.org&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-11-18T18:48:00Z</published>
     <updated>2026-11-18T18:48:00Z</updated>
-  </entry>
-  <entry>
-    <title>Stacey Abrams and Ta-Nehisi Coates in Conversation</title>
-    <link rel="alternate" type="text/html" href="https://www.vanityfair.com/story/stacey-abrams-tanehisi-coates-midterms-2026"/>
-    <id>urn:sha256:5f3bd3e43290f42014d0</id>
-    <summary type="text">The Georgia politician and activist reflects on her role in the midterms, what the left can learn from the right—and whether she may run again.</summary>
-    <content type="html">&lt;p&gt;The Georgia politician and activist reflects on her role in the midterms, what the left can learn from the right—and whether she may run again.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Vanity Fair · Ta-Nehisi Coates&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://archive.li/7pllO&quot;&gt;archive.li&lt;/a&gt;&lt;/p&gt;</content>
-    <published>2026-11-18T17:33:00Z</published>
-    <updated>2026-11-18T17:33:00Z</updated>
   </entry>
 </feed>
