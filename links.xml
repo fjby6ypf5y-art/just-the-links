@@ -116,7 +116,7 @@
   <entry>
     <title>Digital Viewer for an Ancient Iliad Manuscript</title>
     <link rel="alternate" type="text/html" href="https://iiif.bl.uk/uv#?manifest=https://bl.digirati.io/iiif/ark:/81055/vdc_100147472189.0x000001"/>
-    <id>urn:sha256:ca47e6f5dfe74a39ceec</id>
+    <id>urn:sha256:ca47e6f5dfe74a39ceec:described</id>
     <summary type="text">This interactive viewer from the British Library presents a high-resolution scan of a manuscript of Homer&#x27;s Iliad dating to around 150 CE. It allows users to examine one of the oldest and best-preserved surviving copies of the epic poem.</summary>
     <content type="html">&lt;p&gt;This interactive viewer from the British Library presents a high-resolution scan of a manuscript of Homer&amp;#x27;s Iliad dating to around 150 CE. It allows users to examine one of the oldest and best-preserved surviving copies of the epic poem. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;</content>
     <published>2026-12-07T16:26:23Z</published>
@@ -161,7 +161,7 @@
   <entry>
     <title>“The Door Problem”</title>
     <link rel="alternate" type="text/html" href="https://lizengland.com/blog/the-door-problem"/>
-    <id>urn:sha256:0a0f4041d7bd58f05618</id>
+    <id>urn:sha256:0a0f4041d7bd58f05618:described</id>
     <summary type="text">Game designer Liz England uses a simple question about video game doors to illustrate the distinct responsibilities of various disciplines within a development studio.</summary>
     <content type="html">&lt;p&gt;Game designer Liz England uses a simple question about video game doors to illustrate the distinct responsibilities of various disciplines within a development studio. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;</content>
     <published>2026-12-04T17:41:00Z</published>
@@ -179,7 +179,7 @@
   <entry>
     <title>Audio Twin Project &lt;3</title>
     <link rel="alternate" type="text/html" href="https://docs.google.com/spreadsheets/u/1/d/1Gx6_LwDbX9tgn_m0VieGOaTuU7NbMgyewf7T7CCKLE8/htmlview#gid=1174771684"/>
-    <id>urn:sha256:fc933760fa2ca67c46d0</id>
+    <id>urn:sha256:fc933760fa2ca67c46d0:described</id>
     <summary type="text">A crowdsourced Google Spreadsheet designed to help Spotify users locate people with identical or similar Spotify Wrapped music preferences. Users can list their listening data to connect with others who share their specific musical tastes.</summary>
     <content type="html">&lt;p&gt;A crowdsourced Google Spreadsheet designed to help Spotify users locate people with identical or similar Spotify Wrapped music preferences. Users can list their listening data to connect with others who share their specific musical tastes. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Google Docs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://findmyaudiotwin.com&quot;&gt;findmyaudiotwin.com&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-12-04T01:40:00Z</published>
@@ -224,7 +224,7 @@
   <entry>
     <title>Paper Trail</title>
     <link rel="alternate" type="text/html" href="https://vimeo.com/1234190827"/>
-    <id>urn:sha256:d4993326cfdead7f1024</id>
+    <id>urn:sha256:d4993326cfdead7f1024:described</id>
     <summary type="text">A 15-minute animated short film created by animator Don Hertzfeldt, best known for World of Tomorrow. The video is hosted on Vimeo.</summary>
     <content type="html">&lt;p&gt;A 15-minute animated short film created by animator Don Hertzfeldt, best known for World of Tomorrow. The video is hosted on Vimeo. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Vimeo · don hertzfeldt&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.bitterfilms.com&quot;&gt;bitterfilms.com&lt;/a&gt;, &lt;a href=&quot;https://www.youtube.com/watch?v=4PUIxEWmsvI&quot;&gt;youtube.com&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-12-03T20:21:00Z</published>
@@ -359,7 +359,7 @@
   <entry>
     <title>Why we probably live in a quantum multiverse</title>
     <link rel="alternate" type="text/html" href="https://www.yahoo.com/news/science/articles/why-probably-live-quantum-multiverse-100000787.html"/>
-    <id>urn:sha256:154f5d1c2aab16c9436d</id>
+    <id>urn:sha256:154f5d1c2aab16c9436d:described</id>
     <summary type="text">Published on Yahoo News, this science article explores the quantum multiverse hypothesis. It examines how applying Schrödinger&#x27;s equation from microscopic physics to the macroscopic world leads to the prediction of multiple coexisting universes.</summary>
     <content type="html">&lt;p&gt;Published on Yahoo News, this science article explores the quantum multiverse hypothesis. It examines how applying Schrödinger&amp;#x27;s equation from microscopic physics to the macroscopic world leads to the prediction of multiple coexisting universes. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Yahoo News&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-02T15:34:00Z</published>
@@ -431,7 +431,7 @@
   <entry>
     <title>AP News Report on Aura Farming Trends</title>
     <link rel="alternate" type="text/html" href="https://apnews.com/article/farming-aura-trend-latin-america-farmeando-aura-5b82900616f7c4dc2a34566322ccc070"/>
-    <id>urn:sha256:492d2e4db1f873ea6f9b</id>
+    <id>urn:sha256:492d2e4db1f873ea6f9b:described</id>
     <summary type="text">A news article published by the Associated Press covering recent cultural trends surrounding aura farming.</summary>
     <content type="html">&lt;p&gt;A news article published by the Associated Press covering recent cultural trends surrounding aura farming. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.youtube.com/watch?v=5ctTVpQstC0&quot;&gt;youtube.com&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-12-01T16:32:10Z</published>
@@ -476,7 +476,7 @@
   <entry>
     <title>Essay on How Writing Generates New Thoughts</title>
     <link rel="alternate" type="text/html" href="https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010"/>
-    <id>urn:sha256:81eba5838f3dec3acafc</id>
+    <id>urn:sha256:81eba5838f3dec3acafc:described</id>
     <summary type="text">An article on historians.org discussing how the physical process of writing poetry or prose can prompt original thoughts.</summary>
     <content type="html">&lt;p&gt;An article on historians.org discussing how the physical process of writing poetry or prose can prompt original thoughts. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;</content>
     <published>2026-11-30T18:53:00Z</published>
@@ -494,7 +494,7 @@
   <entry>
     <title>An Atlantic Essay on Reconsidering the Death Penalty</title>
     <link rel="alternate" type="text/html" href="https://www.theatlantic.com/magazine/2027/01/pro-life-death-penalty/689406?gift=j9r7avb6p-KY8zdjhsiSZ6ssKVwmdIn7Nf5bTxKIAXc"/>
-    <id>urn:sha256:f33a30cf6a5c9a1f0a31</id>
+    <id>urn:sha256:f33a30cf6a5c9a1f0a31:described</id>
     <summary type="text">An essay in The Atlantic explores how an author reexamined and ultimately abandoned a long-held belief in capital punishment. The piece reflects on a personal moral shift away from viewing execution as necessary retributive justice for murder.</summary>
     <content type="html">&lt;p&gt;An essay in The Atlantic explores how an author reexamined and ultimately abandoned a long-held belief in capital punishment. The piece reflects on a personal moral shift away from viewing execution as necessary retributive justice for murder. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;</content>
     <published>2026-11-30T16:04:00Z</published>
@@ -530,7 +530,7 @@
   <entry>
     <title>Watch Transformers: The Movie (1986) for Free This Weekend</title>
     <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=-XToMWLJEIg"/>
-    <id>urn:sha256:a5830e353dc2f0e80da9</id>
+    <id>urn:sha256:a5830e353dc2f0e80da9:described</id>
     <summary type="text">A temporary full-length YouTube broadcast from the official Transformers channel offering the animated film alongside exclusive bonus footage titled Optimus Prime: Awakening.</summary>
     <content type="html">&lt;p&gt;A temporary full-length YouTube broadcast from the official Transformers channel offering the animated film alongside exclusive bonus footage titled Optimus Prime: Awakening. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;For one weekend only, watch The Transformers: The Movie in full, followed by exclusive bonus footage Optimus Prime: Awakening, featuring Peter Cullen&amp;#x27;s fina...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · TRANSFORMERS&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://en.wikipedia.org/wiki/Optimus_Prime:_Awakening&quot;&gt;en.wikipedia.org&lt;/a&gt;, &lt;a href=&quot;https://timcarmody.com&quot;&gt;timcarmody.com&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-11-27T18:00:00Z</published>
