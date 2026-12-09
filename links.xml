@@ -2,9 +2,81 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-07T22:20:00Z</updated>
+  <updated>2026-12-09T00:48:25Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Craig Simons Is James Acaster</title>
+    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=HBCrihCHedM"/>
+    <id>urn:sha256:c39f01ba39aef046ce40</id>
+    <summary type="text">A debut comedy special performed by Craig Simons as a tribute act to James Acaster, filmed at Edinburgh&#x27;s Monkey Barrel venue.</summary>
+    <content type="html">&lt;p&gt;A debut comedy special performed by Craig Simons as a tribute act to James Acaster, filmed at Edinburgh&amp;#x27;s Monkey Barrel venue. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;The debut comedy special from the UK’s number one James Acaster tribute act: CRAIG SIMONS!Filmed at Edinburgh’s legendary Monkey Barrel after a sellout UK, I...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · Craig Simons&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.youtube.com/watch?v=0zky4p5HBYE&quot;&gt;youtube.com&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-09T00:48:25Z</published>
+    <updated>2026-12-09T00:48:25Z</updated>
+  </entry>
+  <entry>
+    <title>Mistsweeper</title>
+    <link rel="alternate" type="text/html" href="https://mistsweeper.com"/>
+    <id>urn:sha256:71e7e10a817cf81ae0ef</id>
+    <summary type="text">An online game that reimagines traditional Minesweeper into an endless exploration experience.</summary>
+    <content type="html">&lt;p&gt;An online game that reimagines traditional Minesweeper into an endless exploration experience. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;An endless Minesweeper reimagined as an exploration game.&lt;/blockquote&gt;</content>
+    <published>2026-12-08T22:17:00Z</published>
+    <updated>2026-12-08T22:17:00Z</updated>
+  </entry>
+  <entry>
+    <title>Trond Solberg (@trond_solberg71) on Threads</title>
+    <link rel="alternate" type="text/html" href="https://www.threads.com/@trond_solberg71/post/DgfbbsRCP41"/>
+    <id>urn:sha256:6399fd7eaa88fa2123c1</id>
+    <summary type="text">A post on Threads by Trond Solberg discussing Norway&#x27;s 78 percent profit tax on oil companies and the national revenue it generates.</summary>
+    <content type="html">&lt;p&gt;A post on Threads by Trond Solberg discussing Norway&amp;#x27;s 78 percent profit tax on oil companies and the national revenue it generates. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Hi 😊 Norwegian here. Oil companies in Norway pay 78% tax on their profits. They are not leaving. In 2025 they paid NOK 343 billion (~$34 billion) in petroleum tax. And they still made $9.8 billion after tax. Our national resources belong to everybody. The companies simply pay the Norwegian people for the right to extract it. Follow for more from a social democracy, where dignity is not a privilege.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Threads&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-08T21:22:00Z</published>
+    <updated>2026-12-08T21:22:00Z</updated>
+  </entry>
+  <entry>
+    <title>The Official Lord of the Rings Smart Ring Is an Incredible Gift Idea for Fans of the Movies</title>
+    <link rel="alternate" type="text/html" href="https://www.ign.com/articles/the-lord-of-the-rings-smart-ring-where-to-buy"/>
+    <id>urn:sha256:52d4ec49d4bdeda43a32</id>
+    <summary type="text">An IGN article by Jacob Kienlen featuring purchasing information for an officially licensed Lord of the Rings smart ring.</summary>
+    <content type="html">&lt;p&gt;An IGN article by Jacob Kienlen featuring purchasing information for an officially licensed Lord of the Rings smart ring. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;IGN · Jacob Kienlen&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-08T19:53:09Z</published>
+    <updated>2026-12-08T19:53:09Z</updated>
+  </entry>
+  <entry>
+    <title>Tidal Is Building a Safe Haven From AI Music Slop</title>
+    <link rel="alternate" type="text/html" href="https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop"/>
+    <id>urn:sha256:25187c8352bb32f8562e</id>
+    <summary type="text">An article by Reece Rogers for Wired reporting on Tidal&#x27;s plan to delete 29 million AI-generated tracks and prohibit future synthetic uploads.</summary>
+    <content type="html">&lt;p&gt;An article by Reece Rogers for Wired reporting on Tidal&amp;#x27;s plan to delete 29 million AI-generated tracks and prohibit future synthetic uploads. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;WIRED · Reece Rogers&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-08T19:33:00Z</published>
+    <updated>2026-12-08T19:33:00Z</updated>
+  </entry>
+  <entry>
+    <title>OpenMono · The open source mono font</title>
+    <link rel="alternate" type="text/html" href="https://openmono.com"/>
+    <id>urn:sha256:104fb39dca06b642694b</id>
+    <summary type="text">An open-source monospace font offering 90 styles across multiple weights, width variations, code ligatures, and terminal icon support.</summary>
+    <content type="html">&lt;p&gt;An open-source monospace font offering 90 styles across multiple weights, width variations, code ligatures, and terminal icon support. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;OpenMono is a free, open source mono font: 90 styles in 9 weights and 5 widths, 55 code ligatures, plus OpenMono Nerd for terminals and OpenMono Kinky.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;OpenMono&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-08T18:20:00Z</published>
+    <updated>2026-12-08T18:20:00Z</updated>
+  </entry>
+  <entry>
+    <title>Are the Bots the Only Ones Reading Books These Days?</title>
+    <link rel="alternate" type="text/html" href="https://www.newyorker.com/culture/cover-story/edward-sorels-brave-new-world"/>
+    <id>urn:sha256:782c58bedad00d0265d5</id>
+    <summary type="text">A New Yorker cover story by Françoise Mouly showcasing artist Edward Sorel and his latest illustration for the magazine.</summary>
+    <content type="html">&lt;p&gt;A New Yorker cover story by Françoise Mouly showcasing artist Edward Sorel and his latest illustration for the magazine. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Reading and riding.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;The New Yorker · Françoise Mouly&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.newyorker.com/magazine/2026/12/14&quot;&gt;newyorker.com&lt;/a&gt;, &lt;a href=&quot;https://www.edwardsorel.net&quot;&gt;edwardsorel.net&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-08T17:29:39Z</published>
+    <updated>2026-12-08T17:29:39Z</updated>
+  </entry>
+  <entry>
+    <title>ZEFRANK.COM</title>
+    <link rel="alternate" type="text/html" href="https://zefrank.com"/>
+    <id>urn:sha256:3b8c9a8e3c6aef6ca38f</id>
+    <summary type="text">The home page for Ze Frank&#x27;s online platform, showcasing various digital works and web applications.</summary>
+    <content type="html">&lt;p&gt;The home page for Ze Frank&amp;#x27;s online platform, showcasing various digital works and web applications. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://zefrank.com/how-to-dance&quot;&gt;zefrank.com&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-08T16:30:00Z</published>
+    <updated>2026-12-08T16:30:00Z</updated>
+  </entry>
   <entry>
     <title>First Mind-Boggling Images From NASA’s Nancy Grace Roman Space Telescope</title>
     <link rel="alternate" type="text/html" href="https://science.nasa.gov/mission/roman-space-telescope/first-images"/>
@@ -45,8 +117,8 @@
     <title>Rescuing an Art Restoration Fail</title>
     <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=EWsjGj4MPuA"/>
     <id>urn:sha256:c8b148b108647469be4d</id>
-    <summary type="text">Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.</summary>
-    <content type="html">&lt;p&gt;Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.&lt;/p&gt;&lt;p&gt;&lt;em&gt;YouTube · Baumgartner Restoration&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.youtube.com/@BaumgartnerRestoration&quot;&gt;youtube.com&lt;/a&gt;&lt;/p&gt;</content>
+    <summary type="text">A YouTube video from Baumgartner Restoration shows the delicate process of undoing a botched previous repair on a portrait that had been covered in heavy overpaint.</summary>
+    <content type="html">&lt;p&gt;A YouTube video from Baumgartner Restoration shows the delicate process of undoing a botched previous repair on a portrait that had been covered in heavy overpaint. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · Baumgartner Restoration&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.youtube.com/@BaumgartnerRestoration&quot;&gt;youtube.com&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-12-04T21:29:00Z</published>
     <updated>2026-12-04T21:29:00Z</updated>
   </entry>
@@ -90,8 +162,8 @@
     <title>Attention Kmart shoppers</title>
     <link rel="alternate" type="text/html" href="https://www.attentionshoppers.net"/>
     <id>urn:sha256:a562cb3bd2300da6336d</id>
-    <summary type="text">The music Kmart played over the store PA, 1973–1992. 33 in-store tapes, streamed from the Internet Archive.</summary>
-    <content type="html">&lt;p&gt;The music Kmart played over the store PA, 1973–1992. 33 in-store tapes, streamed from the Internet Archive.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Attention Kmart shoppers&lt;/em&gt;&lt;/p&gt;</content>
+    <summary type="text">This website streams 33 cassette tapes of background music and announcements played over the public address system at Kmart stores between 1973 and 1992, sourced from the Internet Archive.</summary>
+    <content type="html">&lt;p&gt;This website streams 33 cassette tapes of background music and announcements played over the public address system at Kmart stores between 1973 and 1992, sourced from the Internet Archive. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;The music Kmart played over the store PA, 1973–1992. 33 in-store tapes, streamed from the Internet Archive.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Attention Kmart shoppers&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-04T16:59:00Z</published>
     <updated>2026-12-04T16:59:00Z</updated>
   </entry>
@@ -108,8 +180,8 @@
     <title>AI and the Necessary Pain of Creation</title>
     <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=_Jm620Z6wyo"/>
     <id>urn:sha256:464e5be1554147a6bf85</id>
-    <summary type="text">Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.</summary>
-    <content type="html">&lt;p&gt;Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.&lt;/p&gt;&lt;p&gt;&lt;em&gt;YouTube · Kurzgesagt – In a Nutshell&lt;/em&gt;&lt;/p&gt;</content>
+    <summary type="text">Produced by Kurzgesagt – In a Nutshell for YouTube, this video addresses artificial intelligence companies copying their distinct artistic style and discusses the value of working through creative struggles.</summary>
+    <content type="html">&lt;p&gt;Produced by Kurzgesagt – In a Nutshell for YouTube, this video addresses artificial intelligence companies copying their distinct artistic style and discusses the value of working through creative struggles. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · Kurzgesagt – In a Nutshell&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-04T00:46:00Z</published>
     <updated>2026-12-04T00:46:00Z</updated>
   </entry>
@@ -162,8 +234,8 @@
     <title>Transcript: What Actually Changes People’s Minds About Politics</title>
     <link rel="alternate" type="text/html" href="https://newrepublic.com/article/217115/transcript-actually-changes-people-minds-politics"/>
     <id>urn:sha256:54d804b4a78b4967e5a2</id>
-    <summary type="text">Author Sarah Stein Lubrano says that communities and relationships shape our political views far more than op-eds and debates.</summary>
-    <content type="html">&lt;p&gt;Author Sarah Stein Lubrano says that communities and relationships shape our political views far more than op-eds and debates.&lt;/p&gt;&lt;p&gt;&lt;em&gt;The New Republic · Right Now With Perry Bacon&lt;/em&gt;&lt;/p&gt;</content>
+    <summary type="text">Published by The New Republic for the podcast Right Now With Perry Bacon, this transcript features author Sarah Stein Lubrano discussing how political opinions are shaped more by social networks than public debates.</summary>
+    <content type="html">&lt;p&gt;Published by The New Republic for the podcast Right Now With Perry Bacon, this transcript features author Sarah Stein Lubrano discussing how political opinions are shaped more by social networks than public debates. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Author Sarah Stein Lubrano says that communities and relationships shape our political views far more than op-eds and debates.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;The New Republic · Right Now With Perry Bacon&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-03T17:58:00Z</published>
     <updated>2026-12-03T17:58:00Z</updated>
   </entry>
@@ -180,8 +252,8 @@
     <title>‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption</title>
     <link rel="alternate" type="text/html" href="https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"/>
     <id>urn:sha256:8f29d373edd0ab4108ea</id>
-    <summary type="text">Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries</summary>
-    <content type="html">&lt;p&gt;Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries&lt;/p&gt;&lt;p&gt;&lt;em&gt;the Guardian&lt;/em&gt;&lt;/p&gt;</content>
+    <summary type="text">An article from The Guardian detailing a joint statement by tech firms including OpenAI, Anthropic, and Microsoft, calling for an immediate migration to post-quantum encryption standards following artificial intelligence developments.</summary>
+    <content type="html">&lt;p&gt;An article from The Guardian detailing a joint statement by tech firms including OpenAI, Anthropic, and Microsoft, calling for an immediate migration to post-quantum encryption standards following artificial intelligence developments. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;the Guardian&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-03T16:22:00Z</published>
     <updated>2026-12-03T16:22:00Z</updated>
   </entry>
@@ -198,8 +270,8 @@
     <title>Tiny SFO</title>
     <link rel="alternate" type="text/html" href="https://tinysfo.com"/>
     <id>urn:sha256:5a731d1fed6635077807</id>
-    <summary type="text">A tiny, live SFO: real flights land, taxi to their gates and take off under the Bay&#x27;s fog.</summary>
-    <content type="html">&lt;p&gt;A tiny, live SFO: real flights land, taxi to their gates and take off under the Bay&amp;#x27;s fog.&lt;/p&gt;</content>
+    <summary type="text">Tiny SFO provides a live digital display showing real aircraft as they land, taxi to gates, and take off at San Francisco International Airport.</summary>
+    <content type="html">&lt;p&gt;Tiny SFO provides a live digital display showing real aircraft as they land, taxi to gates, and take off at San Francisco International Airport. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;A tiny, live SFO: real flights land, taxi to their gates and take off under the Bay&amp;#x27;s fog.&lt;/blockquote&gt;</content>
     <published>2026-12-03T01:20:00Z</published>
     <updated>2026-12-03T01:20:00Z</updated>
   </entry>
@@ -207,8 +279,8 @@
     <title>The Digicam</title>
     <link rel="alternate" type="text/html" href="https://thedigicam.com"/>
     <id>urn:sha256:a6c5d0c157344a5ce1e4</id>
-    <summary type="text">See 11,000+ real sample photos from 1,000+ vintage digicams, then check the battery, memory card and specs of all 2,487 cameras before you buy one.</summary>
-    <content type="html">&lt;p&gt;See 11,000+ real sample photos from 1,000+ vintage digicams, then check the battery, memory card and specs of all 2,487 cameras before you buy one.&lt;/p&gt;&lt;p&gt;&lt;em&gt;The Digicam&lt;/em&gt;&lt;/p&gt;</content>
+    <summary type="text">The Digicam features technical details, battery specs, and card requirements for over 2,400 older digital cameras, accompanied by a collection of more than 11,000 sample photographs.</summary>
+    <content type="html">&lt;p&gt;The Digicam features technical details, battery specs, and card requirements for over 2,400 older digital cameras, accompanied by a collection of more than 11,000 sample photographs. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;See 11,000+ real sample photos from 1,000+ vintage digicams, then check the battery, memory card and specs of all 2,487 cameras before you buy one.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;The Digicam&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-02T23:36:00Z</published>
     <updated>2026-12-02T23:36:00Z</updated>
   </entry>
@@ -216,8 +288,8 @@
     <title>Krillion · the daily dive</title>
     <link rel="alternate" type="text/html" href="https://krillion.io"/>
     <id>urn:sha256:8efbc7c3db043f18974d</id>
-    <summary type="text">Seven prompts a day. Rare answers sink you deeper. How far down can you go?</summary>
-    <content type="html">&lt;p&gt;Seven prompts a day. Rare answers sink you deeper. How far down can you go?&lt;/p&gt;&lt;p&gt;&lt;em&gt;Krillion&lt;/em&gt;&lt;/p&gt;</content>
+    <summary type="text">Krillion is a web-based daily trivia game where players have 25 seconds per prompt to provide the rarest correct answers. The game gives players seven prompts each day, pushing them to dive deeper with unique responses.</summary>
+    <content type="html">&lt;p&gt;Krillion is a web-based daily trivia game where players have 25 seconds per prompt to provide the rarest correct answers. The game gives players seven prompts each day, pushing them to dive deeper with unique responses. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Seven prompts a day. Rare answers sink you deeper. How far down can you go?&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Krillion&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-02T21:42:00Z</published>
     <updated>2026-12-02T21:42:00Z</updated>
   </entry>
@@ -225,8 +297,8 @@
     <title>Manual Play: People-powered music discovery</title>
     <link rel="alternate" type="text/html" href="https://manualplay.com"/>
     <id>urn:sha256:06cd5cd676ef6f38f42a</id>
-    <summary type="text">Manual Play makes it easy to discover great music from the writers, blogs, and magazines you love.</summary>
-    <content type="html">&lt;p&gt;Manual Play makes it easy to discover great music from the writers, blogs, and magazines you love.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Manual Play&lt;/em&gt;&lt;/p&gt;</content>
+    <summary type="text">Manual Play is an iOS app designed for music discovery through RSS feeds. It allows users to follow independent music blogs, magazines, and writers while streaming music directly within the application.</summary>
+    <content type="html">&lt;p&gt;Manual Play is an iOS app designed for music discovery through RSS feeds. It allows users to follow independent music blogs, magazines, and writers while streaming music directly within the application. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Manual Play makes it easy to discover great music from the writers, blogs, and magazines you love.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Manual Play&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-02T20:58:00Z</published>
     <updated>2026-12-02T20:58:00Z</updated>
   </entry>
@@ -234,8 +306,8 @@
     <title>Historian Answers Questions About The Gilded Age</title>
     <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=maS8LHbWm4A"/>
     <id>urn:sha256:ecdb4738251395c7a2fc</id>
-    <summary type="text">Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.</summary>
-    <content type="html">&lt;p&gt;Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.&lt;/p&gt;&lt;p&gt;&lt;em&gt;YouTube · WIRED&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://thegildedgentleman.com&quot;&gt;thegildedgentleman.com&lt;/a&gt;, &lt;a href=&quot;https://en.wikipedia.org/wiki/Gilded_Age&quot;&gt;en.wikipedia.org&lt;/a&gt;, &lt;a href=&quot;https://www.hbo.com/content/the-gilded-age&quot;&gt;hbo.com&lt;/a&gt;, &lt;a href=&quot;https://bookshop.org/book/9780300181746&quot;&gt;bookshop.org&lt;/a&gt;, &lt;a href=&quot;https://en.wikipedia.org/wiki/Gilded_Age#Terminology&quot;&gt;en.wikipedia.org&lt;/a&gt;&lt;/p&gt;</content>
+    <summary type="text">In this WIRED YouTube video, historian Carl Raymond answers questions about the historical Gilded Age and its portrayal in television. He discusses topics such as Black wealth in 19th-century New York, scholar Carla Peterson&#x27;s research, and the literary origin of the term.</summary>
+    <content type="html">&lt;p&gt;In this WIRED YouTube video, historian Carl Raymond answers questions about the historical Gilded Age and its portrayal in television. He discusses topics such as Black wealth in 19th-century New York, scholar Carla Peterson&amp;#x27;s research, and the literary origin of the term. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · WIRED&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://thegildedgentleman.com&quot;&gt;thegildedgentleman.com&lt;/a&gt;, &lt;a href=&quot;https://en.wikipedia.org/wiki/Gilded_Age&quot;&gt;en.wikipedia.org&lt;/a&gt;, &lt;a href=&quot;https://www.hbo.com/content/the-gilded-age&quot;&gt;hbo.com&lt;/a&gt;, &lt;a href=&quot;https://bookshop.org/book/9780300181746&quot;&gt;bookshop.org&lt;/a&gt;, &lt;a href=&quot;https://en.wikipedia.org/wiki/Gilded_Age#Terminology&quot;&gt;en.wikipedia.org&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-12-02T20:01:00Z</published>
     <updated>2026-12-02T20:01:00Z</updated>
   </entry>
@@ -243,8 +315,8 @@
     <title>I Wrote A Famous Musician A Fan Letter. Decades Later, I Got A Response That Rocked My World.</title>
     <link rel="alternate" type="text/html" href="https://www.huffpost.com/entry/teen-fan-letter-elliot-smith-response-after-death_n_6a7caae5e4b07b8d62265346"/>
     <id>urn:sha256:d7923c63b321703b9efa</id>
-    <summary type="text">“Maybe he didn’t have a stamp and then forgot about it. At any rate, it was there, waiting to be found.”</summary>
-    <content type="html">&lt;p&gt;“Maybe he didn’t have a stamp and then forgot about it. At any rate, it was there, waiting to be found.”&lt;/p&gt;&lt;p&gt;&lt;em&gt;HuffPost&lt;/em&gt;&lt;/p&gt;</content>
+    <summary type="text">Published by HuffPost, this personal essay details the experience of writing a fan letter to a famous musician as a teenager and unexpectedly receiving a reply decades later.</summary>
+    <content type="html">&lt;p&gt;Published by HuffPost, this personal essay details the experience of writing a fan letter to a famous musician as a teenager and unexpectedly receiving a reply decades later. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;“Maybe he didn’t have a stamp and then forgot about it. At any rate, it was there, waiting to be found.”&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;HuffPost&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-02T19:14:00Z</published>
     <updated>2026-12-02T19:14:00Z</updated>
   </entry>
@@ -252,8 +324,8 @@
     <title>‘No Latkes for Holocaust Deniers’: Nick Fuentes Kicked Out of Chicago Restaurant, Gets Raw Beef Thrown at Him</title>
     <link rel="alternate" type="text/html" href="https://talkingpointsmemo.com/news/no-latkes-for-holocaust-deniers-nick-fuentes-kicked-out-of-chicago-restaurant-gets-raw-beef-thrown-at-him"/>
     <id>urn:sha256:5b78aaba013d5796b31c</id>
-    <summary type="text">Joel Gitskin was having a “pretty normal” Saturday night shift on Nov....</summary>
-    <content type="html">&lt;p&gt;Joel Gitskin was having a “pretty normal” Saturday night shift on Nov....&lt;/p&gt;&lt;p&gt;&lt;em&gt;TPM – Talking Points Memo&lt;/em&gt;&lt;/p&gt;</content>
+    <summary type="text">Published by Talking Points Memo, this news article covers an incident where far-right figure Nick Fuentes was refused entry and ejected from a Chicago restaurant by its owner on a Saturday night.</summary>
+    <content type="html">&lt;p&gt;Published by Talking Points Memo, this news article covers an incident where far-right figure Nick Fuentes was refused entry and ejected from a Chicago restaurant by its owner on a Saturday night. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Joel Gitskin was having a “pretty normal” Saturday night shift on Nov....&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;TPM – Talking Points Memo&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-02T18:31:00Z</published>
     <updated>2026-12-02T18:31:00Z</updated>
   </entry>
@@ -261,8 +333,8 @@
     <title>Treehopper: a game you play outside in NYC and San Francisco</title>
     <link rel="alternate" type="text/html" href="https://treehopper.xyz"/>
     <id>urn:sha256:5ea664e28910ce1a7b4e</id>
-    <summary type="text">A race played outside in New York and San Francisco. Be the first player to collect every tree species in either city.</summary>
-    <content type="html">&lt;p&gt;A race played outside in New York and San Francisco. Be the first player to collect every tree species in either city.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Treehopper&lt;/em&gt;&lt;/p&gt;</content>
+    <summary type="text">Treehopper is a real-world outdoor game set in New York City and San Francisco. Players compete to be the first to locate and catalog every tree species across the city using directional maps to nearby uncollected species.</summary>
+    <content type="html">&lt;p&gt;Treehopper is a real-world outdoor game set in New York City and San Francisco. Players compete to be the first to locate and catalog every tree species across the city using directional maps to nearby uncollected species. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;A race played outside in New York and San Francisco. Be the first player to collect every tree species in either city.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Treehopper&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-02T17:38:00Z</published>
     <updated>2026-12-02T17:38:00Z</updated>
   </entry>
@@ -270,8 +342,8 @@
     <title>Going Small</title>
     <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=QW_jlUn4gA8"/>
     <id>urn:sha256:c4a235103c7ff0d6862f</id>
-    <summary type="text">Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.</summary>
-    <content type="html">&lt;p&gt;Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.&lt;/p&gt;&lt;p&gt;&lt;em&gt;YouTube · Kurzgesagt – In a Nutshell&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://en.wikipedia.org/wiki/Kardashev_scale&quot;&gt;en.wikipedia.org&lt;/a&gt;, &lt;a href=&quot;https://www.ryanmercer.com/ryansthoughts/barrow-scale-explained&quot;&gt;ryanmercer.com&lt;/a&gt;, &lt;a href=&quot;https://www.amazon.com/exec/obidos/ASIN/0198518900/ref=nosim/0sil8&quot;&gt;amazon.com&lt;/a&gt;, &lt;a href=&quot;https://sites.google.com/view/sourcesbarrowscale&quot;&gt;sites.google.com&lt;/a&gt;&lt;/p&gt;</content>
+    <summary type="text">Produced by Kurzgesagt – In a Nutshell, this animated YouTube video explores advanced theoretical civilizations using the Barrow scale. It outlines how technological progress can be categorized by a civilization&#x27;s capacity to manipulate matter at increasingly smaller scales, from genes down to spacetime itself.</summary>
+    <content type="html">&lt;p&gt;Produced by Kurzgesagt – In a Nutshell, this animated YouTube video explores advanced theoretical civilizations using the Barrow scale. It outlines how technological progress can be categorized by a civilization&amp;#x27;s capacity to manipulate matter at increasingly smaller scales, from genes down to spacetime itself. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · Kurzgesagt – In a Nutshell&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://en.wikipedia.org/wiki/Kardashev_scale&quot;&gt;en.wikipedia.org&lt;/a&gt;, &lt;a href=&quot;https://www.ryanmercer.com/ryansthoughts/barrow-scale-explained&quot;&gt;ryanmercer.com&lt;/a&gt;, &lt;a href=&quot;https://www.amazon.com/exec/obidos/ASIN/0198518900/ref=nosim/0sil8&quot;&gt;amazon.com&lt;/a&gt;, &lt;a href=&quot;https://sites.google.com/view/sourcesbarrowscale&quot;&gt;sites.google.com&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-12-02T16:33:00Z</published>
     <updated>2026-12-02T16:33:00Z</updated>
   </entry>
@@ -279,7 +351,8 @@
     <title>Why we probably live in a quantum multiverse</title>
     <link rel="alternate" type="text/html" href="https://www.yahoo.com/news/science/articles/why-probably-live-quantum-multiverse-100000787.html"/>
     <id>urn:sha256:154f5d1c2aab16c9436d</id>
-    <content type="html">&lt;p&gt;&lt;em&gt;Yahoo News&lt;/em&gt;&lt;/p&gt;</content>
+    <summary type="text">Published on Yahoo News, this science article explores the quantum multiverse hypothesis. It examines how applying Schrödinger&#x27;s equation from microscopic physics to the macroscopic world leads to the prediction of multiple coexisting universes.</summary>
+    <content type="html">&lt;p&gt;Published on Yahoo News, this science article explores the quantum multiverse hypothesis. It examines how applying Schrödinger&amp;#x27;s equation from microscopic physics to the macroscopic world leads to the prediction of multiple coexisting universes. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Yahoo News&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-02T15:34:00Z</published>
     <updated>2026-12-02T15:34:00Z</updated>
   </entry>
@@ -287,8 +360,8 @@
     <title>Opinion | The Best Thing to Do With a Relative Who Has Alzheimer’s</title>
     <link rel="alternate" type="text/html" href="https://www.nytimes.com/2026/10/12/opinion/alzheimers-elderly-parent.html?unlocked_article_code=1.UlE.QJz4.4iN8-ce0RfFJ"/>
     <id>urn:sha256:9b1f1ccad5f9f0068ff0</id>
-    <summary type="text">Making a book of my dad’s train photos shifted my gaze away from all that he was losing.</summary>
-    <content type="html">&lt;p&gt;Making a book of my dad’s train photos shifted my gaze away from all that he was losing.&lt;/p&gt;</content>
+    <summary type="text">This opinion piece in The New York Times describes how compiling a book of a father&#x27;s old train photographs helped maintain a personal bond amid his cognitive decline.</summary>
+    <content type="html">&lt;p&gt;This opinion piece in The New York Times describes how compiling a book of a father&amp;#x27;s old train photographs helped maintain a personal bond amid his cognitive decline. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Making a book of my dad’s train photos shifted my gaze away from all that he was losing.&lt;/blockquote&gt;</content>
     <published>2026-12-02T00:42:00Z</published>
     <updated>2026-12-02T00:42:00Z</updated>
   </entry>
@@ -296,8 +369,8 @@
     <title>Pantone’s Color of the Year for 2027: ‘Aqua Splash’</title>
     <link rel="alternate" type="text/html" href="https://www.nytimes.com/2026/12/01/style/pantone-2027-color-aqua-splash.html?unlocked_article_code=1.UlE.s4yX.A5S-kfmN_wah"/>
     <id>urn:sha256:a27965661021bef1ef95</id>
-    <summary type="text">Dive into 2027.</summary>
-    <content type="html">&lt;p&gt;Dive into 2027.&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://en.wikipedia.org/wiki/Tiffany_Blue&quot;&gt;en.wikipedia.org&lt;/a&gt;&lt;/p&gt;</content>
+    <summary type="text">An article in The New York Times covers the announcement of Pantone&#x27;s chosen Color of the Year for 2027.</summary>
+    <content type="html">&lt;p&gt;An article in The New York Times covers the announcement of Pantone&amp;#x27;s chosen Color of the Year for 2027. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Dive into 2027.&lt;/blockquote&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://en.wikipedia.org/wiki/Tiffany_Blue&quot;&gt;en.wikipedia.org&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-12-01T23:55:00Z</published>
     <updated>2026-12-01T23:55:00Z</updated>
   </entry>
@@ -305,8 +378,8 @@
     <title>UI style guides</title>
     <link rel="alternate" type="text/html" href="https://aresluna.org/ui-style-guides"/>
     <id>urn:sha256:03926926333f8ebf2b4b</id>
-    <summary type="text">A library of every single UI style guide and guideline document</summary>
-    <content type="html">&lt;p&gt;A library of every single UI style guide and guideline document&lt;/p&gt;&lt;p&gt;&lt;em&gt;Marcin Wichary&lt;/em&gt;&lt;/p&gt;</content>
+    <summary type="text">Compiled by Marcin Wichary, this web resource gathers user interface guidelines and design documentation across computing platforms.</summary>
+    <content type="html">&lt;p&gt;Compiled by Marcin Wichary, this web resource gathers user interface guidelines and design documentation across computing platforms. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;A library of every single UI style guide and guideline document&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Marcin Wichary&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-01T23:08:00Z</published>
     <updated>2026-12-01T23:08:00Z</updated>
   </entry>
@@ -314,8 +387,8 @@
     <title>The Stone Age Masterpiece of Chauvet Cave</title>
     <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=kss72f5jxGk"/>
     <id>urn:sha256:db6ddaaaec8e764282d7</id>
-    <summary type="text">Discover the hidden secrets and stunning prehistoric artwork of Chauvet Cave.Journey into Chauvet Cave to witness breathtaking Paleolithic masterpieces. Pain...</summary>
-    <content type="html">&lt;p&gt;Discover the hidden secrets and stunning prehistoric artwork of Chauvet Cave.Journey into Chauvet Cave to witness breathtaking Paleolithic masterpieces. Pain...&lt;/p&gt;&lt;p&gt;&lt;em&gt;YouTube · NOVA PBS Official&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.pbs.org/wgbh/nova/video/stone-age-masterpiece&quot;&gt;pbs.org&lt;/a&gt;&lt;/p&gt;</content>
+    <summary type="text">A video segment published by PBS NOVA takes viewers inside Chauvet Cave to explore Paleolithic artwork created tens of thousands of years ago.</summary>
+    <content type="html">&lt;p&gt;A video segment published by PBS NOVA takes viewers inside Chauvet Cave to explore Paleolithic artwork created tens of thousands of years ago. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Discover the hidden secrets and stunning prehistoric artwork of Chauvet Cave.Journey into Chauvet Cave to witness breathtaking Paleolithic masterpieces. Pain...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · NOVA PBS Official&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.pbs.org/wgbh/nova/video/stone-age-masterpiece&quot;&gt;pbs.org&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-12-01T21:50:00Z</published>
     <updated>2026-12-01T21:50:00Z</updated>
   </entry>
@@ -332,8 +405,8 @@
     <title>Opinion | What the World’s Richest Man Did to the World’s Poorest Children</title>
     <link rel="alternate" type="text/html" href="https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html?unlocked_article_code=1.UVE.K9ua.Htpm4P5_1wSB"/>
     <id>urn:sha256:771ed43ade7770bc799a</id>
-    <summary type="text">In South Sudan, I discovered more deaths as a result of Elon Musk’s U.S.A.I.D. cuts.</summary>
-    <content type="html">&lt;p&gt;In South Sudan, I discovered more deaths as a result of Elon Musk’s U.S.A.I.D. cuts.&lt;/p&gt;</content>
+    <summary type="text">An opinion article in The New York Times examines the fatal consequences that reductions in foreign aid have had on vulnerable children in South Sudan.</summary>
+    <content type="html">&lt;p&gt;An opinion article in The New York Times examines the fatal consequences that reductions in foreign aid have had on vulnerable children in South Sudan. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;In South Sudan, I discovered more deaths as a result of Elon Musk’s U.S.A.I.D. cuts.&lt;/blockquote&gt;</content>
     <published>2026-12-01T18:09:00Z</published>
     <updated>2026-12-01T18:09:00Z</updated>
   </entry>
@@ -341,16 +414,17 @@
     <title>Michael Caine Dead: Oscar-Winning Actor Of &#x27;Hannah And Her Sisters&#x27;, &#x27;Alfie&#x27; Was 93.</title>
     <link rel="alternate" type="text/html" href="https://deadline.com/2026/12/michael-caine-dead-2-1237237066"/>
     <id>urn:sha256:45f5ef38c06234d43907</id>
-    <summary type="text">Sir Michael Caine who made 160 films in a career spanning six decades and won two Oscars for supporting roles in Hannah and Her Sisters and The Cider House Rules, died today in London. He was 93.</summary>
-    <content type="html">&lt;p&gt;Sir Michael Caine who made 160 films in a career spanning six decades and won two Oscars for supporting roles in Hannah and Her Sisters and The Cider House Rules, died today in London. He was 93.&lt;/p&gt;</content>
+    <summary type="text">Deadline reports on the death of Sir Michael Caine at age 93, looking back on a six-decade acting career that spanned 160 films and earned two Academy Awards.</summary>
+    <content type="html">&lt;p&gt;Deadline reports on the death of Sir Michael Caine at age 93, looking back on a six-decade acting career that spanned 160 films and earned two Academy Awards. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Sir Michael Caine who made 160 films in a career spanning six decades and won two Oscars for supporting roles in Hannah and Her Sisters and The Cider House Rules, died today in London. He was 93.&lt;/blockquote&gt;</content>
     <published>2026-12-01T17:25:00Z</published>
     <updated>2026-12-01T17:25:00Z</updated>
   </entry>
   <entry>
-    <title>Farming Aura Trend Latin America Farmeando Aura 5b82900616f7c4dc2a34566322ccc070</title>
+    <title>AP News Report on Aura Farming Trends</title>
     <link rel="alternate" type="text/html" href="https://apnews.com/article/farming-aura-trend-latin-america-farmeando-aura-5b82900616f7c4dc2a34566322ccc070"/>
     <id>urn:sha256:492d2e4db1f873ea6f9b</id>
-    <content type="html">&lt;p&gt;Also linked: &lt;a href=&quot;https://www.youtube.com/watch?v=5ctTVpQstC0&quot;&gt;youtube.com&lt;/a&gt;&lt;/p&gt;</content>
+    <summary type="text">A news article published by the Associated Press covering recent cultural trends surrounding aura farming.</summary>
+    <content type="html">&lt;p&gt;A news article published by the Associated Press covering recent cultural trends surrounding aura farming. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.youtube.com/watch?v=5ctTVpQstC0&quot;&gt;youtube.com&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-12-01T16:32:10Z</published>
     <updated>2026-12-01T16:32:10Z</updated>
   </entry>
@@ -358,8 +432,8 @@
     <title>Cookie Monster Tries to Meet His A.I. Mandate</title>
     <link rel="alternate" type="text/html" href="https://www.newyorker.com/magazine/2026/10/05/cookie-monster-tries-to-meet-his-ai-mandate"/>
     <id>urn:sha256:570ff352968791c56305</id>
-    <summary type="text">Me confused. Me know cookie inside and out! Now me has to use A.I. for cookie work?</summary>
-    <content type="html">&lt;p&gt;Me confused. Me know cookie inside and out! Now me has to use A.I. for cookie work?&lt;/p&gt;&lt;p&gt;&lt;em&gt;The New Yorker · Ysabel Yates&lt;/em&gt;&lt;/p&gt;</content>
+    <summary type="text">Published in The New Yorker by Ysabel Yates, this humor piece presents Cookie Monster confronting expectations to use artificial intelligence for his work.</summary>
+    <content type="html">&lt;p&gt;Published in The New Yorker by Ysabel Yates, this humor piece presents Cookie Monster confronting expectations to use artificial intelligence for his work. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Me confused. Me know cookie inside and out! Now me has to use A.I. for cookie work?&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;The New Yorker · Ysabel Yates&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-01T15:01:00Z</published>
     <updated>2026-12-01T15:01:00Z</updated>
   </entry>
@@ -367,8 +441,8 @@
     <title>Good Humans on Instagram: &quot;Citizens of the Midwest…can we agree this should be played before every sporting event? #midwest #menards #jingle #mashup #remix&quot;</title>
     <link rel="alternate" type="text/html" href="https://www.instagram.com/reels/Dcg-jsGSDbm"/>
     <id>urn:sha256:e654d84133d756f1bf1f</id>
-    <summary type="text">94K likes, 1,589 comments - higoodhumans on August 26, 2026: &quot;Citizens of the Midwest…can we agree this should be played before every sporting event? #midwest #menards #jingle #mashup #remix&quot;.</summary>
-    <content type="html">&lt;p&gt;94K likes, 1,589 comments - higoodhumans on August 26, 2026: &amp;quot;Citizens of the Midwest…can we agree this should be played before every sporting event? #midwest #menards #jingle #mashup #remix&amp;quot;.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Instagram&lt;/em&gt;&lt;/p&gt;</content>
+    <summary type="text">An Instagram video posted by higoodhumans featuring a remix mashup of the Menards jingle framed around Midwest sports culture.</summary>
+    <content type="html">&lt;p&gt;An Instagram video posted by higoodhumans featuring a remix mashup of the Menards jingle framed around Midwest sports culture. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;94K likes, 1,589 comments - higoodhumans on August 26, 2026: &amp;quot;Citizens of the Midwest…can we agree this should be played before every sporting event? #midwest #menards #jingle #mashup #remix&amp;quot;.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Instagram&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-30T22:02:00Z</published>
     <updated>2026-11-30T22:02:00Z</updated>
   </entry>
@@ -376,8 +450,8 @@
     <title>Fascists Really Believe It</title>
     <link rel="alternate" type="text/html" href="https://www.liberalcurrents.com/fascists-really-believe-it"/>
     <id>urn:sha256:e9a99b9ae7e95e99f0dd</id>
-    <summary type="text">Millions could die because of ideas intellectually and morally equivalent to the ‘lizard people’ conspiracy theory.</summary>
-    <content type="html">&lt;p&gt;Millions could die because of ideas intellectually and morally equivalent to the ‘lizard people’ conspiracy theory.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Liberal Currents&lt;/em&gt;&lt;/p&gt;</content>
+    <summary type="text">An essay published on Liberal Currents that addresses the threat of fascist belief systems and their potential consequences.</summary>
+    <content type="html">&lt;p&gt;An essay published on Liberal Currents that addresses the threat of fascist belief systems and their potential consequences. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Millions could die because of ideas intellectually and morally equivalent to the ‘lizard people’ conspiracy theory.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Liberal Currents&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-30T20:36:00Z</published>
     <updated>2026-11-30T20:36:00Z</updated>
   </entry>
@@ -385,15 +459,17 @@
     <title>Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027</title>
     <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=-2--8j4JRcI"/>
     <id>urn:sha256:88f3b915aa6520de51c0</id>
-    <summary type="text">Ryan Gosling is Kade Auberon. Experience Star Wars: Starfighter, only in theaters May 28, 2027.► SUBSCRIBE to the channel to get notified when new Star Wars ...</summary>
-    <content type="html">&lt;p&gt;Ryan Gosling is Kade Auberon. Experience Star Wars: Starfighter, only in theaters May 28, 2027.► SUBSCRIBE to the channel to get notified when new Star Wars ...&lt;/p&gt;&lt;p&gt;&lt;em&gt;YouTube · Star Wars&lt;/em&gt;&lt;/p&gt;</content>
+    <summary type="text">A YouTube teaser trailer from Star Wars promoting the film Star Wars Starfighter, starring Ryan Gosling as Kade Auberon and set for release in May 2027.</summary>
+    <content type="html">&lt;p&gt;A YouTube teaser trailer from Star Wars promoting the film Star Wars Starfighter, starring Ryan Gosling as Kade Auberon and set for release in May 2027. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Ryan Gosling is Kade Auberon. Experience Star Wars: Starfighter, only in theaters May 28, 2027.► SUBSCRIBE to the channel to get notified when new Star Wars ...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · Star Wars&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-30T19:28:00Z</published>
     <updated>2026-11-30T19:28:00Z</updated>
   </entry>
   <entry>
-    <title>How Writing Leads To Thinking February</title>
+    <title>Essay on How Writing Generates New Thoughts</title>
     <link rel="alternate" type="text/html" href="https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010"/>
     <id>urn:sha256:81eba5838f3dec3acafc</id>
+    <summary type="text">An article on historians.org discussing how the physical process of writing poetry or prose can prompt original thoughts.</summary>
+    <content type="html">&lt;p&gt;An article on historians.org discussing how the physical process of writing poetry or prose can prompt original thoughts. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;</content>
     <published>2026-11-30T18:53:00Z</published>
     <updated>2026-11-30T18:53:00Z</updated>
   </entry>
@@ -401,8 +477,8 @@
     <title>江戸時代の経路検索｜Edo-Era Journey Planner</title>
     <link rel="alternate" type="text/html" href="https://maps.chizutodesign.com/edo-routing?lang=en"/>
     <id>urn:sha256:cc69afa984cec2d976f6</id>
-    <summary type="text">街道と宿場をもとにした江戸時代の旅程。徒歩・馬・早駕籠・継飛脚での所要日数を計算します。</summary>
-    <content type="html">&lt;p&gt;街道と宿場をもとにした江戸時代の旅程。徒歩・馬・早駕籠・継飛脚での所要日数を計算します。&lt;/p&gt;&lt;p&gt;&lt;em&gt;chizutodesign&lt;/em&gt;&lt;/p&gt;</content>
+    <summary type="text">An interactive travel planner hosted on chizutodesign that calculates historical journey durations in Japan based on routes and transportation methods like walking, horses, palanquins, and couriers.</summary>
+    <content type="html">&lt;p&gt;An interactive travel planner hosted on chizutodesign that calculates historical journey durations in Japan based on routes and transportation methods like walking, horses, palanquins, and couriers. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;街道と宿場をもとにした江戸時代の旅程。徒歩・馬・早駕籠・継飛脚での所要日数を計算します。&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;chizutodesign&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-30T17:49:00Z</published>
     <updated>2026-11-30T17:49:00Z</updated>
   </entry>
@@ -417,8 +493,8 @@
     <title>Goodbye, World: The End of Programmers</title>
     <link rel="alternate" type="text/html" href="https://www.wired.com/story/goodbye-world-the-end-of-programmers"/>
     <id>urn:sha256:a2b7f9f35e547e98971f</id>
-    <summary type="text">The last thing you should ever read—and the last thing I may ever write—about the craft of coding.</summary>
-    <content type="html">&lt;p&gt;The last thing you should ever read—and the last thing I may ever write—about the craft of coding.&lt;/p&gt;&lt;p&gt;&lt;em&gt;WIRED · Sheon Han&lt;/em&gt;&lt;/p&gt;</content>
+    <summary type="text">Written by Sheon Han for WIRED, this article discusses the craft of coding and the future outlook for software developers.</summary>
+    <content type="html">&lt;p&gt;Written by Sheon Han for WIRED, this article discusses the craft of coding and the future outlook for software developers. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;The last thing you should ever read—and the last thing I may ever write—about the craft of coding.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;WIRED · Sheon Han&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-30T15:16:00Z</published>
     <updated>2026-11-30T15:16:00Z</updated>
   </entry>
@@ -810,74 +886,5 @@
     <content type="html">&lt;p&gt;The mist that bring these forests to life is beginning to drift away. What happens next?&lt;/p&gt;</content>
     <published>2026-11-18T14:49:00Z</published>
     <updated>2026-11-18T14:49:00Z</updated>
-  </entry>
-  <entry>
-    <title>3 Body Problem: Season 2 | Official Teaser | Netflix</title>
-    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=KInfw7kCPkc"/>
-    <id>urn:sha256:5f985c73be90087c625b</id>
-    <summary type="text">Hello. We haven’t spoken with you for a long time. But we’ve been watching.The Emmy-nominated blockbuster 3 Body Problem returns for a second season on Janua...</summary>
-    <content type="html">&lt;p&gt;Hello. We haven’t spoken with you for a long time. But we’ve been watching.The Emmy-nominated blockbuster 3 Body Problem returns for a second season on Janua...&lt;/p&gt;&lt;p&gt;&lt;em&gt;YouTube · Netflix&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-18T02:57:00Z</published>
-    <updated>2026-11-18T02:57:00Z</updated>
-  </entry>
-  <entry>
-    <title>Beyond Red vs. Blue: The Political Typology</title>
-    <link rel="alternate" type="text/html" href="https://www.pewresearch.org/politics/2026/06/10/beyond-red-vs-blue-the-political-typology"/>
-    <id>urn:sha256:2f129550b97893f12583</id>
-    <summary type="text">Our typology sorts the public into nine groups based on their political and cultural values, not their party – painting a picture of American politics with far more than two colors.</summary>
-    <content type="html">&lt;p&gt;Our typology sorts the public into nine groups based on their political and cultural values, not their party – painting a picture of American politics with far more than two colors.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Pew Research Center · Jocelyn Kiley&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-17T22:00:00Z</published>
-    <updated>2026-11-17T22:00:00Z</updated>
-  </entry>
-  <entry>
-    <title>An Inconvenient Life</title>
-    <link rel="alternate" type="text/html" href="https://www.lyndsayrush.com"/>
-    <id>urn:sha256:e3e9db6248025286bf4a</id>
-    <content type="html">&lt;p&gt;&lt;em&gt;Lyndsay Rush&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.instagram.com/maryoliversdrunkcousin&quot;&gt;instagram.com&lt;/a&gt;, &lt;a href=&quot;https://bookshop.org/book/9781250464156&quot;&gt;bookshop.org&lt;/a&gt;, &lt;a href=&quot;https://www.instagram.com/p/DfpcC81TYTx&quot;&gt;instagram.com&lt;/a&gt;&lt;/p&gt;</content>
-    <published>2026-11-17T20:41:00Z</published>
-    <updated>2026-11-17T20:41:00Z</updated>
-  </entry>
-  <entry>
-    <title>Jean-Michel Basquiat | Official Trailer | Netflix</title>
-    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=eLuySKwDvhM"/>
-    <id>urn:sha256:c6d373c6573f83d87d5e</id>
-    <summary type="text">Jean-Michel Basquiat is a reclamation of what has been lost in the legacy of a globally renowned artist. Through untold memories from his family, never-befor...</summary>
-    <content type="html">&lt;p&gt;Jean-Michel Basquiat is a reclamation of what has been lost in the legacy of a globally renowned artist. Through untold memories from his family, never-befor...&lt;/p&gt;&lt;p&gt;&lt;em&gt;YouTube · Netflix&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-17T19:56:00Z</published>
-    <updated>2026-11-17T19:56:00Z</updated>
-  </entry>
-  <entry>
-    <title>Colorwork Chart Designer</title>
-    <link rel="alternate" type="text/html" href="https://knithub.nl"/>
-    <id>urn:sha256:42dce74fe97ab41c6251</id>
-    <summary type="text">Create, share, and discover colorwork knitting charts. A platform for knitters and crafters to design patterns with a powerful grid-based chart editor.</summary>
-    <content type="html">&lt;p&gt;Create, share, and discover colorwork knitting charts. A platform for knitters and crafters to design patterns with a powerful grid-based chart editor.&lt;/p&gt;&lt;p&gt;&lt;em&gt;knithub&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-17T19:04:00Z</published>
-    <updated>2026-11-17T19:04:00Z</updated>
-  </entry>
-  <entry>
-    <title>AI Text Message Analysis Friendship</title>
-    <link rel="alternate" type="text/html" href="https://www.theatlantic.com/family/2026/11/ai-text-message-analysis-friendship/689436?gift=j9r7avb6p-KY8zdjhsiSZ0vdL7JR3mcYT2o6tHonL1Q"/>
-    <id>urn:sha256:f421b9a27d51c9f1cbc5</id>
-    <published>2026-11-17T18:18:00Z</published>
-    <updated>2026-11-17T18:18:00Z</updated>
-  </entry>
-  <entry>
-    <title>Why Rich People Used To Collect Unicorn Horns</title>
-    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=1AdRE5qFzuE"/>
-    <id>urn:sha256:1007886d4954a5cde8c1</id>
-    <summary type="text">Support The Nerdwriter on PATREON: https://www.patreon.com/c/nerdwriterProduced in collaboration with the National Gallery of Art Production Studio. For more...</summary>
-    <content type="html">&lt;p&gt;Support The Nerdwriter on PATREON: https://www.patreon.com/c/nerdwriterProduced in collaboration with the National Gallery of Art Production Studio. For more...&lt;/p&gt;&lt;p&gt;&lt;em&gt;YouTube · Nerdwriter1&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://web.archive.org/web/20060211201041/http://blogs.msdn.com/korbyp/archive/2004/03/14/89417.aspx&quot;&gt;web.archive.org&lt;/a&gt;, &lt;a href=&quot;http://www.juliandibbell.com/articles/feed_blogger&quot;&gt;juliandibbell.com&lt;/a&gt;&lt;/p&gt;</content>
-    <published>2026-11-17T17:10:00Z</published>
-    <updated>2026-11-17T17:10:00Z</updated>
-  </entry>
-  <entry>
-    <title>Preserving 30 Years of Salon Journalism</title>
-    <link rel="alternate" type="text/html" href="https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism"/>
-    <id>urn:sha256:53d7142e81a3530c8391</id>
-    <summary type="text">When Salon launched in 1995, the web was still finding its voice. One of the first major publications born on the internet, Salon helped define a new kind of digital journalism, bringing together politics, culture, criticism, and ideas for a generation of online readers. After 31 years, Salon has announced that it is ceasing publication.</summary>
-    <content type="html">&lt;p&gt;When Salon launched in 1995, the web was still finding its voice. One of the first major publications born on the internet, Salon helped define a new kind of digital journalism, bringing together politics, culture, criticism, and ideas for a generation of online readers. After 31 years, Salon has announced that it is ceasing publication.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Internet Archive Blogs - Updates from the Internet Archive · Chris Freeland&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://wayback-labs.sf.archive.org/salon-explorer&quot;&gt;wayback-labs.sf.archive.org&lt;/a&gt;, &lt;a href=&quot;https://www.salon.com/2026/11/05/goodbye-from-salon&quot;&gt;salon.com&lt;/a&gt;&lt;/p&gt;</content>
-    <published>2026-11-17T16:18:00Z</published>
-    <updated>2026-11-17T16:18:00Z</updated>
   </entry>
 </feed>
