@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-09T15:41:31Z</updated>
+  <updated>2026-12-09T17:48:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Kodak brings back microfilm as organizations seek nondigital ways of record-keeping</title>
+    <link rel="alternate" type="text/html" href="https://www.nbcnews.com/tech/security/kodak-brings-back-microfilm-organizations-seek-nondigital-ways-record-rcna613564"/>
+    <id>urn:sha256:4359ac7a965da263eb9d</id>
+    <summary type="text">An NBC News article details how Kodak is resuming microfilm production in response to growing demand from institutions like libraries and government agencies. As digital vulnerabilities rise, these organizations are turning to physical analog storage to ensure long-term record preservation without cyber risks.</summary>
+    <content type="html">&lt;p&gt;An NBC News article details how Kodak is resuming microfilm production in response to growing demand from institutions like libraries and government agencies. As digital vulnerabilities rise, these organizations are turning to physical analog storage to ensure long-term record preservation without cyber risks. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;The legacy photography and imaging company is betting on a return to analog storage as institutions rethink their strategy for protecting important records from digital vulnerabilities.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;NBC News&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-09T17:48:00Z</published>
+    <updated>2026-12-09T17:48:00Z</updated>
+  </entry>
   <entry>
     <title>the city, then and now</title>
     <link rel="alternate" type="text/html" href="https://oldermaps.com"/>
@@ -881,12 +890,5 @@
     <content type="html">&lt;p&gt;&lt;em&gt;Tal Danino Art&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.taldaninoart.com/microuniverse&quot;&gt;taldaninoart.com&lt;/a&gt;, &lt;a href=&quot;https://bookshop.org/book/9780847899869&quot;&gt;bookshop.org&lt;/a&gt;, &lt;a href=&quot;https://www.amazon.com/exec/obidos/ASIN/0847899861/ref=nosim/0sil8&quot;&gt;amazon.com&lt;/a&gt;, &lt;a href=&quot;https://ideas.ted.com/gallery-the-most-beautiful-bacteria-youll-ever-see&quot;&gt;ideas.ted.com&lt;/a&gt;, &lt;a href=&quot;https://www.theguardian.com/artanddesign/gallery/2024/may/18/beautiful-bacteria-encounters-in-the-microuniverse-tal-danino&quot;&gt;theguardian.com&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-11-18T16:44:00Z</published>
     <updated>2026-11-18T16:44:00Z</updated>
-  </entry>
-  <entry>
-    <title>Hitler Langer CIA Psychoanalysis</title>
-    <link rel="alternate" type="text/html" href="https://www.theatlantic.com/ideas/2026/11/hitler-langer-cia-psychoanalysis/689434?gift=j9r7avb6p-KY8zdjhsiSZ0YW_osJfgNoaxANl6zlEhg"/>
-    <id>urn:sha256:eba648a177cb4f1bd5e5</id>
-    <published>2026-11-18T15:51:00Z</published>
-    <updated>2026-11-18T15:51:00Z</updated>
   </entry>
 </feed>
