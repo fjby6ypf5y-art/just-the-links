@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-09T23:13:00Z</updated>
+  <updated>2026-12-10T00:37:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Barack Obama’s Favorite Books for 2026</title>
+    <link rel="alternate" type="text/html" href="https://bsky.app/profile/barackobama.bsky.social/post/3n46wuf5kas2r"/>
+    <id>urn:sha256:e1280d23fbab3428b617</id>
+    <summary type="text">A Bluesky post by former U.S. President Barack Obama sharing his favorite book recommendations of the year. The list highlights his curated selections across fiction and non-fiction for holiday reading.</summary>
+    <content type="html">&lt;p&gt;A Bluesky post by former U.S. President Barack Obama sharing his favorite book recommendations of the year. The list highlights his curated selections across fiction and non-fiction for holiday reading. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Before everyone checks out for the holidays, I want to share some of the books, movies, and music I’ve enjoyed this year. First up: the books. I hope you discover something new to add to your reading list.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Bluesky Social&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://bookshop.org/book/9781668062173&quot;&gt;bookshop.org&lt;/a&gt;, &lt;a href=&quot;https://www.amazon.com/exec/obidos/ASIN/1668062178/ref=nosim/0sil8&quot;&gt;amazon.com&lt;/a&gt;, &lt;a href=&quot;https://www.awin1.com/cread.php?awinmid=25361&amp;amp;awinaffid=1677195&amp;amp;ued=https%3A%2F%2Flibro.fm%2Faudiobooks%2F9781668110638&quot;&gt;awin1.com&lt;/a&gt;, &lt;a href=&quot;https://bookshop.org/book/9780525659181&quot;&gt;bookshop.org&lt;/a&gt;, &lt;a href=&quot;https://www.amazon.com/exec/obidos/ASIN/0525659188/ref=nosim/0sil8&quot;&gt;amazon.com&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-10T00:37:00Z</published>
+    <updated>2026-12-10T00:37:00Z</updated>
+  </entry>
   <entry>
     <title>There Will Be Blood in concert - The Hallé</title>
     <link rel="alternate" type="text/html" href="https://halle.co.uk/event/there-will-be-blood-in-concert"/>
@@ -886,14 +895,5 @@
     <content type="html">&lt;p&gt;2,693 likes, 131 comments - cozylifediary on November 5, 2026: &amp;quot;Not a topic I post about a lot here because to be honest up until recently I truly didn’t understand what was happening 😅 I was just in a happy little bubble absorbing all of the lovely things about this new country and being settled with my husband…and then some realities just hit me like a ton of bricks. Just wanted to get this out of my mind and into the world and hopefully it’ll serve as a reminder to anyone else struggling to…&lt;/p&gt;&lt;p&gt;&lt;em&gt;Instagram&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-19T15:26:00Z</published>
     <updated>2026-11-19T15:26:00Z</updated>
-  </entry>
-  <entry>
-    <title>I’m an artist who works with glass – here’s how the physics and chemistry of glassblowing work</title>
-    <link rel="alternate" type="text/html" href="https://theconversation.com/im-an-artist-who-works-with-glass-heres-how-the-physics-and-chemistry-of-glassblowing-work-293644"/>
-    <id>urn:sha256:e4e9de0e098a62b12cbd</id>
-    <summary type="text">From colorful orbs to delicate spirals, heating and manipulating glass allows artists to create beautiful translucent sculptures.</summary>
-    <content type="html">&lt;p&gt;From colorful orbs to delicate spirals, heating and manipulating glass allows artists to create beautiful translucent sculptures.&lt;/p&gt;&lt;p&gt;&lt;em&gt;The Conversation · Suzanne Peck&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-19T14:38:00Z</published>
-    <updated>2026-11-19T14:38:00Z</updated>
   </entry>
 </feed>
