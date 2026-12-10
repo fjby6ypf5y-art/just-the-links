@@ -2,9 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-10T15:40:00Z</updated>
+  <updated>2026-12-10T17:55:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>The Odyssey’s Visual Effects</title>
+    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=VEU9d_mmZRw"/>
+    <id>urn:sha256:ded7ffd7fd80a4743673</id>
+    <summary type="text">Universal Pictures presents a behind-the-scenes video showcasing the visual effects created for Christopher Nolan&#x27;s epic film, The Odyssey. The featurette highlights the movie&#x27;s use of novel IMAX film technology and worldwide location shooting.</summary>
+    <content type="html">&lt;p&gt;Universal Pictures presents a behind-the-scenes video showcasing the visual effects created for Christopher Nolan&amp;#x27;s epic film, The Odyssey. The featurette highlights the movie&amp;#x27;s use of novel IMAX film technology and worldwide location shooting. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;The OdysseyChristopher Nolan’s next film, The Odyssey, is a mythic action epic shot across the world using brand new IMAX® film technology. The film brings H...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · Universal Pictures&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-10T17:55:00Z</published>
+    <updated>2026-12-10T17:55:00Z</updated>
+  </entry>
+  <entry>
+    <title>The Atlantic on Cosmetic Surgery and Facial Aging</title>
+    <link rel="alternate" type="text/html" href="https://www.theatlantic.com/health/2026/12/no-age-face-plastic-surgery/689692?gift=j9r7avb6p-KY8zdjhsiSZwgv08p86t-BYD6TujoH8MY"/>
+    <id>urn:sha256:24bf0138e18d81b190c4</id>
+    <summary type="text">An article published in the health section of The Atlantic explores modern plastic surgery trends and cosmetic procedures that make a person&#x27;s age difficult to determine.</summary>
+    <content type="html">&lt;p&gt;An article published in the health section of The Atlantic explores modern plastic surgery trends and cosmetic procedures that make a person&amp;#x27;s age difficult to determine. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <published>2026-12-10T16:33:00Z</published>
+    <updated>2026-12-10T16:33:00Z</updated>
+  </entry>
   <entry>
     <title>🔎 The rare samples in Radiohead’s “Idioteque”</title>
     <link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/vYV02ObXmlA"/>
@@ -877,23 +895,5 @@
     <id>urn:sha256:aca328687680e59d7481</id>
     <published>2026-11-19T18:16:00Z</published>
     <updated>2026-11-19T18:16:00Z</updated>
-  </entry>
-  <entry>
-    <title>The end of the beginning</title>
-    <link rel="alternate" type="text/html" href="https://www.robinsloan.com/lab/end-of-the-beginning"/>
-    <id>urn:sha256:297d97b26a792f97ab7e</id>
-    <summary type="text">The work begins.</summary>
-    <content type="html">&lt;p&gt;The work begins.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Robin Sloan&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-19T17:28:00Z</published>
-    <updated>2026-11-19T17:28:00Z</updated>
-  </entry>
-  <entry>
-    <title>weird little apps</title>
-    <link rel="alternate" type="text/html" href="https://weirdlittleapps.com"/>
-    <id>urn:sha256:0223d31fffbe2e6c6bce</id>
-    <summary type="text">a hand-picked collection of small, strange software.</summary>
-    <content type="html">&lt;p&gt;a hand-picked collection of small, strange software.&lt;/p&gt;&lt;p&gt;&lt;em&gt;weird little apps&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-19T16:39:00Z</published>
-    <updated>2026-11-19T16:39:00Z</updated>
   </entry>
 </feed>
