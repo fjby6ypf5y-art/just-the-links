@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-10T19:33:00Z</updated>
+  <updated>2026-12-10T22:58:11Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Magnified Sand</title>
+    <link rel="alternate" type="text/html" href="https://magnifiedsand.com"/>
+    <id>urn:sha256:a32b6ca7679ed47230f4</id>
+    <summary type="text">Created by Robert Maronpot, this website showcases high-magnification photography of sand grains collected from around the world. The close-up images reveal the diverse geological origins, mineral structures, and microscopic marine shells present in individual sand particles.</summary>
+    <content type="html">&lt;p&gt;Created by Robert Maronpot, this website showcases high-magnification photography of sand grains collected from around the world. The close-up images reveal the diverse geological origins, mineral structures, and microscopic marine shells present in individual sand particles. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Under microscopic magnification, the unique beauty and individual character of sand grains reveal a diverse origin reflecting geological history and marine life biodiversity. Sand is everywhere on earth – on our beaches, in our deserts, and on the bottoms of lakes, rivers and oceans. Sand particles are coarser than silt but finer than gravel, ranging in&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Magnified Sand&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://magnifiedsand.com/product/the-hidden-beauty-of-sand&quot;&gt;magnifiedsand.com&lt;/a&gt;, &lt;a href=&quot;https://www.splendidsands.com&quot;&gt;splendidsands.com&lt;/a&gt;, &lt;a href=&quot;https://en.wikipedia.org/wiki/Coastline_paradox&quot;&gt;en.wikipedia.org&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-10T22:58:11Z</published>
+    <updated>2026-12-10T22:58:11Z</updated>
+  </entry>
   <entry>
     <title>Rico Becker (@ricobeck.bsky.social)</title>
     <link rel="alternate" type="text/html" href="https://bsky.app/profile/ricobeck.bsky.social/post/3n46t7bk7es2q"/>
@@ -888,14 +897,5 @@
     <content type="html">&lt;p&gt;&lt;em&gt;NASA Science&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-19T21:20:00Z</published>
     <updated>2026-11-19T21:20:00Z</updated>
-  </entry>
-  <entry>
-    <title>Life Feeling Too Expensive? It’s Not Just You. And It’s Not Just Inflation.</title>
-    <link rel="alternate" type="text/html" href="https://www.nytimes.com/interactive/2026/10/21/us/inflation-prices-real-estate-child-care-affordabilty.html?unlocked_article_code=1.RFE.l7Jb.xozoRc_fEOPU"/>
-    <id>urn:sha256:2f1656bc497a48100a40</id>
-    <summary type="text">Affordability is expected to be a major issue for younger voters in the midterms. Here’s a snapshot of some reasons people are feeling pinched.</summary>
-    <content type="html">&lt;p&gt;Affordability is expected to be a major issue for younger voters in the midterms. Here’s a snapshot of some reasons people are feeling pinched.&lt;/p&gt;</content>
-    <published>2026-11-19T18:58:00Z</published>
-    <updated>2026-11-19T18:58:00Z</updated>
   </entry>
 </feed>
