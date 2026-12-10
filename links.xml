@@ -2,9 +2,36 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-09T20:18:00Z</updated>
+  <updated>2026-12-09T23:13:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>There Will Be Blood in concert - The Hallé</title>
+    <link rel="alternate" type="text/html" href="https://halle.co.uk/event/there-will-be-blood-in-concert"/>
+    <id>urn:sha256:68dc449a7d750e681176</id>
+    <summary type="text">An event listing published by The Hallé for a concert performance featuring the film There Will Be Blood.</summary>
+    <content type="html">&lt;p&gt;An event listing published by The Hallé for a concert performance featuring the film There Will Be Blood. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;The Hallé&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-09T23:13:00Z</published>
+    <updated>2026-12-09T23:13:00Z</updated>
+  </entry>
+  <entry>
+    <title>Lego Partnership Explorer</title>
+    <link rel="alternate" type="text/html" href="https://www.acquired.fm/episodes/lego"/>
+    <id>urn:sha256:1145877a0bebfc9c64ca</id>
+    <summary type="text">This episode from the Acquired podcast traces the history of the Lego Group from its origins as a Danish toy workshop to a global corporate leader. It covers the development of the interlocking brick system, the company&#x27;s financial crisis in 2003, and its ultimate business growth.</summary>
+    <content type="html">&lt;p&gt;This episode from the Acquired podcast traces the history of the Lego Group from its origins as a Danish toy workshop to a global corporate leader. It covers the development of the interlocking brick system, the company&amp;#x27;s financial crisis in 2003, and its ultimate business growth. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Ole Kirk Christiansen’s Danish toy workshop became the Lego Group — inventing the interlocking plastic brick and a modular “System in Play,” surviving near-bankruptcy in 2003, and growing into the world’s largest toy company and most trusted corporate brand.&lt;/blockquote&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://research.acquired.fm/lego&quot;&gt;research.acquired.fm&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-09T22:10:00Z</published>
+    <updated>2026-12-09T22:10:00Z</updated>
+  </entry>
+  <entry>
+    <title>Erykah Badu &amp; The Alchemist: Tiny Desk Concert</title>
+    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=kucLcpuwcY4"/>
+    <id>urn:sha256:0ce4cb39d1c60bb1655f</id>
+    <summary type="text">A YouTube video published by NPR Music showcasing a Tiny Desk Concert performance by musicians Erykah Badu and The Alchemist.</summary>
+    <content type="html">&lt;p&gt;A YouTube video published by NPR Music showcasing a Tiny Desk Concert performance by musicians Erykah Badu and The Alchemist. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Bobby Carter | December 7, 2026Recently, Erykah Badu compared her older music to Tupperware: Those songs are so well made and long-lasting that the audience ...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · NPR Music&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-09T21:03:00Z</published>
+    <updated>2026-12-09T21:03:00Z</updated>
+  </entry>
   <entry>
     <title>A Look Back at 10 Years of Billie Eilish | Vanity Fair</title>
     <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=KYTr1BAa9bU"/>
@@ -868,29 +895,5 @@
     <content type="html">&lt;p&gt;From colorful orbs to delicate spirals, heating and manipulating glass allows artists to create beautiful translucent sculptures.&lt;/p&gt;&lt;p&gt;&lt;em&gt;The Conversation · Suzanne Peck&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-19T14:38:00Z</published>
     <updated>2026-11-19T14:38:00Z</updated>
-  </entry>
-  <entry>
-    <title>What Are People For</title>
-    <link rel="alternate" type="text/html" href="https://www.whatarepeoplefor.com"/>
-    <id>urn:sha256:bd780c5b13f4b5bb77e9</id>
-    <content type="html">&lt;p&gt;&lt;em&gt;What Are People For&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-18T21:44:00Z</published>
-    <updated>2026-11-18T21:44:00Z</updated>
-  </entry>
-  <entry>
-    <title>What Happens to Your Body When You Die?</title>
-    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=fEjvSbI_PT4"/>
-    <id>urn:sha256:64d417bc38af2e0838a5</id>
-    <summary type="text">To get started planning a career that works on one of the world’s most pressing problems, sign up now at https://80000hours.org/inanutshellGet cozy with our ...</summary>
-    <content type="html">&lt;p&gt;To get started planning a career that works on one of the world’s most pressing problems, sign up now at https://80000hours.org/inanutshellGet cozy with our ...&lt;/p&gt;&lt;p&gt;&lt;em&gt;YouTube · Kurzgesagt – In a Nutshell&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-18T20:51:00Z</published>
-    <updated>2026-11-18T20:51:00Z</updated>
-  </entry>
-  <entry>
-    <title>Aquaterra Ancient Human Migration</title>
-    <link rel="alternate" type="text/html" href="https://www.theatlantic.com/magazine/2026/12/aquaterra-ancient-human-migration/689029?gift=j9r7avb6p-KY8zdjhsiSZ2666EAn_CzzJj2TMTzfdA8"/>
-    <id>urn:sha256:9a091ce0427ce99483ef</id>
-    <published>2026-11-18T19:44:00Z</published>
-    <updated>2026-11-18T19:44:00Z</updated>
   </entry>
 </feed>
