@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-10T17:55:00Z</updated>
+  <updated>2026-12-10T19:33:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Rico Becker (@ricobeck.bsky.social)</title>
+    <link rel="alternate" type="text/html" href="https://bsky.app/profile/ricobeck.bsky.social/post/3n46t7bk7es2q"/>
+    <id>urn:sha256:b25dfceb2c572bf283e8</id>
+    <summary type="text">Developer Rico Becker created a Bluesky client tailored for the Playdate handheld system. The app enables users to scroll through their social media timeline using the device&#x27;s physical crank and converts images into 1-bit graphics directly on the console.</summary>
+    <content type="html">&lt;p&gt;Developer Rico Becker created a Bluesky client tailored for the Playdate handheld system. The app enables users to scroll through their social media timeline using the device&amp;#x27;s physical crank and converts images into 1-bit graphics directly on the console. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Nobody: Me: Hey, I made a Bluesky client for #Playdate! 😂 I always wanted to crank through my timeline. You need to crank to create a sing in key, individual token is transferred encrypted and refreshed on device. Images are loaded and converted on device into 1-bit. #BuildInPublic #indydev&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Bluesky Social&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-10T19:33:00Z</published>
+    <updated>2026-12-10T19:33:00Z</updated>
+  </entry>
   <entry>
     <title>The Odyssey’s Visual Effects</title>
     <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=VEU9d_mmZRw"/>
@@ -888,12 +897,5 @@
     <content type="html">&lt;p&gt;Affordability is expected to be a major issue for younger voters in the midterms. Here’s a snapshot of some reasons people are feeling pinched.&lt;/p&gt;</content>
     <published>2026-11-19T18:58:00Z</published>
     <updated>2026-11-19T18:58:00Z</updated>
-  </entry>
-  <entry>
-    <title>Love Stories Romance Novels</title>
-    <link rel="alternate" type="text/html" href="https://www.theatlantic.com/books/2026/10/love-stories-romance-novels/688079?gift=j9r7avb6p-KY8zdjhsiSZwHR1eO4tBS01zD-8w9llbw"/>
-    <id>urn:sha256:aca328687680e59d7481</id>
-    <published>2026-11-19T18:16:00Z</published>
-    <updated>2026-11-19T18:16:00Z</updated>
   </entry>
 </feed>
