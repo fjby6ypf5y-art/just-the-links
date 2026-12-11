@@ -2,9 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-11T20:42:00Z</updated>
+  <updated>2026-12-11T22:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>John Bull (@garius.eurosky.social)</title>
+    <link rel="alternate" type="text/html" href="https://bsky.app/profile/garius.eurosky.social/post/3n4etidrhkk2f"/>
+    <id>urn:sha256:57131afd9a91ff4b6d9e</id>
+    <summary type="text">A post on Bluesky by user John Bull asks readers to estimate their age based on how much RAM their very first computer had, offering choices ranging from 1 KB to 128 KB.</summary>
+    <content type="html">&lt;p&gt;A post on Bluesky by user John Bull asks readers to estimate their age based on how much RAM their very first computer had, offering choices ranging from 1 KB to 128 KB. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;How much RAM your first computer had tells me your age. A) 1kb B) 4kb C) 64kb D) 128kb (figured that Tweet doing the rounds needed an official BlueSky edition)&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Bluesky Social&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://bsky.app/profile/dustin.nz/post/3n4e54y26nk25&quot;&gt;bsky.app&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-11T22:00:00Z</published>
+    <updated>2026-12-11T22:00:00Z</updated>
+  </entry>
+  <entry>
+    <title>Lost John le Carré novella featuring George Smiley ‘at his most subtle’ discovered in Oxford</title>
+    <link rel="alternate" type="text/html" href="https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford"/>
+    <id>urn:sha256:f6c96cfd186acd400120</id>
+    <summary type="text">An article from The Guardian reports on the discovery of a forgotten 1968 George Smiley novella titled The End of the Line. An academic uncovered the work while researching a television play, and it is scheduled for publication.</summary>
+    <content type="html">&lt;p&gt;An article from The Guardian reports on the discovery of a forgotten 1968 George Smiley novella titled The End of the Line. An academic uncovered the work while researching a television play, and it is scheduled for publication. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;The End of the Line, written in 1968, was found by an academic researching a forgotten TV play and will be published next year&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;the Guardian&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-11T21:27:00Z</published>
+    <updated>2026-12-11T21:27:00Z</updated>
+  </entry>
   <entry>
     <title>Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier</title>
     <link rel="alternate" type="text/html" href="https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier"/>
@@ -884,23 +902,5 @@
     <content type="html">&lt;p&gt;A fan-run archive of Nine Inch Nails concerts, setlists, recordings, posters and photos from 1988 to today.&lt;/p&gt;&lt;p&gt;&lt;em&gt;NIN Live&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-20T21:15:00Z</published>
     <updated>2026-11-20T21:15:00Z</updated>
-  </entry>
-  <entry>
-    <title>Fragmented Landscapes</title>
-    <link rel="alternate" type="text/html" href="https://www.joostvandebrug.com"/>
-    <id>urn:sha256:d7273dd1c13792c5a662</id>
-    <summary type="text">Joost Vandebrug is a Dutch artist based in Antwerp, exploring perception, memory and the instability of images through photography and constructed landscapes.</summary>
-    <content type="html">&lt;p&gt;Joost Vandebrug is a Dutch artist based in Antwerp, exploring perception, memory and the instability of images through photography and constructed landscapes.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Joost Vandebrug&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.instagram.com/p/DRkFOnQiBTC&quot;&gt;instagram.com&lt;/a&gt;, &lt;a href=&quot;https://www.instagram.com/joost_vandebrug&quot;&gt;instagram.com&lt;/a&gt;, &lt;a href=&quot;https://yhaduong.com&quot;&gt;yhaduong.com&lt;/a&gt;&lt;/p&gt;</content>
-    <published>2026-11-20T19:53:00Z</published>
-    <updated>2026-11-20T19:53:00Z</updated>
-  </entry>
-  <entry>
-    <title>How everything became fake</title>
-    <link rel="alternate" type="text/html" href="https://buttondown.com/fake/archive/001-how-everything-became-fake?ref=undermanager.com"/>
-    <id>urn:sha256:4f27bb6461872d09d268</id>
-    <summary type="text">And why a North Korean spy started my quest to uncover the long, strange history of unreality.</summary>
-    <content type="html">&lt;p&gt;And why a North Korean spy started my quest to uncover the long, strange history of unreality.&lt;/p&gt;</content>
-    <published>2026-11-20T18:51:00Z</published>
-    <updated>2026-11-20T18:51:00Z</updated>
   </entry>
 </feed>
