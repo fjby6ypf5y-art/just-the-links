@@ -2,9 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-11T18:21:53Z</updated>
+  <updated>2026-12-11T19:58:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>An analysis of 52,109 letters to Santa</title>
+    <link rel="alternate" type="text/html" href="https://pudding.cool/2026/12/santa"/>
+    <id>urn:sha256:b388649ee744a3c94602</id>
+    <summary type="text">Published by The Pudding, this project analyzes over 50,000 letters written to Santa Claus. It examines unusual requests alongside 132 different spelling variations of the word Christmas.</summary>
+    <content type="html">&lt;p&gt;Published by The Pudding, this project analyzes over 50,000 letters written to Santa Claus. It examines unusual requests alongside 132 different spelling variations of the word Christmas. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;I found everything from 132 ways to misspell “Christmas” to requests for things Santa can’t bring.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;The Pudding&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-11T19:58:00Z</published>
+    <updated>2026-12-11T19:58:00Z</updated>
+  </entry>
+  <entry>
+    <title>Exploration of Why Green Mammals Do Not Exist</title>
+    <link rel="alternate" type="text/html" href="https://thekidshouldseethis.com/post/why-arent-mammals-green"/>
+    <id>urn:sha256:a2c1153d10f87b57f1e6</id>
+    <summary type="text">Published on The Kid Should See This, this educational article examines why mammals never evolved green fur. It considers why green camouflage is absent in mammals even in environments where it would provide a distinct advantage.</summary>
+    <content type="html">&lt;p&gt;Published on The Kid Should See This, this educational article examines why mammals never evolved green fur. It considers why green camouflage is absent in mammals even in environments where it would provide a distinct advantage. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <published>2026-12-11T19:20:00Z</published>
+    <updated>2026-12-11T19:20:00Z</updated>
+  </entry>
   <entry>
     <title>Teaser Trailer for Neuromancer</title>
     <link rel="alternate" type="text/html" href="https://tv.apple.com/us/show/neuromancer/umc.cmc.ym2z4w07kwsi1wywwxtyckr"/>
@@ -884,21 +902,5 @@
     <content type="html">&lt;p&gt;This month, the governor of California commuted the death sentences of 548 people on death row in that state to life in prison without the option of parole. “&lt;/p&gt;&lt;p&gt;&lt;em&gt;Tufts Now&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-20T17:58:00Z</published>
     <updated>2026-11-20T17:58:00Z</updated>
-  </entry>
-  <entry>
-    <title>MSN</title>
-    <link rel="alternate" type="text/html" href="https://www.msn.com/en-us/science/mathematics/anthropic-mathematician-claims-ai-assisted-proof-of-the-riemann-hypothesis/ar-AA2hRFR9"/>
-    <id>urn:sha256:f8fb73725fd0b733a84a</id>
-    <published>2026-11-20T16:15:00Z</published>
-    <updated>2026-11-20T16:15:00Z</updated>
-  </entry>
-  <entry>
-    <title>The Buddhist A.I. Sect That Wants to Take Over Silicon Valley</title>
-    <link rel="alternate" type="text/html" href="https://www.newyorker.com/magazine/2026/11/23/the-buddhist-ai-sect-that-wants-to-take-over-silicon-valley"/>
-    <id>urn:sha256:50559ca0b33ed8453ab5</id>
-    <summary type="text">The Buddhist sect MAPLE promises to teach us how to live in the age of A.I. Its secret mission is much stranger.</summary>
-    <content type="html">&lt;p&gt;The Buddhist sect MAPLE promises to teach us how to live in the age of A.I. Its secret mission is much stranger.&lt;/p&gt;&lt;p&gt;&lt;em&gt;The New Yorker · Sam Kriss&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-20T15:52:00Z</published>
-    <updated>2026-11-20T15:52:00Z</updated>
   </entry>
 </feed>
