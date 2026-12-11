@@ -2,9 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-11T01:59:00Z</updated>
+  <updated>2026-12-11T17:15:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Bitcoin Typefaces: Designing the Bitcoin Symbol</title>
+    <link rel="alternate" type="text/html" href="https://www.breen.studio/blog/bitcoin-typefaces"/>
+    <id>urn:sha256:980bda720358ce0ce3e8</id>
+    <summary type="text">Breen Studio shares design notes on creating custom Bitcoin symbols for 100 different typefaces. The project involved analyzing existing currency symbols within each font to craft matching Bitcoin signs for a print.</summary>
+    <content type="html">&lt;p&gt;Breen Studio shares design notes on creating custom Bitcoin symbols for 100 different typefaces. The project involved analyzing existing currency symbols within each font to craft matching Bitcoin signs for a print. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Design notes behind Breen’s Bitcoin typeface print: adapting the Bitcoin symbol to 100 typefaces by studying their existing currency signs.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Breen Studio&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-11T17:15:00Z</published>
+    <updated>2026-12-11T17:15:00Z</updated>
+  </entry>
+  <entry>
+    <title>Reddit</title>
+    <link rel="alternate" type="text/html" href="https://www.reddit.com/r/keitruck/comments/1quv3j2/i_built_my_dream_kei_truck_in_lego"/>
+    <id>urn:sha256:f9c7809236515687adb7</id>
+    <summary type="text">A thread on Reddit&#x27;s keitruck community features a custom-built Lego model of a Japanese kei truck.</summary>
+    <content type="html">&lt;p&gt;A thread on Reddit&amp;#x27;s keitruck community features a custom-built Lego model of a Japanese kei truck. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <published>2026-12-11T16:20:39Z</published>
+    <updated>2026-12-11T16:20:39Z</updated>
+  </entry>
   <entry>
     <title>Teaser Trailer for Spaceballs: The New One</title>
     <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=ykEF7XkoZUY"/>
@@ -882,21 +900,5 @@
     <content type="html">&lt;p&gt;Jay DeFeo began this monumental work simply as an “idea that had a center to it.” Initially, the painting measured approximately 9 x 7 feet and was called Deathrose, but in 1959, the artist transferred the work onto a larger canvas with the help of friends. She continued to work on The Rose for the next seven years, applying thick paint, then chiseling it away, inserting wooden dowels to help support the heavier areas of impasto. Now nearly eleven feet tall and weighing over a ton, the work’s…&lt;/p&gt;&lt;p&gt;&lt;em&gt;Whitney Museum of American Art&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.youtube.com/watch?v=BkHi-XqVS8U&quot;&gt;youtube.com&lt;/a&gt;, &lt;a href=&quot;https://www.youtube.com/shorts/XuBdq0CbYYE&quot;&gt;youtube.com&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-11-20T14:48:00Z</published>
     <updated>2026-11-20T14:48:00Z</updated>
-  </entry>
-  <entry>
-    <title>COO · Covert Ornithological Operations</title>
-    <link rel="alternate" type="text/html" href="https://coo.mx"/>
-    <id>urn:sha256:83ea32fe123b6b8726d5</id>
-    <published>2026-11-20T13:55:00Z</published>
-    <updated>2026-11-20T13:55:00Z</updated>
-  </entry>
-  <entry>
-    <title>Opinion | The Anthropic I.P.O. Will Change the Future of A.I.</title>
-    <link rel="alternate" type="text/html" href="https://www.nytimes.com/2026/11/18/opinion/anthropic-ai-openai.html?unlocked_article_code=1.RlE.SO92.a1d0jheoJHy6"/>
-    <id>urn:sha256:ba2e0b66e648ae53fa82</id>
-    <summary type="text">The A.I. company believes they are humanity’s best chance to develop safe superintelligence.</summary>
-    <content type="html">&lt;p&gt;The A.I. company believes they are humanity’s best chance to develop safe superintelligence.&lt;/p&gt;</content>
-    <published>2026-11-20T01:26:14Z</published>
-    <updated>2026-11-20T01:26:14Z</updated>
   </entry>
 </feed>
