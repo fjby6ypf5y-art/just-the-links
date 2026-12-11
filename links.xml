@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-11T19:58:00Z</updated>
+  <updated>2026-12-11T20:42:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier</title>
+    <link rel="alternate" type="text/html" href="https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier"/>
+    <id>urn:sha256:3c9524dea8262342441f</id>
+    <summary type="text">An essay on A Whole Lotta Nothing detailing the author&#x27;s experience taking a part-time job as a rural mail carrier for the United States Postal Service. It describes applying for weekend shifts to cure boredom and managing the mental and physical demands of the work.</summary>
+    <content type="html">&lt;p&gt;An essay on A Whole Lotta Nothing detailing the author&amp;#x27;s experience taking a part-time job as a rural mail carrier for the United States Postal Service. It describes applying for weekend shifts to cure boredom and managing the mental and physical demands of the work. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Back in October, I was scrolling job listings, looking for part-time work to cure some recent boredom. Somehow &amp;quot;Rural mail carrier&amp;quot; at my local post office kept coming up in nearby results. It was described as a simple weekend job, covering for people occasionally and helping out on Sunday&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;A Whole Lotta Nothing&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-11T20:42:00Z</published>
+    <updated>2026-12-11T20:42:00Z</updated>
+  </entry>
   <entry>
     <title>An analysis of 52,109 letters to Santa</title>
     <link rel="alternate" type="text/html" href="https://pudding.cool/2026/12/santa"/>
@@ -893,14 +902,5 @@
     <content type="html">&lt;p&gt;And why a North Korean spy started my quest to uncover the long, strange history of unreality.&lt;/p&gt;</content>
     <published>2026-11-20T18:51:00Z</published>
     <updated>2026-11-20T18:51:00Z</updated>
-  </entry>
-  <entry>
-    <title>What the Death Penalty Says About Us</title>
-    <link rel="alternate" type="text/html" href="https://now.tufts.edu/2026/11/16/what-death-penalty-says-about-us"/>
-    <id>urn:sha256:88646aa9a8a69ff0362b</id>
-    <summary type="text">This month, the governor of California commuted the death sentences of 548 people on death row in that state to life in prison without the option of parole. “</summary>
-    <content type="html">&lt;p&gt;This month, the governor of California commuted the death sentences of 548 people on death row in that state to life in prison without the option of parole. “&lt;/p&gt;&lt;p&gt;&lt;em&gt;Tufts Now&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-20T17:58:00Z</published>
-    <updated>2026-11-20T17:58:00Z</updated>
   </entry>
 </feed>
