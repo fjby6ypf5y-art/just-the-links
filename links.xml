@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-11T00:33:00Z</updated>
+  <updated>2026-12-11T01:59:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Teaser Trailer for Spaceballs: The New One</title>
+    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=ykEF7XkoZUY"/>
+    <id>urn:sha256:25a352fee63b78ad5606</id>
+    <summary type="text">Amazon MGM Studios presents a teaser trailer for Spaceballs: The New One, a comedy sequel set for theatrical release on April 23, 2027. The video previews the return of the character Dark Helmet forty years after the original movie.</summary>
+    <content type="html">&lt;p&gt;Amazon MGM Studios presents a teaser trailer for Spaceballs: The New One, a comedy sequel set for theatrical release on April 23, 2027. The video previews the return of the character Dark Helmet forty years after the original movie. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Somehow, Spaceballs has returned. Somehow. #Spaceballs: The New One - only in theaters April 23, 2027.Somehow, Dark Helmet has returned! Forty years after th...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · Amazon MGM Studios&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://en.wikipedia.org/wiki/Rick_Moranis&quot;&gt;en.wikipedia.org&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-11T01:59:00Z</published>
+    <updated>2026-12-11T01:59:00Z</updated>
+  </entry>
   <entry>
     <title>Jamelle Bouie (@jbouie) on Threads</title>
     <link rel="alternate" type="text/html" href="https://www.threads.com/@jbouie/post/Dgk6fDtEUKk"/>
@@ -889,14 +898,5 @@
     <content type="html">&lt;p&gt;The A.I. company believes they are humanity’s best chance to develop safe superintelligence.&lt;/p&gt;</content>
     <published>2026-11-20T01:26:14Z</published>
     <updated>2026-11-20T01:26:14Z</updated>
-  </entry>
-  <entry>
-    <title>Stock Photos of Muscular Men in Odd Places</title>
-    <link rel="alternate" type="text/html" href="https://freephotomuscle.com"/>
-    <id>urn:sha256:0717a8de3b916c585fdb</id>
-    <summary type="text">マッチョ・筋肉のフリー写真素材を無料で配布。登録不要で、SNS・広告・デザインなどに利用できます。商用利用は利用規約の範囲内で対応。部位・シーン・地域から写真を探せます。</summary>
-    <content type="html">&lt;p&gt;マッチョ・筋肉のフリー写真素材を無料で配布。登録不要で、SNS・広告・デザインなどに利用できます。商用利用は利用規約の範囲内で対応。部位・シーン・地域から写真を探せます。&lt;/p&gt;&lt;p&gt;&lt;em&gt;マッチョフリー素材サイト『マッスルプラス』&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.tokyoweekender.com/japan-life/muscle-plus-japan-free-stock-photos-buff-men&quot;&gt;tokyoweekender.com&lt;/a&gt;&lt;/p&gt;</content>
-    <published>2026-11-19T23:00:00Z</published>
-    <updated>2026-11-19T23:00:00Z</updated>
   </entry>
 </feed>
