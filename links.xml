@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-10T22:58:11Z</updated>
+  <updated>2026-12-10T23:44:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>China Tests Satellite Weapon Against Earth-Launched Missile</title>
+    <link rel="alternate" type="text/html" href="https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04"/>
+    <id>urn:sha256:1d721b09eb3eb177aa7d</id>
+    <summary type="text">An article from Reuters details an October military demonstration in which China attempted to shoot down a missile using a weapon fired from an orbiting satellite. Sources familiar with the test describe it as the first publicly known attempt of its kind.</summary>
+    <content type="html">&lt;p&gt;An article from Reuters details an October military demonstration in which China attempted to shoot down a missile using a weapon fired from an orbiting satellite. Sources familiar with the test describe it as the first publicly known attempt of its kind. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <published>2026-12-10T23:44:00Z</published>
+    <updated>2026-12-10T23:44:00Z</updated>
+  </entry>
   <entry>
     <title>Magnified Sand</title>
     <link rel="alternate" type="text/html" href="https://magnifiedsand.com"/>
@@ -889,13 +898,5 @@
     <content type="html">&lt;p&gt;From SEA SLUT II to BILBOAT BAGGINS, a deep dive into AIS vessel data turns up 50,000 boat names packed with nautical puns, dirty jokes, and Tolkien deep cuts.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Beautiful Public Data · Jon Keegan&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-19T22:05:00Z</published>
     <updated>2026-11-19T22:05:00Z</updated>
-  </entry>
-  <entry>
-    <title>APOD: 2026 November 18 - A Medium-Sized Solar Flare</title>
-    <link rel="alternate" type="text/html" href="https://science.nasa.gov/image-article/apod-2026-november-18-an-m-class-solar-flare"/>
-    <id>urn:sha256:fb849f3daf520e54868f</id>
-    <content type="html">&lt;p&gt;&lt;em&gt;NASA Science&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-19T21:20:00Z</published>
-    <updated>2026-11-19T21:20:00Z</updated>
   </entry>
 </feed>
