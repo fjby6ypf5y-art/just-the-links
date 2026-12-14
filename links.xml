@@ -2,9 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-13T23:22:29Z</updated>
+  <updated>2026-12-14T15:06:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>SweetDeck — Every feed. One window.</title>
+    <link rel="alternate" type="text/html" href="https://xuancongwen.github.io/sweetdeck"/>
+    <id>urn:sha256:09d66ee37ba836635319</id>
+    <summary type="text">The classic deck for X, Threads, Facebook, LinkedIn, Instagram and TikTok. The real sites, side by side. No APIs, no server.</summary>
+    <content type="html">&lt;p&gt;The classic deck for X, Threads, Facebook, LinkedIn, Instagram and TikTok. The real sites, side by side. No APIs, no server.&lt;/p&gt;</content>
+    <published>2026-12-14T15:06:00Z</published>
+    <updated>2026-12-14T15:06:00Z</updated>
+  </entry>
+  <entry>
+    <title>Teaser Trailer for Season Two of A Knight of the Seven Kingdoms</title>
+    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=FO7n-DOtRaQ"/>
+    <id>urn:sha256:aee400bef979138e13a5</id>
+    <summary type="text">Dunk and Egg are back. And they&#x27;re going places. Season 2 of A Knight of the Seven Kingdoms premieres February 21 on HBO Max. #AKOTSK About HBO Max:HBO Max i...</summary>
+    <content type="html">&lt;p&gt;Dunk and Egg are back. And they&amp;#x27;re going places. Season 2 of A Knight of the Seven Kingdoms premieres February 21 on HBO Max. #AKOTSK About HBO Max:HBO Max i...&lt;/p&gt;&lt;p&gt;&lt;em&gt;YouTube · HBO Max&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-14T14:20:00Z</published>
+    <updated>2026-12-14T14:20:00Z</updated>
+  </entry>
   <entry>
     <title>Stephanie Foo on Instagram: &quot;I know that many Asian Americans feel anxious about getting on the subway this week. It feels a little like Covid times. So I thought I’d share a little poem I wrote this summer that might make it just a little easier to step behind the closing doors. RIP Liang Jie Cai&quot;</title>
     <link rel="alternate" type="text/html" href="https://www.instagram.com/p/Dgxuf-DmCw-"/>
@@ -884,23 +902,5 @@
     <content type="html">&lt;p&gt;A deep dive into Akira Kurosawa’s directing style — from blocking and composition to movement and visual storytelling.Akira Kurosawa Movies Ranked ►► https:/...&lt;/p&gt;&lt;p&gt;&lt;em&gt;YouTube · StudioBinder&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.youtube.com/watch?v=Q6AMRZoXGvA&quot;&gt;youtube.com&lt;/a&gt;, &lt;a href=&quot;https://www.youtube.com/watch?v=doaQC-S8de8&quot;&gt;youtube.com&lt;/a&gt;, &lt;a href=&quot;https://www.openculture.com/2026/11/the-directing-genius-of-akira-kurosawa-explained.html&quot;&gt;openculture.com&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-11-23T20:41:00Z</published>
     <updated>2026-11-23T20:41:00Z</updated>
-  </entry>
-  <entry>
-    <title>The Art of knitting : Butterick Publishing Company : Free Download, Borrow, and Streaming : Internet Archive</title>
-    <link rel="alternate" type="text/html" href="https://archive.org/details/artofknitting00butt"/>
-    <id>urn:sha256:cfbccbcb69bd2f3303bd</id>
-    <summary type="text">154 p. : 28 cm</summary>
-    <content type="html">&lt;p&gt;154 p. : 28 cm&lt;/p&gt;&lt;p&gt;&lt;em&gt;Internet Archive&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-23T19:44:00Z</published>
-    <updated>2026-11-23T19:44:00Z</updated>
-  </entry>
-  <entry>
-    <title>How &#x27;reading the air&#x27; keeps Japan running</title>
-    <link rel="alternate" type="text/html" href="https://www.bbc.com/worklife/article/20200129-what-is-reading-the-air-in-japan"/>
-    <id>urn:sha256:b5f5b21a627913e5e695</id>
-    <summary type="text">In &quot;high-context&quot; countries where communication is indirect and messages are inferred - like Japan - situational awareness is king.</summary>
-    <content type="html">&lt;p&gt;In &amp;quot;high-context&amp;quot; countries where communication is indirect and messages are inferred - like Japan - situational awareness is king.&lt;/p&gt;</content>
-    <published>2026-11-23T18:40:00Z</published>
-    <updated>2026-11-23T18:40:00Z</updated>
   </entry>
 </feed>
