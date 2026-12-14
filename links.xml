@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-13T16:52:00Z</updated>
+  <updated>2026-12-13T23:22:29Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Stephanie Foo on Instagram: &quot;I know that many Asian Americans feel anxious about getting on the subway this week. It feels a little like Covid times. So I thought I’d share a little poem I wrote this summer that might make it just a little easier to step behind the closing doors. RIP Liang Jie Cai&quot;</title>
+    <link rel="alternate" type="text/html" href="https://www.instagram.com/p/Dgxuf-DmCw-"/>
+    <id>urn:sha256:252081be96f35cad60f5</id>
+    <summary type="text">Author Stephanie Foo shares a poem on Instagram to comfort Asian Americans feeling anxious about riding the New York City subway. The post is dedicated in memory of Liang Jie Cai.</summary>
+    <content type="html">&lt;p&gt;Author Stephanie Foo shares a poem on Instagram to comfort Asian Americans feeling anxious about riding the New York City subway. The post is dedicated in memory of Liang Jie Cai. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;163K likes, 1,846 comments - foofoofoo on December 10, 2026: &amp;quot;I know that many Asian Americans feel anxious about getting on the subway this week. It feels a little like Covid times. So I thought I’d share a little poem I wrote this summer that might make it just a little easier to step behind the closing doors. RIP Liang Jie Cai&amp;quot;.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Instagram&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-13T23:22:29Z</published>
+    <updated>2026-12-13T23:22:29Z</updated>
+  </entry>
   <entry>
     <title>Jennifer Nuzzo, DrPH, SM (@jennifernuzzo.bsky.social)</title>
     <link rel="alternate" type="text/html" href="https://bsky.app/profile/jennifernuzzo.bsky.social/post/3n4dncwj2xk2b"/>
@@ -893,14 +902,5 @@
     <content type="html">&lt;p&gt;In &amp;quot;high-context&amp;quot; countries where communication is indirect and messages are inferred - like Japan - situational awareness is king.&lt;/p&gt;</content>
     <published>2026-11-23T18:40:00Z</published>
     <updated>2026-11-23T18:40:00Z</updated>
-  </entry>
-  <entry>
-    <title>Tired Women in Art</title>
-    <link rel="alternate" type="text/html" href="https://ironicsans.ghost.io/tired-women-in-art"/>
-    <id>urn:sha256:9d7ce8e2cd03110d0c87</id>
-    <summary type="text">Paintings of exhausted women (and some men)</summary>
-    <content type="html">&lt;p&gt;Paintings of exhausted women (and some men)&lt;/p&gt;&lt;p&gt;&lt;em&gt;Ironic Sans&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-23T17:06:00Z</published>
-    <updated>2026-11-23T17:06:00Z</updated>
   </entry>
 </feed>
