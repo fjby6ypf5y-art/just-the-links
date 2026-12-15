@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-15T21:48:00Z</updated>
+  <updated>2026-12-15T23:30:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Rogue Waves Are Real and They’re Spectacular</title>
+    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=WbM7GP7QoEM"/>
+    <id>urn:sha256:7e501952bec8380e2c0f</id>
+    <summary type="text">This Veritasium video explores the phenomenon of ocean rogue waves by visiting a hydrodynamics laboratory. It explains the physical mechanisms behind these once-mythical monster waves and how scientists eventually confirmed their existence.</summary>
+    <content type="html">&lt;p&gt;This Veritasium video explores the phenomenon of ocean rogue waves by visiting a hydrodynamics laboratory. It explains the physical mechanisms behind these once-mythical monster waves and how scientists eventually confirmed their existence. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Do monster waves really exist? Sponsored by KiwiCo - Use code VERITASIUM at https://kiwico.com/veritasium for 50% off your first monthly crate.Last year, we ...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · Veritasium&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-15T23:30:00Z</published>
+    <updated>2026-12-15T23:30:00Z</updated>
+  </entry>
   <entry>
     <title>I Don’t Want to Brag But I Solved Cell Phones in the Classroom</title>
     <link rel="alternate" type="text/html" href="https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved"/>
@@ -891,14 +900,5 @@
     <content type="html">&lt;p&gt;An essay in The Atlantic explores how an author reexamined and ultimately abandoned a long-held belief in capital punishment. The piece reflects on a personal moral shift away from viewing execution as necessary retributive justice for murder. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;</content>
     <published>2026-11-30T16:04:00Z</published>
     <updated>2026-11-30T16:04:00Z</updated>
-  </entry>
-  <entry>
-    <title>Goodbye, World: The End of Programmers</title>
-    <link rel="alternate" type="text/html" href="https://www.wired.com/story/goodbye-world-the-end-of-programmers"/>
-    <id>urn:sha256:a2b7f9f35e547e98971f</id>
-    <summary type="text">Written by Sheon Han for WIRED, this article discusses the craft of coding and the future outlook for software developers.</summary>
-    <content type="html">&lt;p&gt;Written by Sheon Han for WIRED, this article discusses the craft of coding and the future outlook for software developers. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;The last thing you should ever read—and the last thing I may ever write—about the craft of coding.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;WIRED · Sheon Han&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-30T15:16:00Z</published>
-    <updated>2026-11-30T15:16:00Z</updated>
   </entry>
 </feed>
