@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-15T20:58:00Z</updated>
+  <updated>2026-12-15T21:48:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>I Don’t Want to Brag But I Solved Cell Phones in the Classroom</title>
+    <link rel="alternate" type="text/html" href="https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved"/>
+    <id>urn:sha256:1339d007df05eab4dbf2</id>
+    <summary type="text">Teacher Jay Wamsted reflects on his twenty-one years in education and shares a practical strategy for managing student cell phone use in the classroom. Published on Substack, the essay outlines his method for encouraging students to keep their devices out of reach during lessons.</summary>
+    <content type="html">&lt;p&gt;Teacher Jay Wamsted reflects on his twenty-one years in education and shares a practical strategy for managing student cell phone use in the classroom. Published on Substack, the essay outlines his method for encouraging students to keep their devices out of reach during lessons. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;It took me twenty-one years, but I finally did it.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Jay Wamsted&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-15T21:48:00Z</published>
+    <updated>2026-12-15T21:48:00Z</updated>
+  </entry>
   <entry>
     <title>Lost Footage From Star Wars: The Empire Strikes Back</title>
     <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=YLASvQ2c4E0"/>
@@ -891,14 +900,5 @@
     <content type="html">&lt;p&gt;Written by Sheon Han for WIRED, this article discusses the craft of coding and the future outlook for software developers. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;The last thing you should ever read—and the last thing I may ever write—about the craft of coding.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;WIRED · Sheon Han&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-30T15:16:00Z</published>
     <updated>2026-11-30T15:16:00Z</updated>
-  </entry>
-  <entry>
-    <title>HBO Max on Instagram: &quot;Just a group of kids trying to make it in the world. #TheWire&quot;</title>
-    <link rel="alternate" type="text/html" href="https://www.instagram.com/p/DgQKw0vMcgp"/>
-    <id>urn:sha256:c3f5a190b9bca35bb85a</id>
-    <summary type="text">An Instagram post published by HBO Max featuring a photo related to the television series The Wire.</summary>
-    <content type="html">&lt;p&gt;An Instagram post published by HBO Max featuring a photo related to the television series The Wire. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;52K likes, 1,384 comments - hbomax on November 27, 2026: &amp;quot;Just a group of kids trying to make it in the world. #TheWire&amp;quot;.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Instagram&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-30T14:23:00Z</published>
-    <updated>2026-11-30T14:23:00Z</updated>
   </entry>
 </feed>
