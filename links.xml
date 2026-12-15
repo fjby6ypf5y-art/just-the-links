@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-14T22:41:00Z</updated>
+  <updated>2026-12-14T23:53:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer</title>
+    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=xzusELQ8lJU"/>
+    <id>urn:sha256:4b693c874e1f7defb5ef</id>
+    <summary type="text">Warner Bros. presents an official teaser trailer for the upcoming feature film set in Middle-earth, scheduled for release in theaters in December 2027.</summary>
+    <content type="html">&lt;p&gt;Warner Bros. presents an official teaser trailer for the upcoming feature film set in Middle-earth, scheduled for release in theaters in December 2027. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;The Hunt begins here. The Lord of the Rings: The Hunt for Gollum - only in theaters December 17, 2027. #LOTR #TheHuntForGollum “Of Wishes and Fishes” perform...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · Warner Bros.&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-14T23:53:00Z</published>
+    <updated>2026-12-14T23:53:00Z</updated>
+  </entry>
   <entry>
     <title>An AI “Earned” a College Degree. Now What?</title>
     <link rel="alternate" type="text/html" href="https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.e15Q.sFngK0JCWV1_"/>
@@ -893,14 +902,5 @@
     <content type="html">&lt;p&gt;A satirical humor piece on McSweeney&amp;#x27;s Internet Tendency reimagining Richard Scarry&amp;#x27;s classic children&amp;#x27;s book as an authoritarian regime. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;“In Busytown, everyone works. Working is important. Work makes everything run smoothly. When everything runs smoothly, no one has to ask questions.”&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;McSweeney&amp;#x27;s Internet Tendency&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-25T15:56:00Z</published>
     <updated>2026-11-25T15:56:00Z</updated>
-  </entry>
-  <entry>
-    <title>Lost-Era Johnny Carson &#x27;Tonight Show&#x27; Footage Discovered in SoCal Garage</title>
-    <link rel="alternate" type="text/html" href="https://latenighter.com/news/johnny-carson-1963-tonight-show-kinescope-found-garage"/>
-    <id>urn:sha256:da1852024ec3773235b9</id>
-    <summary type="text">Jed Rosenzweig reports for LateNighter on the discovery of a rare seven-minute kinescope reel from 1963 featuring Johnny Carson hosting The Tonight Show. Uncovered in a Southern California garage, the film represents a significant find given that most episodes from Carson&#x27;s first decade on the show were never preserved.</summary>
-    <content type="html">&lt;p&gt;Jed Rosenzweig reports for LateNighter on the discovery of a rare seven-minute kinescope reel from 1963 featuring Johnny Carson hosting The Tonight Show. Uncovered in a Southern California garage, the film represents a significant find given that most episodes from Carson&amp;#x27;s first decade on the show were never preserved. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Most of Johnny Carson’s first decade on &amp;#x27;The Tonight Show&amp;#x27; is lost to history, making a previously unknown 1963 kinescope found in a Southern California garage a remarkable discovery.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;LateNighter · Jed Rosenzweig&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-25T14:42:00Z</published>
-    <updated>2026-11-25T14:42:00Z</updated>
   </entry>
 </feed>
