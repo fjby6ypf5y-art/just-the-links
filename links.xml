@@ -2,9 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-14T23:53:00Z</updated>
+  <updated>2026-12-15T17:13:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>The Best Movie Posters of 2026</title>
+    <link rel="alternate" type="text/html" href="https://www.creativereview.co.uk/article/the-best-movie-posters-of-the-year-2026/48m9svab0kcb9xq8pnxyqs9145"/>
+    <id>urn:sha256:b337d80b1ca67244d311</id>
+    <summary type="text">An article published by Creative Review showcases a curated selection of the finest film poster designs from 2026.</summary>
+    <content type="html">&lt;p&gt;An article published by Creative Review showcases a curated selection of the finest film poster designs from 2026. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.ichoosetostand.net/2026/12/15-best-movie-posters-of-2026.html&quot;&gt;ichoosetostand.net&lt;/a&gt;, &lt;a href=&quot;https://www.reddit.com/r/Letterboxd/comments/1yjxlb8/favorite_movie_posters_of_2026&quot;&gt;reddit.com&lt;/a&gt;, &lt;a href=&quot;https://www.instagram.com/p/DgzTAjtjTmg&quot;&gt;instagram.com&lt;/a&gt;, &lt;a href=&quot;https://www.instagram.com/reels/DderO-MhTYr&quot;&gt;instagram.com&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-15T17:13:00Z</published>
+    <updated>2026-12-15T17:13:00Z</updated>
+  </entry>
+  <entry>
+    <title>Personal Essay on Spending a Decade in Celibacy</title>
+    <link rel="alternate" type="text/html" href="https://www.theatlantic.com/family/2026/12/celibacy-women-sex-life/689755?gift=j9r7avb6p-KY8zdjhsiSZ7LvMM81kQOej1jSWhuSZWk"/>
+    <id>urn:sha256:6d23b76707c2a8ea854f</id>
+    <summary type="text">An article in The Atlantic reflects on an individual&#x27;s decision to practice celibacy for more than ten years. The writer details how abstaining from romantic relationships allowed dedicated focus toward personal friendships, family, and professional goals.</summary>
+    <content type="html">&lt;p&gt;An article in The Atlantic reflects on an individual&amp;#x27;s decision to practice celibacy for more than ten years. The writer details how abstaining from romantic relationships allowed dedicated focus toward personal friendships, family, and professional goals. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <published>2026-12-15T15:31:00Z</published>
+    <updated>2026-12-15T15:31:00Z</updated>
+  </entry>
   <entry>
     <title>The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer</title>
     <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=xzusELQ8lJU"/>
@@ -884,23 +902,5 @@
     <content type="html">&lt;p&gt;An article on The Public Domain Review detailing inventor Robert Pittis Scott&amp;#x27;s 1889 illustrated volume on human-powered vehicles and early bicycle locomotion. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Inventor Robert Pittis Scott&amp;#x27;s *Cycling Art* offers a whimsical and illustrated tour through the previous century of “man-motor locomotion”.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;The Public Domain Review&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-25T19:04:00Z</published>
     <updated>2026-11-25T19:04:00Z</updated>
-  </entry>
-  <entry>
-    <title>Close Study: Bill Cunningham</title>
-    <link rel="alternate" type="text/html" href="https://thisisness.substack.com/p/close-study-bill-cunningham"/>
-    <id>urn:sha256:f7fe95505016a10a6adf</id>
-    <summary type="text">An essay by John Peabody exploring the life and work of photographer Bill Cunningham, focusing on consistency as a key creative method.</summary>
-    <content type="html">&lt;p&gt;An essay by John Peabody exploring the life and work of photographer Bill Cunningham, focusing on consistency as a key creative method. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;A study in consistency as a creative strategy.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;John Peabody&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-25T17:03:00Z</published>
-    <updated>2026-11-25T17:03:00Z</updated>
-  </entry>
-  <entry>
-    <title>Richard Scarry’s What Do People Do All Day in Fascist Busytown?</title>
-    <link rel="alternate" type="text/html" href="https://www.mcsweeneys.net/articles/richard-scarrys-what-do-people-do-all-day-in-fascist-busytown"/>
-    <id>urn:sha256:bde9857e40e9301aa22d</id>
-    <summary type="text">A satirical humor piece on McSweeney&#x27;s Internet Tendency reimagining Richard Scarry&#x27;s classic children&#x27;s book as an authoritarian regime.</summary>
-    <content type="html">&lt;p&gt;A satirical humor piece on McSweeney&amp;#x27;s Internet Tendency reimagining Richard Scarry&amp;#x27;s classic children&amp;#x27;s book as an authoritarian regime. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;“In Busytown, everyone works. Working is important. Work makes everything run smoothly. When everything runs smoothly, no one has to ask questions.”&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;McSweeney&amp;#x27;s Internet Tendency&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-25T15:56:00Z</published>
-    <updated>2026-11-25T15:56:00Z</updated>
   </entry>
 </feed>
