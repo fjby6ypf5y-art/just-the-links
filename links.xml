@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-15T19:11:00Z</updated>
+  <updated>2026-12-15T19:58:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>2025</title>
+    <link rel="alternate" type="text/html" href="https://thomaswc.com/2025.html"/>
+    <id>urn:sha256:f6fe5b85caee5610ed2f</id>
+    <summary type="text">This web page features a difficult matching puzzle game created by Thomas. It serves as an updated 2025 edition of a notoriously hard browser-based challenge.</summary>
+    <content type="html">&lt;p&gt;This web page features a difficult matching puzzle game created by Thomas. It serves as an updated 2025 edition of a notoriously hard browser-based challenge. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://thomaswc.com/make_groups.html&quot;&gt;thomaswc.com&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-15T19:58:00Z</published>
+    <updated>2026-12-15T19:58:00Z</updated>
+  </entry>
   <entry>
     <title>Art Across the Ages: Medieval Art Class - SNL</title>
     <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=3rvzNEnZ5mc"/>
@@ -891,14 +900,5 @@
     <content type="html">&lt;p&gt;A video interview from YouTube featuring actor Pedro Pascal discussing his late-blooming career and personal reflections on his past. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;The actor Pedro Pascal came to fame and professional success late in life, when at 39 he played Oberyn Martell in “Game of Thrones.” That role catapulted him...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · The Interview&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.nytimes.com/2026/11/28/magazine/pedro-pascal-interview.html?unlocked_article_code=1.UFE.M4Ey.6LoB_Q9BhQEF&quot;&gt;nytimes.com&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-11-29T19:25:00Z</published>
     <updated>2026-11-29T19:25:00Z</updated>
-  </entry>
-  <entry>
-    <title>Watch Transformers: The Movie (1986) for Free This Weekend</title>
-    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=-XToMWLJEIg"/>
-    <id>urn:sha256:a5830e353dc2f0e80da9:described</id>
-    <summary type="text">A temporary full-length YouTube broadcast from the official Transformers channel offering the animated film alongside exclusive bonus footage titled Optimus Prime: Awakening.</summary>
-    <content type="html">&lt;p&gt;A temporary full-length YouTube broadcast from the official Transformers channel offering the animated film alongside exclusive bonus footage titled Optimus Prime: Awakening. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;For one weekend only, watch The Transformers: The Movie in full, followed by exclusive bonus footage Optimus Prime: Awakening, featuring Peter Cullen&amp;#x27;s fina...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · TRANSFORMERS&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://en.wikipedia.org/wiki/Optimus_Prime:_Awakening&quot;&gt;en.wikipedia.org&lt;/a&gt;, &lt;a href=&quot;https://timcarmody.com&quot;&gt;timcarmody.com&lt;/a&gt;&lt;/p&gt;</content>
-    <published>2026-11-27T18:00:00Z</published>
-    <updated>2026-11-27T18:00:00Z</updated>
   </entry>
 </feed>
