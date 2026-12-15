@@ -2,9 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-15T17:13:00Z</updated>
+  <updated>2026-12-15T19:11:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Art Across the Ages: Medieval Art Class - SNL</title>
+    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=3rvzNEnZ5mc"/>
+    <id>urn:sha256:20ece2bc673995a6a1c7</id>
+    <summary type="text">This Saturday Night Live YouTube video presents a Cut for Time comedy sketch about a medieval art class. It features cast members playing students participating in an art history presentation.</summary>
+    <content type="html">&lt;p&gt;This Saturday Night Live YouTube video presents a Cut for Time comedy sketch about a medieval art class. It features cast members playing students participating in an art history presentation. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;In this Cut for Time sketch, medieval art students (Kenan Thompson, Mikey Day, Andrew Dismukes, Jane Wickline, Jeremy Culhane, Veronika Slowikowska, Grace Re...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · Saturday Night Live&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-15T19:11:00Z</published>
+    <updated>2026-12-15T19:11:00Z</updated>
+  </entry>
+  <entry>
+    <title>I’m an Uber Driver, and Their “Women Preferences” Feature Changed My Life</title>
+    <link rel="alternate" type="text/html" href="https://cupofjo.com/2026/12/14/female-uber-driver-experience"/>
+    <id>urn:sha256:5e6f190ec3a03ece01be</id>
+    <summary type="text">Writer Kendra Stanton Lee reflects on her experience as a rideshare driver on Cup of Jo. She describes how using Uber&#x27;s option to match with female passengers impacts her daily routine and safety.</summary>
+    <content type="html">&lt;p&gt;Writer Kendra Stanton Lee reflects on her experience as a rideshare driver on Cup of Jo. She describes how using Uber&amp;#x27;s option to match with female passengers impacts her daily routine and safety. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Before they come through my door, I make sure there are plenty of bottles of water on hand, at the perfect temperature — not too warm.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Cup of Jo · Kendra Stanton Lee&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-15T18:22:00Z</published>
+    <updated>2026-12-15T18:22:00Z</updated>
+  </entry>
   <entry>
     <title>The Best Movie Posters of 2026</title>
     <link rel="alternate" type="text/html" href="https://www.creativereview.co.uk/article/the-best-movie-posters-of-the-year-2026/48m9svab0kcb9xq8pnxyqs9145"/>
@@ -882,23 +900,5 @@
     <content type="html">&lt;p&gt;A temporary full-length YouTube broadcast from the official Transformers channel offering the animated film alongside exclusive bonus footage titled Optimus Prime: Awakening. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;For one weekend only, watch The Transformers: The Movie in full, followed by exclusive bonus footage Optimus Prime: Awakening, featuring Peter Cullen&amp;#x27;s fina...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · TRANSFORMERS&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://en.wikipedia.org/wiki/Optimus_Prime:_Awakening&quot;&gt;en.wikipedia.org&lt;/a&gt;, &lt;a href=&quot;https://timcarmody.com&quot;&gt;timcarmody.com&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-11-27T18:00:00Z</published>
     <updated>2026-11-27T18:00:00Z</updated>
-  </entry>
-  <entry>
-    <title>The Lord of the Rings: The Hunt for Gollum | That’s a wrap! Well, almost.</title>
-    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=Rs3xKiooLls"/>
-    <id>urn:sha256:bef7a722c7014c95cf02</id>
-    <summary type="text">A promotional YouTube video from Warner Bros. announcing that production has finished for the film The Lord of the Rings: The Hunt for Gollum.</summary>
-    <content type="html">&lt;p&gt;A promotional YouTube video from Warner Bros. announcing that production has finished for the film The Lord of the Rings: The Hunt for Gollum. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;That’s a wrap! Well, almost. Production on The Lord of the Rings: The Hunt for Gollum has officially ended. Only in theaters December 2027.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · Warner Bros.&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-27T16:16:00Z</published>
-    <updated>2026-11-27T16:16:00Z</updated>
-  </entry>
-  <entry>
-    <title>Patti Smith: Tiny Desk Concert</title>
-    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=lN96f4SwJyk"/>
-    <id>urn:sha256:2ddc3d7ed29b6cc51772</id>
-    <summary type="text">A live music video from NPR Music featuring influential artist Patti Smith performing as part of the Tiny Desk Concert series.</summary>
-    <content type="html">&lt;p&gt;A live music video from NPR Music featuring influential artist Patti Smith performing as part of the Tiny Desk Concert series. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Robin Hilton | November 25, 2026In some ways, Patti Smith&amp;#x27;s performance at the Tiny Desk is a return to her roots. A universally revered and widely influenti...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · NPR Music&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-25T21:45:38Z</published>
-    <updated>2026-11-25T21:45:38Z</updated>
   </entry>
 </feed>
