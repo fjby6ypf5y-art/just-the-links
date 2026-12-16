@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-16T20:21:00Z</updated>
+  <updated>2026-12-16T21:11:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>iPhone Emulator — Original iPhone OS 1.0</title>
+    <link rel="alternate" type="text/html" href="https://2007.mobile"/>
+    <id>urn:sha256:9458258d71156c636ddd</id>
+    <summary type="text">This website features a WebAssembly-based emulator that lets users interact with Apple&#x27;s original iPhone OS 1.0 from 2007 directly in their web browser. Visitors can unlock the simulated device, navigate the classic interface, and test out original built-in applications.</summary>
+    <content type="html">&lt;p&gt;This website features a WebAssembly-based emulator that lets users interact with Apple&amp;#x27;s original iPhone OS 1.0 from 2007 directly in their web browser. Visitors can unlock the simulated device, navigate the classic interface, and test out original built-in applications. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Try the original 2007 iPhone in your browser. Slide to unlock, explore iPhone OS 1.0, and use classic apps in a real WebAssembly emulator.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;2007.mobile&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-16T21:11:00Z</published>
+    <updated>2026-12-16T21:11:00Z</updated>
+  </entry>
   <entry>
     <title>Go Lives</title>
     <link rel="alternate" type="text/html" href="https://franklantz.substack.com/p/go-lives"/>
@@ -891,14 +900,5 @@
     <content type="html">&lt;p&gt;An Instagram video posted by higoodhumans featuring a remix mashup of the Menards jingle framed around Midwest sports culture. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;94K likes, 1,589 comments - higoodhumans on August 26, 2026: &amp;quot;Citizens of the Midwest…can we agree this should be played before every sporting event? #midwest #menards #jingle #mashup #remix&amp;quot;.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Instagram&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-30T22:02:00Z</published>
     <updated>2026-11-30T22:02:00Z</updated>
-  </entry>
-  <entry>
-    <title>Fascists Really Believe It</title>
-    <link rel="alternate" type="text/html" href="https://www.liberalcurrents.com/fascists-really-believe-it"/>
-    <id>urn:sha256:e9a99b9ae7e95e99f0dd</id>
-    <summary type="text">An essay published on Liberal Currents that addresses the threat of fascist belief systems and their potential consequences.</summary>
-    <content type="html">&lt;p&gt;An essay published on Liberal Currents that addresses the threat of fascist belief systems and their potential consequences. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Millions could die because of ideas intellectually and morally equivalent to the ‘lizard people’ conspiracy theory.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Liberal Currents&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-30T20:36:00Z</published>
-    <updated>2026-11-30T20:36:00Z</updated>
   </entry>
 </feed>
