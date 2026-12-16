@@ -2,9 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-16T16:38:00Z</updated>
+  <updated>2026-12-16T18:55:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>The Winners of the 2026 Landscape Photographer of the Year Awards</title>
+    <link rel="alternate" type="text/html" href="https://www.internationallandscapephotographer.com"/>
+    <id>urn:sha256:fb99e4e497560595e209</id>
+    <summary type="text">This site presents the International Landscape Photographer of the Year competition, highlighting award-winning landscape photography.</summary>
+    <content type="html">&lt;p&gt;This site presents the International Landscape Photographer of the Year competition, highlighting award-winning landscape photography. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.thisiscolossal.com/2026/12/international-landscape-photographer-of-the-year-2026-contest&quot;&gt;thisiscolossal.com&lt;/a&gt;, &lt;a href=&quot;https://www.theatlantic.com/photography/2026/12/winners-2026-international-landscape-photographer-year/689779?gift=j9r7avb6p-KY8zdjhsiSZ_75B8xBrWkjq-C15PbYTDU&quot;&gt;theatlantic.com&lt;/a&gt;, &lt;a href=&quot;https://petapixel.com/2026/12/09/50-awe-inspiring-photos-from-the-2026-international-landscape-photographer-of-the-year&quot;&gt;petapixel.com&lt;/a&gt;, &lt;a href=&quot;https://www.theguardian.com/artanddesign/gallery/2026/dec/14/international-landscape-photographer-of-the-year-2026&quot;&gt;theguardian.com&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-16T18:55:00Z</published>
+    <updated>2026-12-16T18:55:00Z</updated>
+  </entry>
+  <entry>
+    <title>AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem</title>
+    <link rel="alternate" type="text/html" href="https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209"/>
+    <id>urn:sha256:5dcba78e201163792c4b</id>
+    <summary type="text">Published in Quanta Magazine, this article examines major breakthroughs in mathematical physics that leverage artificial intelligence to address the Yang-Mills millennium problem.</summary>
+    <content type="html">&lt;p&gt;Published in Quanta Magazine, this article examines major breakthroughs in mathematical physics that leverage artificial intelligence to address the Yang-Mills millennium problem. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Quanta Magazine&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-16T17:44:00Z</published>
+    <updated>2026-12-16T17:44:00Z</updated>
+  </entry>
   <entry>
     <title>Spotify – Web Player</title>
     <link rel="alternate" type="text/html" href="https://open.spotify.com/playlist/3h9MGrbswlL8K7Mav7l9eK"/>
@@ -882,23 +900,5 @@
     <content type="html">&lt;p&gt;A YouTube teaser trailer from Star Wars promoting the film Star Wars Starfighter, starring Ryan Gosling as Kade Auberon and set for release in May 2027. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Ryan Gosling is Kade Auberon. Experience Star Wars: Starfighter, only in theaters May 28, 2027.► SUBSCRIBE to the channel to get notified when new Star Wars ...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · Star Wars&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-11-30T19:28:00Z</published>
     <updated>2026-11-30T19:28:00Z</updated>
-  </entry>
-  <entry>
-    <title>Essay on How Writing Generates New Thoughts</title>
-    <link rel="alternate" type="text/html" href="https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010"/>
-    <id>urn:sha256:81eba5838f3dec3acafc:described</id>
-    <summary type="text">An article on historians.org discussing how the physical process of writing poetry or prose can prompt original thoughts.</summary>
-    <content type="html">&lt;p&gt;An article on historians.org discussing how the physical process of writing poetry or prose can prompt original thoughts. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <published>2026-11-30T18:53:00Z</published>
-    <updated>2026-11-30T18:53:00Z</updated>
-  </entry>
-  <entry>
-    <title>江戸時代の経路検索｜Edo-Era Journey Planner</title>
-    <link rel="alternate" type="text/html" href="https://maps.chizutodesign.com/edo-routing?lang=en"/>
-    <id>urn:sha256:cc69afa984cec2d976f6</id>
-    <summary type="text">An interactive travel planner hosted on chizutodesign that calculates historical journey durations in Japan based on routes and transportation methods like walking, horses, palanquins, and couriers.</summary>
-    <content type="html">&lt;p&gt;An interactive travel planner hosted on chizutodesign that calculates historical journey durations in Japan based on routes and transportation methods like walking, horses, palanquins, and couriers. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;街道と宿場をもとにした江戸時代の旅程。徒歩・馬・早駕籠・継飛脚での所要日数を計算します。&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;chizutodesign&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-11-30T17:49:00Z</published>
-    <updated>2026-11-30T17:49:00Z</updated>
   </entry>
 </feed>
