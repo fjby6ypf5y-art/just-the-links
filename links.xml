@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-16T22:00:00Z</updated>
+  <updated>2026-12-17T01:02:41Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Places, renamed</title>
+    <link rel="alternate" type="text/html" href="https://www.beautifulpublicdata.com/places-renamed"/>
+    <id>urn:sha256:423f08461346a86d815a</id>
+    <summary type="text">Jon Keegan&#x27;s article for Beautiful Public Data examines the process of naming and renaming natural features and places across the United States. The piece features an interactive map documenting historical name changes for American mountains, rivers, and lakes, explaining both collaborative board decisions and executive renamings.</summary>
+    <content type="html">&lt;p&gt;Jon Keegan&amp;#x27;s article for Beautiful Public Data examines the process of naming and renaming natural features and places across the United States. The piece features an interactive map documenting historical name changes for American mountains, rivers, and lakes, explaining both collaborative board decisions and executive renamings. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;America&amp;#x27;s system for naming (and renaming) places and natural features like lakes, mountains, and rivers can be thoughtful and collaborative — but it can also be bypassed with the stroke of a pen.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Beautiful Public Data · Jon Keegan&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-17T01:02:41Z</published>
+    <updated>2026-12-17T01:02:41Z</updated>
+  </entry>
   <entry>
     <title>Touch-sensitive matrix mixer</title>
     <link rel="alternate" type="text/html" href="https://www.musicthing.co.uk/Goldfinger"/>
@@ -891,14 +900,5 @@
     <content type="html">&lt;p&gt;A news article published by the Associated Press covering recent cultural trends surrounding aura farming. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.youtube.com/watch?v=5ctTVpQstC0&quot;&gt;youtube.com&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-12-01T16:32:10Z</published>
     <updated>2026-12-01T16:32:10Z</updated>
-  </entry>
-  <entry>
-    <title>Cookie Monster Tries to Meet His A.I. Mandate</title>
-    <link rel="alternate" type="text/html" href="https://www.newyorker.com/magazine/2026/10/05/cookie-monster-tries-to-meet-his-ai-mandate"/>
-    <id>urn:sha256:570ff352968791c56305</id>
-    <summary type="text">Published in The New Yorker by Ysabel Yates, this humor piece presents Cookie Monster confronting expectations to use artificial intelligence for his work.</summary>
-    <content type="html">&lt;p&gt;Published in The New Yorker by Ysabel Yates, this humor piece presents Cookie Monster confronting expectations to use artificial intelligence for his work. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Me confused. Me know cookie inside and out! Now me has to use A.I. for cookie work?&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;The New Yorker · Ysabel Yates&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-12-01T15:01:00Z</published>
-    <updated>2026-12-01T15:01:00Z</updated>
   </entry>
 </feed>
