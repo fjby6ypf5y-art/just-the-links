@@ -2,9 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-17T18:29:00Z</updated>
+  <updated>2026-12-17T22:40:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Snowcraft (Flash Game) - Play Online</title>
+    <link rel="alternate" type="text/html" href="https://jamesland.org/flash/snowcraft"/>
+    <id>urn:sha256:1e212080d6c04734b693</id>
+    <summary type="text">This web page features an online browser version of Snowcraft, a retro snowball fight game. Created by Nicholson NY as a digital Christmas card during the 2000s, it lets players command a team of kids in a snowball battle.</summary>
+    <content type="html">&lt;p&gt;This web page features an online browser version of Snowcraft, a retro snowball fight game. Created by Nicholson NY as a digital Christmas card during the 2000s, it lets players command a team of kids in a snowball battle. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Play as a group of kids in a snowball fight. Made by Nicholson NY and sent around as a Christmas card during the 2000s.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Jamesland&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-17T22:40:00Z</published>
+    <updated>2026-12-17T22:40:00Z</updated>
+  </entry>
+  <entry>
+    <title>The Sword Polisher Who Chooses Not to Finish</title>
+    <link rel="alternate" type="text/html" href="https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish"/>
+    <id>urn:sha256:f7f7474d6c57f2257a68</id>
+    <summary type="text">Published on Bespoke Discovery by Shohei Toguri, this article features a Japanese sword polisher who focuses on conserving historic weapons rather than sharpening them. The craftsman explains his philosophy of leaving work unfinished so centuries-old swords can be safely preserved for future generations.</summary>
+    <content type="html">&lt;p&gt;Published on Bespoke Discovery by Shohei Toguri, this article features a Japanese sword polisher who focuses on conserving historic weapons rather than sharpening them. The craftsman explains his philosophy of leaving work unfinished so centuries-old swords can be safely preserved for future generations. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;A Japanese sword polisher who works not to sharpen blades but to conserve centuries-old swords and hand each on to the next hand — his ethos of choosing not to finish.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Bespoke Discovery · Shohei Toguri&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.youtube.com/playlist?list=PLf5K0pU05-rQ&quot;&gt;youtube.com&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-17T22:07:01Z</published>
+    <updated>2026-12-17T22:07:01Z</updated>
+  </entry>
   <entry>
     <title>Marcus | Competition Maths Tutor on Instagram: &quot;Up to ten million: are there more numbers with a 7 in them, or without?&quot;</title>
     <link rel="alternate" type="text/html" href="https://www.instagram.com/reels/Dgxis_JgWNQ"/>
@@ -882,23 +900,5 @@
     <content type="html">&lt;p&gt;Compiled by Marcin Wichary, this web resource gathers user interface guidelines and design documentation across computing platforms. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;A library of every single UI style guide and guideline document&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Marcin Wichary&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-01T23:08:00Z</published>
     <updated>2026-12-01T23:08:00Z</updated>
-  </entry>
-  <entry>
-    <title>The Stone Age Masterpiece of Chauvet Cave</title>
-    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=kss72f5jxGk"/>
-    <id>urn:sha256:db6ddaaaec8e764282d7</id>
-    <summary type="text">A video segment published by PBS NOVA takes viewers inside Chauvet Cave to explore Paleolithic artwork created tens of thousands of years ago.</summary>
-    <content type="html">&lt;p&gt;A video segment published by PBS NOVA takes viewers inside Chauvet Cave to explore Paleolithic artwork created tens of thousands of years ago. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Discover the hidden secrets and stunning prehistoric artwork of Chauvet Cave.Journey into Chauvet Cave to witness breathtaking Paleolithic masterpieces. Pain...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · NOVA PBS Official&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.pbs.org/wgbh/nova/video/stone-age-masterpiece&quot;&gt;pbs.org&lt;/a&gt;&lt;/p&gt;</content>
-    <published>2026-12-01T21:50:00Z</published>
-    <updated>2026-12-01T21:50:00Z</updated>
-  </entry>
-  <entry>
-    <title>I Tracked Down All 60 Birds in GTA 6: A Birder’s Guide to Vice City’s Wildlife</title>
-    <link rel="alternate" type="text/html" href="https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife"/>
-    <id>urn:sha256:7279785142919f7cb1de</id>
-    <summary type="text">Published in Audubon magazine, this guide details the 60 bird species found in Grand Theft Auto VI. It explains the mechanics of tracking wildlife in the game&#x27;s fictional state of Leonida and assesses how accurately Rockstar Games recreated real-world species.</summary>
-    <content type="html">&lt;p&gt;Published in Audubon magazine, this guide details the 60 bird species found in Grand Theft Auto VI. It explains the mechanics of tracking wildlife in the game&amp;#x27;s fictional state of Leonida and assesses how accurately Rockstar Games recreated real-world species. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;From Roseate Spoonbills in the Grassrivers to gulls over Vice Beach, here&amp;#x27;s what it takes to find Leonida’s birds, how the spotting mechanics work, and what Rockstar’s artists got right.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Audubon&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-12-01T20:53:00Z</published>
-    <updated>2026-12-01T20:53:00Z</updated>
   </entry>
 </feed>
