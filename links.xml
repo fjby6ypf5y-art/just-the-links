@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-17T16:59:00Z</updated>
+  <updated>2026-12-17T18:29:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Marcus | Competition Maths Tutor on Instagram: &quot;Up to ten million: are there more numbers with a 7 in them, or without?&quot;</title>
+    <link rel="alternate" type="text/html" href="https://www.instagram.com/reels/Dgxis_JgWNQ"/>
+    <id>urn:sha256:5d31ec0b03240e435a91</id>
+    <summary type="text">79K likes, 798 comments - marcusmathstutor on December 10, 2026: &quot;Up to ten million: are there more numbers with a 7 in them, or without?&quot;.</summary>
+    <content type="html">&lt;p&gt;79K likes, 798 comments - marcusmathstutor on December 10, 2026: &amp;quot;Up to ten million: are there more numbers with a 7 in them, or without?&amp;quot;.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Instagram&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-17T18:29:00Z</published>
+    <updated>2026-12-17T18:29:00Z</updated>
+  </entry>
   <entry>
     <title>Identityquake and what to do in the aftermath</title>
     <link rel="alternate" type="text/html" href="https://interconnected.org/home/2026/12/12/quake"/>
@@ -891,14 +900,5 @@
     <content type="html">&lt;p&gt;Published in Audubon magazine, this guide details the 60 bird species found in Grand Theft Auto VI. It explains the mechanics of tracking wildlife in the game&amp;#x27;s fictional state of Leonida and assesses how accurately Rockstar Games recreated real-world species. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;From Roseate Spoonbills in the Grassrivers to gulls over Vice Beach, here&amp;#x27;s what it takes to find Leonida’s birds, how the spotting mechanics work, and what Rockstar’s artists got right.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Audubon&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-01T20:53:00Z</published>
     <updated>2026-12-01T20:53:00Z</updated>
-  </entry>
-  <entry>
-    <title>Opinion | What the World’s Richest Man Did to the World’s Poorest Children</title>
-    <link rel="alternate" type="text/html" href="https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html?unlocked_article_code=1.UVE.K9ua.Htpm4P5_1wSB"/>
-    <id>urn:sha256:771ed43ade7770bc799a</id>
-    <summary type="text">An opinion article in The New York Times examines the fatal consequences that reductions in foreign aid have had on vulnerable children in South Sudan.</summary>
-    <content type="html">&lt;p&gt;An opinion article in The New York Times examines the fatal consequences that reductions in foreign aid have had on vulnerable children in South Sudan. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;In South Sudan, I discovered more deaths as a result of Elon Musk’s U.S.A.I.D. cuts.&lt;/blockquote&gt;</content>
-    <published>2026-12-01T18:09:00Z</published>
-    <updated>2026-12-01T18:09:00Z</updated>
   </entry>
 </feed>
