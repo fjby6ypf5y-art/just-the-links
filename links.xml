@@ -2,9 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-18T02:34:00Z</updated>
+  <updated>2026-12-18T16:07:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>NASA’s Climate Spiral Visualization, 1880 to the Present</title>
+    <link rel="alternate" type="text/html" href="https://science.nasa.gov/svs/nasa-climate-spiral-1880-present"/>
+    <id>urn:sha256:59297863746b7c6e2e62</id>
+    <summary type="text">Created by Mark SubbaRao for NASA&#x27;s Scientific Visualization Studio, this graphic illustrates monthly global surface temperature anomalies from 1880 onward using GISS Surface Temperature Analysis data.</summary>
+    <content type="html">&lt;p&gt;Created by Mark SubbaRao for NASA&amp;#x27;s Scientific Visualization Studio, this graphic illustrates monthly global surface temperature anomalies from 1880 onward using GISS Surface Temperature Analysis data. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Visualizations by: Mark SubbaRao View full credits&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;NASA Science&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv&quot;&gt;data.giss.nasa.gov&lt;/a&gt;, &lt;a href=&quot;https://www.youtube.com/watch?v=6PTeVPZ_tc4&quot;&gt;youtube.com&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-18T16:07:00Z</published>
+    <updated>2026-12-18T16:07:00Z</updated>
+  </entry>
+  <entry>
+    <title>How Christopher Nolan Buried 30 Stuntmen in The Odyssey | Behind the Frame | Architectural Digest</title>
+    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=0YJefjO5WwQ"/>
+    <id>urn:sha256:f525c0948a771ede935e</id>
+    <summary type="text">In this video published by Architectural Digest, production designer Ruth De Jong explains how the sets and mythical world were built for director Christopher Nolan&#x27;s film adaptation of The Odyssey.</summary>
+    <content type="html">&lt;p&gt;In this video published by Architectural Digest, production designer Ruth De Jong explains how the sets and mythical world were built for director Christopher Nolan&amp;#x27;s film adaptation of The Odyssey. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Architectural Digest joins production designer Ruth De Jong to discover how Christopher Nolan brought the mythical world of The Odyssey to life. De Jong brea...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · Architectural Digest&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-18T15:03:00Z</published>
+    <updated>2026-12-18T15:03:00Z</updated>
+  </entry>
   <entry>
     <title>Garry Winogrand: All Things Are Photographable</title>
     <link rel="alternate" type="text/html" href="https://www.winograndthefilm.com"/>
@@ -881,23 +899,5 @@
     <content type="html">&lt;p&gt;Published by Talking Points Memo, this news article covers an incident where far-right figure Nick Fuentes was refused entry and ejected from a Chicago restaurant by its owner on a Saturday night. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Joel Gitskin was having a “pretty normal” Saturday night shift on Nov....&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;TPM – Talking Points Memo&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-02T18:31:00Z</published>
     <updated>2026-12-02T18:31:00Z</updated>
-  </entry>
-  <entry>
-    <title>Treehopper: a game you play outside in NYC and San Francisco</title>
-    <link rel="alternate" type="text/html" href="https://treehopper.xyz"/>
-    <id>urn:sha256:5ea664e28910ce1a7b4e</id>
-    <summary type="text">Treehopper is a real-world outdoor game set in New York City and San Francisco. Players compete to be the first to locate and catalog every tree species across the city using directional maps to nearby uncollected species.</summary>
-    <content type="html">&lt;p&gt;Treehopper is a real-world outdoor game set in New York City and San Francisco. Players compete to be the first to locate and catalog every tree species across the city using directional maps to nearby uncollected species. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;A race played outside in New York and San Francisco. Be the first player to collect every tree species in either city.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Treehopper&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-12-02T17:38:00Z</published>
-    <updated>2026-12-02T17:38:00Z</updated>
-  </entry>
-  <entry>
-    <title>Going Small</title>
-    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=QW_jlUn4gA8"/>
-    <id>urn:sha256:c4a235103c7ff0d6862f</id>
-    <summary type="text">Produced by Kurzgesagt – In a Nutshell, this animated YouTube video explores advanced theoretical civilizations using the Barrow scale. It outlines how technological progress can be categorized by a civilization&#x27;s capacity to manipulate matter at increasingly smaller scales, from genes down to spacetime itself.</summary>
-    <content type="html">&lt;p&gt;Produced by Kurzgesagt – In a Nutshell, this animated YouTube video explores advanced theoretical civilizations using the Barrow scale. It outlines how technological progress can be categorized by a civilization&amp;#x27;s capacity to manipulate matter at increasingly smaller scales, from genes down to spacetime itself. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · Kurzgesagt – In a Nutshell&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://en.wikipedia.org/wiki/Kardashev_scale&quot;&gt;en.wikipedia.org&lt;/a&gt;, &lt;a href=&quot;https://www.ryanmercer.com/ryansthoughts/barrow-scale-explained&quot;&gt;ryanmercer.com&lt;/a&gt;, &lt;a href=&quot;https://www.amazon.com/exec/obidos/ASIN/0198518900/ref=nosim/0sil8&quot;&gt;amazon.com&lt;/a&gt;, &lt;a href=&quot;https://sites.google.com/view/sourcesbarrowscale&quot;&gt;sites.google.com&lt;/a&gt;&lt;/p&gt;</content>
-    <published>2026-12-02T16:33:00Z</published>
-    <updated>2026-12-02T16:33:00Z</updated>
   </entry>
 </feed>
