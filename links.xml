@@ -2,9 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-18T01:42:00Z</updated>
+  <updated>2026-12-18T02:34:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Garry Winogrand: All Things Are Photographable</title>
+    <link rel="alternate" type="text/html" href="https://www.winograndthefilm.com"/>
+    <id>urn:sha256:39567e6c94567dafe068</id>
+    <content type="html">&lt;p&gt;Also linked: &lt;a href=&quot;https://www.youtube.com/watch?v=FtR2lOTN7ic&quot;&gt;youtube.com&lt;/a&gt;, &lt;a href=&quot;https://itunes.apple.com/us/movie/garry-winogrand-all-things-are-photographable/id1438602298&quot;&gt;itunes.apple.com&lt;/a&gt;, &lt;a href=&quot;https://www.amazon.com/exec/obidos/ASIN/B0GWKD1CKK/ref=nosim/0sil8&quot;&gt;amazon.com&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-18T02:34:00Z</published>
+    <updated>2026-12-18T02:34:00Z</updated>
+  </entry>
   <entry>
     <title>Opinion | We Asked Why Your Family Stopped Speaking. 1,400 of You Wrote In.</title>
     <link rel="alternate" type="text/html" href="https://www.nytimes.com/2026/12/10/opinion/family-estrangement-holidays-esther-perel.html?unlocked_article_code=1.YlE.5bzk.Qh4X1IoHlvSz"/>
@@ -891,14 +899,5 @@
     <content type="html">&lt;p&gt;Produced by Kurzgesagt – In a Nutshell, this animated YouTube video explores advanced theoretical civilizations using the Barrow scale. It outlines how technological progress can be categorized by a civilization&amp;#x27;s capacity to manipulate matter at increasingly smaller scales, from genes down to spacetime itself. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · Kurzgesagt – In a Nutshell&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://en.wikipedia.org/wiki/Kardashev_scale&quot;&gt;en.wikipedia.org&lt;/a&gt;, &lt;a href=&quot;https://www.ryanmercer.com/ryansthoughts/barrow-scale-explained&quot;&gt;ryanmercer.com&lt;/a&gt;, &lt;a href=&quot;https://www.amazon.com/exec/obidos/ASIN/0198518900/ref=nosim/0sil8&quot;&gt;amazon.com&lt;/a&gt;, &lt;a href=&quot;https://sites.google.com/view/sourcesbarrowscale&quot;&gt;sites.google.com&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-12-02T16:33:00Z</published>
     <updated>2026-12-02T16:33:00Z</updated>
-  </entry>
-  <entry>
-    <title>Why we probably live in a quantum multiverse</title>
-    <link rel="alternate" type="text/html" href="https://www.yahoo.com/news/science/articles/why-probably-live-quantum-multiverse-100000787.html"/>
-    <id>urn:sha256:154f5d1c2aab16c9436d:described</id>
-    <summary type="text">Published on Yahoo News, this science article explores the quantum multiverse hypothesis. It examines how applying Schrödinger&#x27;s equation from microscopic physics to the macroscopic world leads to the prediction of multiple coexisting universes.</summary>
-    <content type="html">&lt;p&gt;Published on Yahoo News, this science article explores the quantum multiverse hypothesis. It examines how applying Schrödinger&amp;#x27;s equation from microscopic physics to the macroscopic world leads to the prediction of multiple coexisting universes. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Yahoo News&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-12-02T15:34:00Z</published>
-    <updated>2026-12-02T15:34:00Z</updated>
   </entry>
 </feed>
