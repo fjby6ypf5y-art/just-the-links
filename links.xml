@@ -2,9 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-17T23:33:00Z</updated>
+  <updated>2026-12-18T01:42:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Opinion | We Asked Why Your Family Stopped Speaking. 1,400 of You Wrote In.</title>
+    <link rel="alternate" type="text/html" href="https://www.nytimes.com/2026/12/10/opinion/family-estrangement-holidays-esther-perel.html?unlocked_article_code=1.YlE.5bzk.Qh4X1IoHlvSz"/>
+    <id>urn:sha256:2d465a8122b702141954</id>
+    <summary type="text">Esther Perel, Nadja Spiegelman, and Tressie McMillan Cottom participate in a New York Times discussion exploring why people cut ties with family members. The conversation examines modern relationship dynamics and reader responses regarding family estrangement ahead of the holidays.</summary>
+    <content type="html">&lt;p&gt;Esther Perel, Nadja Spiegelman, and Tressie McMillan Cottom participate in a New York Times discussion exploring why people cut ties with family members. The conversation examines modern relationship dynamics and reader responses regarding family estrangement ahead of the holidays. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Esther Perel, Nadja Spiegelman and Tressie McMillan Cottom discuss going “no contact” in time for the holidays.&lt;/blockquote&gt;</content>
+    <published>2026-12-18T01:42:00Z</published>
+    <updated>2026-12-18T01:42:00Z</updated>
+  </entry>
+  <entry>
+    <title>We’re all content creators now</title>
+    <link rel="alternate" type="text/html" href="https://rojospinks.substack.com/p/were-all-content-creators-now"/>
+    <id>urn:sha256:c66caca164c739a786fa</id>
+    <summary type="text">Writing on Substack, author Rosie Spinks reflects on how the widespread shift toward content creation affects traditional careers. The essay explores her personal efforts to make peace with changing professional metrics and economic uncertainty in modern creative fields.</summary>
+    <content type="html">&lt;p&gt;Writing on Substack, author Rosie Spinks reflects on how the widespread shift toward content creation affects traditional careers. The essay explores her personal efforts to make peace with changing professional metrics and economic uncertainty in modern creative fields. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Here’s my attempt to make peace with it&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Rosie Spinks&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-18T00:59:00Z</published>
+    <updated>2026-12-18T00:59:00Z</updated>
+  </entry>
   <entry>
     <title>Internet Friends</title>
     <link rel="alternate" type="text/html" href="https://xkcd.com/3338"/>
@@ -882,23 +900,5 @@
     <content type="html">&lt;p&gt;Published on Yahoo News, this science article explores the quantum multiverse hypothesis. It examines how applying Schrödinger&amp;#x27;s equation from microscopic physics to the macroscopic world leads to the prediction of multiple coexisting universes. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Yahoo News&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-02T15:34:00Z</published>
     <updated>2026-12-02T15:34:00Z</updated>
-  </entry>
-  <entry>
-    <title>Opinion | The Best Thing to Do With a Relative Who Has Alzheimer’s</title>
-    <link rel="alternate" type="text/html" href="https://www.nytimes.com/2026/10/12/opinion/alzheimers-elderly-parent.html?unlocked_article_code=1.UlE.QJz4.4iN8-ce0RfFJ"/>
-    <id>urn:sha256:9b1f1ccad5f9f0068ff0</id>
-    <summary type="text">This opinion piece in The New York Times describes how compiling a book of a father&#x27;s old train photographs helped maintain a personal bond amid his cognitive decline.</summary>
-    <content type="html">&lt;p&gt;This opinion piece in The New York Times describes how compiling a book of a father&amp;#x27;s old train photographs helped maintain a personal bond amid his cognitive decline. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Making a book of my dad’s train photos shifted my gaze away from all that he was losing.&lt;/blockquote&gt;</content>
-    <published>2026-12-02T00:42:00Z</published>
-    <updated>2026-12-02T00:42:00Z</updated>
-  </entry>
-  <entry>
-    <title>Pantone’s Color of the Year for 2027: ‘Aqua Splash’</title>
-    <link rel="alternate" type="text/html" href="https://www.nytimes.com/2026/12/01/style/pantone-2027-color-aqua-splash.html?unlocked_article_code=1.UlE.s4yX.A5S-kfmN_wah"/>
-    <id>urn:sha256:a27965661021bef1ef95</id>
-    <summary type="text">An article in The New York Times covers the announcement of Pantone&#x27;s chosen Color of the Year for 2027.</summary>
-    <content type="html">&lt;p&gt;An article in The New York Times covers the announcement of Pantone&amp;#x27;s chosen Color of the Year for 2027. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Dive into 2027.&lt;/blockquote&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://en.wikipedia.org/wiki/Tiffany_Blue&quot;&gt;en.wikipedia.org&lt;/a&gt;&lt;/p&gt;</content>
-    <published>2026-12-01T23:55:00Z</published>
-    <updated>2026-12-01T23:55:00Z</updated>
   </entry>
 </feed>
