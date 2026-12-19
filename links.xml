@@ -2,9 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-18T20:49:00Z</updated>
+  <updated>2026-12-18T22:20:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>The Best of 2026 | Weekly Filet</title>
+    <link rel="alternate" type="text/html" href="https://newsletter.weeklyfilet.com/the-best-of-2026"/>
+    <id>urn:sha256:d65e7b3485b1bb8400e7</id>
+    <summary type="text">This feature from Weekly Filet presents an annual selection of awards spanning fifteen unique categories.</summary>
+    <content type="html">&lt;p&gt;This feature from Weekly Filet presents an annual selection of awards spanning fifteen unique categories. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Weekly Filet Awards, in 15 categories you won&amp;#x27;t see anywhere else.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Weekly Filet&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-18T22:20:00Z</published>
+    <updated>2026-12-18T22:20:00Z</updated>
+  </entry>
+  <entry>
+    <title>Twenty Years Later, the Corner Boys of ‘The Wire’ Return Home</title>
+    <link rel="alternate" type="text/html" href="https://variety.com/2026/tv/features/the-wire-reunion-corner-boys-interview-1236974060"/>
+    <id>urn:sha256:fca4865d978bc73380f5</id>
+    <summary type="text">In this Variety feature by Aramide Tinubu, actors Julito McCullum, Tristan Wilds, Maestro Harrell, and Jermaine Crawford look back on the legacy of HBO&#x27;s drama series twenty years after its fourth season.</summary>
+    <content type="html">&lt;p&gt;In this Variety feature by Aramide Tinubu, actors Julito McCullum, Tristan Wilds, Maestro Harrell, and Jermaine Crawford look back on the legacy of HBO&amp;#x27;s drama series twenty years after its fourth season. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;20 years after the fourth season of HBO&amp;#x27;s &amp;quot;The Wire,&amp;quot; stars Julito McCullum, Tristan Wilds, Maestro Harrell, Jermaine Crawford reflect on the its legacy.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Variety · Aramide Tinubu&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-18T21:26:00Z</published>
+    <updated>2026-12-18T21:26:00Z</updated>
+  </entry>
   <entry>
     <title>The Internet Traps Us. The Secret to Escaping Is Medieval.</title>
     <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=mOIO_pmKdmU"/>
@@ -878,23 +896,5 @@
     <content type="html">&lt;p&gt;Tiny SFO provides a live digital display showing real aircraft as they land, taxi to gates, and take off at San Francisco International Airport. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;A tiny, live SFO: real flights land, taxi to their gates and take off under the Bay&amp;#x27;s fog.&lt;/blockquote&gt;</content>
     <published>2026-12-03T01:20:00Z</published>
     <updated>2026-12-03T01:20:00Z</updated>
-  </entry>
-  <entry>
-    <title>The Digicam</title>
-    <link rel="alternate" type="text/html" href="https://thedigicam.com"/>
-    <id>urn:sha256:a6c5d0c157344a5ce1e4</id>
-    <summary type="text">The Digicam features technical details, battery specs, and card requirements for over 2,400 older digital cameras, accompanied by a collection of more than 11,000 sample photographs.</summary>
-    <content type="html">&lt;p&gt;The Digicam features technical details, battery specs, and card requirements for over 2,400 older digital cameras, accompanied by a collection of more than 11,000 sample photographs. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;See 11,000+ real sample photos from 1,000+ vintage digicams, then check the battery, memory card and specs of all 2,487 cameras before you buy one.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;The Digicam&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-12-02T23:36:00Z</published>
-    <updated>2026-12-02T23:36:00Z</updated>
-  </entry>
-  <entry>
-    <title>Krillion · the daily dive</title>
-    <link rel="alternate" type="text/html" href="https://krillion.io"/>
-    <id>urn:sha256:8efbc7c3db043f18974d</id>
-    <summary type="text">Krillion is a web-based daily trivia game where players have 25 seconds per prompt to provide the rarest correct answers. The game gives players seven prompts each day, pushing them to dive deeper with unique responses.</summary>
-    <content type="html">&lt;p&gt;Krillion is a web-based daily trivia game where players have 25 seconds per prompt to provide the rarest correct answers. The game gives players seven prompts each day, pushing them to dive deeper with unique responses. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Seven prompts a day. Rare answers sink you deeper. How far down can you go?&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Krillion&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-12-02T21:42:00Z</published>
-    <updated>2026-12-02T21:42:00Z</updated>
   </entry>
 </feed>
