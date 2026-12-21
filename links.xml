@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-21T16:58:00Z</updated>
+  <updated>2026-12-21T18:08:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>The Patriots Lost the 2008 Super Bowl Because the Giants Figured Out Tom Brady’s Tell</title>
+    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=J-b0o22TUJk"/>
+    <id>urn:sha256:e1f81b2b92ee9eee2945</id>
+    <summary type="text">With the 2026 NFL London Games taking over the UK, we revisit our chat with 2x Super Bowl Champion and UK NFL icon Osi Umenyiora. He sits down to break down ...</summary>
+    <content type="html">&lt;p&gt;With the 2026 NFL London Games taking over the UK, we revisit our chat with 2x Super Bowl Champion and UK NFL icon Osi Umenyiora. He sits down to break down ...&lt;/p&gt;&lt;p&gt;&lt;em&gt;YouTube · High Performance&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.youtube.com/watch?v=fiAmFrRsh0k&quot;&gt;youtube.com&lt;/a&gt;, &lt;a href=&quot;https://www.youtube.com/watch?v=57BMzCM6hQI&quot;&gt;youtube.com&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-21T18:08:00Z</published>
+    <updated>2026-12-21T18:08:00Z</updated>
+  </entry>
   <entry>
     <title>Data Is Plural</title>
     <link rel="alternate" type="text/html" href="https://www.data-is-plural.com"/>
@@ -885,14 +894,5 @@
     <content type="html">&lt;p&gt;Swayanta is a free web-based astronomy simulator that allows users to explore the solar system. Visitors can enter their birthdate to view a personalized astronomical visualization showing the moon phase from that night, the distance light from their birth has traveled, and their birthday star. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;A free journey through real space, made from your birthday: the Moon that night, the stars your light has reached, and your birthday star.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Swayanta&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://swayanta.com/solar-system&quot;&gt;swayanta.com&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-12-03T19:40:00Z</published>
     <updated>2026-12-03T19:40:00Z</updated>
-  </entry>
-  <entry>
-    <title>Transcript: What Actually Changes People’s Minds About Politics</title>
-    <link rel="alternate" type="text/html" href="https://newrepublic.com/article/217115/transcript-actually-changes-people-minds-politics"/>
-    <id>urn:sha256:54d804b4a78b4967e5a2</id>
-    <summary type="text">Published by The New Republic for the podcast Right Now With Perry Bacon, this transcript features author Sarah Stein Lubrano discussing how political opinions are shaped more by social networks than public debates.</summary>
-    <content type="html">&lt;p&gt;Published by The New Republic for the podcast Right Now With Perry Bacon, this transcript features author Sarah Stein Lubrano discussing how political opinions are shaped more by social networks than public debates. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Author Sarah Stein Lubrano says that communities and relationships shape our political views far more than op-eds and debates.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;The New Republic · Right Now With Perry Bacon&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-12-03T17:58:00Z</published>
-    <updated>2026-12-03T17:58:00Z</updated>
   </entry>
 </feed>
