@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-21T14:30:00Z</updated>
+  <updated>2026-12-21T15:13:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Nationalist German Jews Max Naumann Hitler</title>
+    <link rel="alternate" type="text/html" href="https://www.theatlantic.com/magazine/2026/10/nationalist-german-jews-max-naumann-hitler/688343?gift=j9r7avb6p-KY8zdjhsiSZ8ek_O52tTdLUp0uKTwPkqM"/>
+    <id>urn:sha256:310c86d225cb70be88de</id>
+    <published>2026-12-21T15:13:00Z</published>
+    <updated>2026-12-21T15:13:00Z</updated>
+  </entry>
   <entry>
     <title>The Next Big Silicon Valley Naming Trend Isn&#x27;t Tolkien. It&#x27;s &#x27;Dune&#x27;</title>
     <link rel="alternate" type="text/html" href="https://www.inc.com/brian-contreras/dune-movie-silicon-valley-startup-names-palantir-anduril-mithril-usul/91448864"/>
@@ -887,14 +894,5 @@
     <content type="html">&lt;p&gt;An essay published by The Fulcrum examines how sortition and citizen assemblies could break legislative gridlock in the United States, citing Ireland&amp;#x27;s success in resolving long-term political deadlocks. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;In April 2013, four months after the Sandy Hook Elementary shooting killed twenty children, the US Senate voted on the Manchin-Toomey Act to expand background checks and to include gun-show and internet sales of firearms. Roughly nine in ten Americans, including a majority of gun owners, supported t...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;The Fulcrum&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-03T17:16:00Z</published>
     <updated>2026-12-03T17:16:00Z</updated>
-  </entry>
-  <entry>
-    <title>‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption</title>
-    <link rel="alternate" type="text/html" href="https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"/>
-    <id>urn:sha256:8f29d373edd0ab4108ea</id>
-    <summary type="text">An article from The Guardian detailing a joint statement by tech firms including OpenAI, Anthropic, and Microsoft, calling for an immediate migration to post-quantum encryption standards following artificial intelligence developments.</summary>
-    <content type="html">&lt;p&gt;An article from The Guardian detailing a joint statement by tech firms including OpenAI, Anthropic, and Microsoft, calling for an immediate migration to post-quantum encryption standards following artificial intelligence developments. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;the Guardian&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-12-03T16:22:00Z</published>
-    <updated>2026-12-03T16:22:00Z</updated>
   </entry>
 </feed>
