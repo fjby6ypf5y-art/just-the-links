@@ -2,9 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-21T18:08:00Z</updated>
+  <updated>2026-12-21T21:30:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>metadeception: the truth about oz pearlman</title>
+    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=FnwcU-XDyJ4"/>
+    <id>urn:sha256:4507e91d39add6e0242b</id>
+    <summary type="text">A YouTube video created by Baskin titled Metadeception, which offers an extended critique and analysis of mentalist Oz Pearlman across multiple chapters.</summary>
+    <content type="html">&lt;p&gt;A YouTube video created by Baskin titled Metadeception, which offers an extended critique and analysis of mentalist Oz Pearlman across multiple chapters. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;the revolution will not be monetised00:10:26 - One: Flabbergasted00:21:33 - Two: Do it one way.00:37:22 - Three: Do it another...00:48:56 - Four: No time wit...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · Baskin&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-21T21:30:00Z</published>
+    <updated>2026-12-21T21:30:00Z</updated>
+  </entry>
+  <entry>
+    <title>Busy Busy Dashboards</title>
+    <link rel="alternate" type="text/html" href="https://joshuadavis.com"/>
+    <id>urn:sha256:54adc1de4a12aaf66eb0</id>
+    <summary type="text">The personal website and online portfolio of designer and artist Joshua Davis, featuring generative art, code-driven visual experiments, and design tools.</summary>
+    <content type="html">&lt;p&gt;The personal website and online portfolio of designer and artist Joshua Davis, featuring generative art, code-driven visual experiments, and design tools. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://joshuadavis.com/ps0-praystation-v0&quot;&gt;joshuadavis.com&lt;/a&gt;, &lt;a href=&quot;https://vimeo.com/1255372346&quot;&gt;vimeo.com&lt;/a&gt;, &lt;a href=&quot;https://vimeo.com/1255551790&quot;&gt;vimeo.com&lt;/a&gt;, &lt;a href=&quot;https://www.hypeframework.io&quot;&gt;hypeframework.io&lt;/a&gt;, &lt;a href=&quot;https://vimeo.com/joshuadavis&quot;&gt;vimeo.com&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-21T20:22:00Z</published>
+    <updated>2026-12-21T20:22:00Z</updated>
+  </entry>
   <entry>
     <title>The Patriots Lost the 2008 Super Bowl Because the Giants Figured Out Tom Brady’s Tell</title>
     <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=J-b0o22TUJk"/>
@@ -876,23 +894,5 @@
     <content type="html">&lt;p&gt;Grace Snelling reports for Fast Company on data journalist Mona Chalabi becoming the first Public Artist in Residence for the New York City Mayor&amp;#x27;s Office. In this role, Chalabi will use data visualization and artwork to help clarify complex city issues for the public. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Mona Chalabi will help Mayor Mamdani translate complex issues into art.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Fast Company · Grace Snelling&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-03T21:37:00Z</published>
     <updated>2026-12-03T21:37:00Z</updated>
-  </entry>
-  <entry>
-    <title>Paper Trail</title>
-    <link rel="alternate" type="text/html" href="https://vimeo.com/1234190827"/>
-    <id>urn:sha256:d4993326cfdead7f1024:described</id>
-    <summary type="text">A 15-minute animated short film created by animator Don Hertzfeldt, best known for World of Tomorrow. The video is hosted on Vimeo.</summary>
-    <content type="html">&lt;p&gt;A 15-minute animated short film created by animator Don Hertzfeldt, best known for World of Tomorrow. The video is hosted on Vimeo. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Vimeo · don hertzfeldt&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.bitterfilms.com&quot;&gt;bitterfilms.com&lt;/a&gt;, &lt;a href=&quot;https://www.youtube.com/watch?v=4PUIxEWmsvI&quot;&gt;youtube.com&lt;/a&gt;&lt;/p&gt;</content>
-    <published>2026-12-03T20:21:00Z</published>
-    <updated>2026-12-03T20:21:00Z</updated>
-  </entry>
-  <entry>
-    <title>See the sky you were born under</title>
-    <link rel="alternate" type="text/html" href="https://swayanta.com"/>
-    <id>urn:sha256:200297d7ab2f5cf40bf0</id>
-    <summary type="text">Swayanta is a free web-based astronomy simulator that allows users to explore the solar system. Visitors can enter their birthdate to view a personalized astronomical visualization showing the moon phase from that night, the distance light from their birth has traveled, and their birthday star.</summary>
-    <content type="html">&lt;p&gt;Swayanta is a free web-based astronomy simulator that allows users to explore the solar system. Visitors can enter their birthdate to view a personalized astronomical visualization showing the moon phase from that night, the distance light from their birth has traveled, and their birthday star. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;A free journey through real space, made from your birthday: the Moon that night, the stars your light has reached, and your birthday star.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Swayanta&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://swayanta.com/solar-system&quot;&gt;swayanta.com&lt;/a&gt;&lt;/p&gt;</content>
-    <published>2026-12-03T19:40:00Z</published>
-    <updated>2026-12-03T19:40:00Z</updated>
   </entry>
 </feed>
