@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-21T15:13:00Z</updated>
+  <updated>2026-12-21T16:58:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Data Is Plural</title>
+    <link rel="alternate" type="text/html" href="https://www.data-is-plural.com"/>
+    <id>urn:sha256:02bf3b93b5435db791a6</id>
+    <summary type="text">A weekly newsletter of useful/curious datasets.</summary>
+    <content type="html">&lt;p&gt;A weekly newsletter of useful/curious datasets.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Jeremy Singer-Vine&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-21T16:58:00Z</published>
+    <updated>2026-12-21T16:58:00Z</updated>
+  </entry>
   <entry>
     <title>Nationalist German Jews Max Naumann Hitler</title>
     <link rel="alternate" type="text/html" href="https://www.theatlantic.com/magazine/2026/10/nationalist-german-jews-max-naumann-hitler/688343?gift=j9r7avb6p-KY8zdjhsiSZ8ek_O52tTdLUp0uKTwPkqM"/>
@@ -885,14 +894,5 @@
     <content type="html">&lt;p&gt;Published by The New Republic for the podcast Right Now With Perry Bacon, this transcript features author Sarah Stein Lubrano discussing how political opinions are shaped more by social networks than public debates. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Author Sarah Stein Lubrano says that communities and relationships shape our political views far more than op-eds and debates.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;The New Republic · Right Now With Perry Bacon&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-03T17:58:00Z</published>
     <updated>2026-12-03T17:58:00Z</updated>
-  </entry>
-  <entry>
-    <title>90% of Americans wanted background checks. The Senate said no. Ireland solved a 35-year deadlock in under two years by taking politicians out of the equation.</title>
-    <link rel="alternate" type="text/html" href="https://thefulcrum.us/governance-legislation/citizen-assemblies"/>
-    <id>urn:sha256:1059dbff4a806f6893a6</id>
-    <summary type="text">An essay published by The Fulcrum examines how sortition and citizen assemblies could break legislative gridlock in the United States, citing Ireland&#x27;s success in resolving long-term political deadlocks.</summary>
-    <content type="html">&lt;p&gt;An essay published by The Fulcrum examines how sortition and citizen assemblies could break legislative gridlock in the United States, citing Ireland&amp;#x27;s success in resolving long-term political deadlocks. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;In April 2013, four months after the Sandy Hook Elementary shooting killed twenty children, the US Senate voted on the Manchin-Toomey Act to expand background checks and to include gun-show and internet sales of firearms. Roughly nine in ten Americans, including a majority of gun owners, supported t...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;The Fulcrum&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-12-03T17:16:00Z</published>
-    <updated>2026-12-03T17:16:00Z</updated>
   </entry>
 </feed>
