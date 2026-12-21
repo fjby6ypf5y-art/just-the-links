@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-19T23:07:00Z</updated>
+  <updated>2026-12-21T14:30:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>The Next Big Silicon Valley Naming Trend Isn&#x27;t Tolkien. It&#x27;s &#x27;Dune&#x27;</title>
+    <link rel="alternate" type="text/html" href="https://www.inc.com/brian-contreras/dune-movie-silicon-valley-startup-names-palantir-anduril-mithril-usul/91448864"/>
+    <id>urn:sha256:0b70393bc908db4906bb</id>
+    <summary type="text">When Timothée Chalamet, Zendaya and Robert Pattinson join forces in the latest installment of the space opera epic, they&#x27;ll unwittingly be saying the names of these companies.</summary>
+    <content type="html">&lt;p&gt;When Timothée Chalamet, Zendaya and Robert Pattinson join forces in the latest installment of the space opera epic, they&amp;#x27;ll unwittingly be saying the names of these companies.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Inc · Brian Contreras&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-21T14:30:00Z</published>
+    <updated>2026-12-21T14:30:00Z</updated>
+  </entry>
   <entry>
     <title>This Is a Hell of a Magazine Cover</title>
     <link rel="alternate" type="text/html" href="https://www.instagram.com/p/DhFkqizA6xQ"/>
@@ -887,14 +896,5 @@
     <content type="html">&lt;p&gt;An article from The Guardian detailing a joint statement by tech firms including OpenAI, Anthropic, and Microsoft, calling for an immediate migration to post-quantum encryption standards following artificial intelligence developments. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;the Guardian&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-03T16:22:00Z</published>
     <updated>2026-12-03T16:22:00Z</updated>
-  </entry>
-  <entry>
-    <title>The rest is chat: how we became obsessed with watching people talk</title>
-    <link rel="alternate" type="text/html" href="https://www.theguardian.com/news/2026/dec/01/the-rest-is-chat-how-we-became-obsessed-with-watching-people-talk"/>
-    <id>urn:sha256:728ebf32852110869ee7</id>
-    <summary type="text">This article from The Guardian examines the growing popularity of video podcasts and conversational broadcasts. It explores why audiences are increasingly drawn to informal, long-form recorded discussions over traditional media formats.</summary>
-    <content type="html">&lt;p&gt;This article from The Guardian examines the growing popularity of video podcasts and conversational broadcasts. It explores why audiences are increasingly drawn to informal, long-form recorded discussions over traditional media formats. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Why have our media diets become so dominated by videos of people with microphones sitting in armchairs explaining things to each other?&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;the Guardian&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-12-03T15:29:04Z</published>
-    <updated>2026-12-03T15:29:04Z</updated>
   </entry>
 </feed>
