@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-22T18:55:00Z</updated>
+  <updated>2026-12-22T20:10:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Vince Guaraldi, The Man Behind the Music of Peanuts</title>
+    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=i9mnL6QGebs"/>
+    <id>urn:sha256:8712ffac359b73206752</id>
+    <summary type="text">In this ten-minute YouTube video essay, Matt Draper examines the career of jazz pianist Vince Guaraldi, focusing on how he composed the iconic music for the Peanuts television specials. The video explores Guaraldi&#x27;s improvisational style and how his Latin jazz arrangements complemented the dialogue and tone of the animated classics.</summary>
+    <content type="html">&lt;p&gt;In this ten-minute YouTube video essay, Matt Draper examines the career of jazz pianist Vince Guaraldi, focusing on how he composed the iconic music for the Peanuts television specials. The video explores Guaraldi&amp;#x27;s improvisational style and how his Latin jazz arrangements complemented the dialogue and tone of the animated classics. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;A look at the musical career of jazz pianist Vince Guaraldi and how he created the unforgettable music of the Peanuts and Charlie Brown television specials.T...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · Matt Draper&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.openculture.com/2023/12/an-introduction-to-vince-guaraldi-the-jazz-composer-who-created-the-best-christmas-album-ever-a-charlie-brown-christmas.html&quot;&gt;openculture.com&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-22T20:10:00Z</published>
+    <updated>2026-12-22T20:10:00Z</updated>
+  </entry>
   <entry>
     <title>Not a Chick Flick - A Ski Movie With The Next Generation of Freeride Women in Jackson Hole</title>
     <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=KJVXCFgEXw8"/>
@@ -885,14 +894,5 @@
     <content type="html">&lt;p&gt;Game designer Liz England uses a simple question about video game doors to illustrate the distinct responsibilities of various disciplines within a development studio. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;</content>
     <published>2026-12-04T17:41:00Z</published>
     <updated>2026-12-04T17:41:00Z</updated>
-  </entry>
-  <entry>
-    <title>Attention Kmart shoppers</title>
-    <link rel="alternate" type="text/html" href="https://www.attentionshoppers.net"/>
-    <id>urn:sha256:a562cb3bd2300da6336d</id>
-    <summary type="text">This website streams 33 cassette tapes of background music and announcements played over the public address system at Kmart stores between 1973 and 1992, sourced from the Internet Archive.</summary>
-    <content type="html">&lt;p&gt;This website streams 33 cassette tapes of background music and announcements played over the public address system at Kmart stores between 1973 and 1992, sourced from the Internet Archive. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;The music Kmart played over the store PA, 1973–1992. 33 in-store tapes, streamed from the Internet Archive.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Attention Kmart shoppers&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-12-04T16:59:00Z</published>
-    <updated>2026-12-04T16:59:00Z</updated>
   </entry>
 </feed>
