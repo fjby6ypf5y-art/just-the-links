@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-22T17:49:00Z</updated>
+  <updated>2026-12-22T18:55:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Not a Chick Flick - A Ski Movie With The Next Generation of Freeride Women in Jackson Hole</title>
+    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=KJVXCFgEXw8"/>
+    <id>urn:sha256:9e66d549d830a1f24760</id>
+    <summary type="text">This YouTube video produced by the Jim &amp; Mads Show features female freeride skiers, including Madison Rose Ostergren and Veronica Paulsen, taking on the slopes of Jackson Hole, Wyoming. The short film showcases a rising generation of women setting the pace in high-energy mountain terrain.</summary>
+    <content type="html">&lt;p&gt;This YouTube video produced by the Jim &amp;amp; Mads Show features female freeride skiers, including Madison Rose Ostergren and Veronica Paulsen, taking on the slopes of Jackson Hole, Wyoming. The short film showcases a rising generation of women setting the pace in high-energy mountain terrain. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;There’s something in the water in Jackson Hole, Wyoming. On this mountain, the freeride girls are setting the pace. Watch Madison Rose Ostergren and Veronica...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · Jim &amp;amp; Mads Show&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.freeskier.com/freeride-skiing-to-make-olympic-debut-at-2030-winter-games&quot;&gt;freeskier.com&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-22T18:55:00Z</published>
+    <updated>2026-12-22T18:55:00Z</updated>
+  </entry>
   <entry>
     <title>DJ Shadow Performs Entroducing… With the BBC Symphony Orchestra</title>
     <link rel="alternate" type="text/html" href="https://djshadow.com/blogs/news/endtroducing-at-30-dj-shadow-the-bbc-symphony-orchestra"/>
@@ -885,14 +894,5 @@
     <content type="html">&lt;p&gt;This website streams 33 cassette tapes of background music and announcements played over the public address system at Kmart stores between 1973 and 1992, sourced from the Internet Archive. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;The music Kmart played over the store PA, 1973–1992. 33 in-store tapes, streamed from the Internet Archive.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Attention Kmart shoppers&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-04T16:59:00Z</published>
     <updated>2026-12-04T16:59:00Z</updated>
-  </entry>
-  <entry>
-    <title>Audio Twin Project &lt;3</title>
-    <link rel="alternate" type="text/html" href="https://docs.google.com/spreadsheets/u/1/d/1Gx6_LwDbX9tgn_m0VieGOaTuU7NbMgyewf7T7CCKLE8/htmlview#gid=1174771684"/>
-    <id>urn:sha256:fc933760fa2ca67c46d0:described</id>
-    <summary type="text">A crowdsourced Google Spreadsheet designed to help Spotify users locate people with identical or similar Spotify Wrapped music preferences. Users can list their listening data to connect with others who share their specific musical tastes.</summary>
-    <content type="html">&lt;p&gt;A crowdsourced Google Spreadsheet designed to help Spotify users locate people with identical or similar Spotify Wrapped music preferences. Users can list their listening data to connect with others who share their specific musical tastes. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Google Docs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://findmyaudiotwin.com&quot;&gt;findmyaudiotwin.com&lt;/a&gt;&lt;/p&gt;</content>
-    <published>2026-12-04T01:40:00Z</published>
-    <updated>2026-12-04T01:40:00Z</updated>
   </entry>
 </feed>
