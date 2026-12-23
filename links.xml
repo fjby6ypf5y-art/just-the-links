@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-23T17:18:00Z</updated>
+  <updated>2026-12-23T18:36:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Jess Calarco (@jessicacalarco.com)</title>
+    <link rel="alternate" type="text/html" href="https://bsky.app/profile/jessicacalarco.com/post/3n4xjuyfgr22m"/>
+    <id>urn:sha256:b7b148818f27b9ce24c2</id>
+    <summary type="text">Sociologist Jess Calarco offers a perspective on punctuation in a Bluesky post, proposing that writers who use em dashes aim to capture the natural flow and asides of spoken conversation.</summary>
+    <content type="html">&lt;p&gt;Sociologist Jess Calarco offers a perspective on punctuation in a Bluesky post, proposing that writers who use em dashes aim to capture the natural flow and asides of spoken conversation. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;My personal take on this is that non-em dash people write to be read, while em dash people write to be heard (i.e., to be read the way they speak). And in my experience as a qualitative researcher who spends a lot of time reading interview transcripts, the way most people speak is full of asides. [contains quote post or other embedded content]&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Bluesky Social&lt;/em&gt;&lt;/p&gt;</content>
+    <published>2026-12-23T18:36:00Z</published>
+    <updated>2026-12-23T18:36:00Z</updated>
+  </entry>
   <entry>
     <title>All’ve It by Matt Moberg</title>
     <link rel="alternate" type="text/html" href="https://www.facebook.com/matthew.l.moberg/posts/i-think-every-human-being-eventually-has-a-momentwhere-they-are-standing-outside/10102752320674739"/>
@@ -885,14 +894,5 @@
     <content type="html">&lt;p&gt;A YouTube video from Baumgartner Restoration shows the delicate process of undoing a botched previous repair on a portrait that had been covered in heavy overpaint. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · Baumgartner Restoration&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://www.youtube.com/@BaumgartnerRestoration&quot;&gt;youtube.com&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-12-04T21:29:00Z</published>
     <updated>2026-12-04T21:29:00Z</updated>
-  </entry>
-  <entry>
-    <title>We’re All A Man Named George Russell Now</title>
-    <link rel="alternate" type="text/html" href="https://latejuly.substack.com/p/were-all-a-man-named-george-russell"/>
-    <id>urn:sha256:f7d17407094f7c171691</id>
-    <summary type="text">Writer Nicole Simone reflects on ambition, disappointment, and the harsh economic realities that force talented people to give up their professional and creative pursuits. The essay explores what happens when doing everything right still leads to unfulfilled goals.</summary>
-    <content type="html">&lt;p&gt;Writer Nicole Simone reflects on ambition, disappointment, and the harsh economic realities that force talented people to give up their professional and creative pursuits. The essay explores what happens when doing everything right still leads to unfulfilled goals. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;On ambition, disappointment and the indignity of doing everything right.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Nicole Simone&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-12-04T19:51:00Z</published>
-    <updated>2026-12-04T19:51:00Z</updated>
   </entry>
 </feed>
