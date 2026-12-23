@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-23T22:16:00Z</updated>
+  <updated>2026-12-23T22:50:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Kirisuto no Haka - Wikipedia</title>
+    <link rel="alternate" type="text/html" href="https://en.wikipedia.org/wiki/Kirisuto_no_Haka"/>
+    <id>urn:sha256:6e746ed2c93913c10f74</id>
+    <summary type="text">This Wikipedia entry details a local Japanese legend claiming Jesus Christ escaped crucifixion and lived out his life in northern Japan. It outlines the folklore behind the site, which purports to be his final resting place, along with the origin of these claims.</summary>
+    <content type="html">&lt;p&gt;This Wikipedia entry details a local Japanese legend claiming Jesus Christ escaped crucifixion and lived out his life in northern Japan. It outlines the folklore behind the site, which purports to be his final resting place, along with the origin of these claims. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <published>2026-12-23T22:50:00Z</published>
+    <updated>2026-12-23T22:50:00Z</updated>
+  </entry>
   <entry>
     <title>The Legend of Zelda – Official Trailer</title>
     <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=nij2SeF120M"/>
@@ -885,14 +894,5 @@
     <content type="html">&lt;p&gt;Neatorama highlights an audio project by Pulp Librarian that converts the classic science fiction work Dune into Morse code. The resulting audio translation is expected to span approximately 150 hours. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;My latest project is translating Dune into Morse Code. It should come in at 150 hours long... https://t.co/e0BOQ6eHUF&amp;amp;mdash; Pulp Librarian (@PulpLibrarian) December 6, 2026 I can&amp;#x27;t tell if the always-interesting Pulp Librarian refers to the Frank Herbert novel, the David Lynch adaptation, the John Harrison adaptation, or the Denis Villeneuve adaptation. Although Harrison&amp;#x27;s treatment of the novel is best, more Dune is always good Dune.A sample is above, which may confirm which Dune we are…&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Neatorama&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-07T19:42:07Z</published>
     <updated>2026-12-07T19:42:07Z</updated>
-  </entry>
-  <entry>
-    <title>Trailer for Spider-Man: Beyond the Spider-Verse</title>
-    <link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=uYv-MicAJn8"/>
-    <id>urn:sha256:cd10e0e418cf821dcc65</id>
-    <summary type="text">Sony Pictures Animation released the official IMAX trailer for Spider-Man: Beyond the Spider-Verse, the third entry in the animated superhero trilogy. The video previews the feature film, billed as the first animated movie shot for IMAX, ahead of its theatrical release in June 2027.</summary>
-    <content type="html">&lt;p&gt;Sony Pictures Animation released the official IMAX trailer for Spider-Man: Beyond the Spider-Verse, the third entry in the animated superhero trilogy. The video previews the feature film, billed as the first animated movie shot for IMAX, ahead of its theatrical release in June 2027. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;You gotta make a choice. Or the choice makes you.Spider-Man: Beyond the #SpiderVerse, the first animated movie filmed for IMAX, is in theatres 6.18.2027.Abou...&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · Sony Pictures Animation&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-12-07T16:55:00Z</published>
-    <updated>2026-12-07T16:55:00Z</updated>
   </entry>
 </feed>
