@@ -2,9 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-22T21:20:00Z</updated>
+  <updated>2026-12-23T17:18:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>All’ve It by Matt Moberg</title>
+    <link rel="alternate" type="text/html" href="https://www.facebook.com/matthew.l.moberg/posts/i-think-every-human-being-eventually-has-a-momentwhere-they-are-standing-outside/10102752320674739"/>
+    <id>urn:sha256:4dcf6f7c4a7ffb65d23f</id>
+    <summary type="text">This Facebook post features writing by Matt Moberg exploring everyday moments, sudden realizations, and life&#x27;s unexpected challenges.</summary>
+    <content type="html">&lt;p&gt;This Facebook post features writing by Matt Moberg exploring everyday moments, sudden realizations, and life&amp;#x27;s unexpected challenges. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;I think every human being eventually has a moment where they are standing outside in sweatpants that have lost the will to be pants, holding a trash bag, a divorce, a parking ticket, or some other...&lt;/blockquote&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://ohbythewayblog.blogspot.com/2026/06/allve-it-by-matt-moberg.html&quot;&gt;ohbythewayblog.blogspot.com&lt;/a&gt;, &lt;a href=&quot;https://www.mattmoberg.net/poems/allve-it-8-8-hardcover-book&quot;&gt;mattmoberg.net&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-23T17:18:00Z</published>
+    <updated>2026-12-23T17:18:00Z</updated>
+  </entry>
+  <entry>
+    <title>Opinion | The Ideas, Moments and Memes That Shaped the Year</title>
+    <link rel="alternate" type="text/html" href="https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html?unlocked_article_code=1.Z1E.quP4.RlEo3Sz6TjIU"/>
+    <id>urn:sha256:ec6c9b2dc6cb07cc6454</id>
+    <summary type="text">Published by The New York Times, this interactive opinion feature brings together contributors to reflect on the notable ideas, memes, and cultural moments of the year.</summary>
+    <content type="html">&lt;p&gt;Published by The New York Times, this interactive opinion feature brings together contributors to reflect on the notable ideas, memes, and cultural moments of the year. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;From Jensen Huang’s jackets to Taylor Swift’s wedding, Times Opinion contributors help you make sense of it all.&lt;/blockquote&gt;</content>
+    <published>2026-12-23T16:22:28Z</published>
+    <updated>2026-12-23T16:22:28Z</updated>
+  </entry>
   <entry>
     <title>Perez Art Museum Miami Guide to Techno Firma</title>
     <link rel="alternate" type="text/html" href="https://www.pamm.org/en/guide/techno-firma"/>
@@ -876,23 +894,5 @@
     <content type="html">&lt;p&gt;Writer Nicole Simone reflects on ambition, disappointment, and the harsh economic realities that force talented people to give up their professional and creative pursuits. The essay explores what happens when doing everything right still leads to unfulfilled goals. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;On ambition, disappointment and the indignity of doing everything right.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Nicole Simone&lt;/em&gt;&lt;/p&gt;</content>
     <published>2026-12-04T19:51:00Z</published>
     <updated>2026-12-04T19:51:00Z</updated>
-  </entry>
-  <entry>
-    <title>We gave Colin Farrell a Special Gift!</title>
-    <link rel="alternate" type="text/html" href="https://www.youtube.com/shorts/s3Cd71jUjnw"/>
-    <id>urn:sha256:7e7ca62d546768a77bfa</id>
-    <summary type="text">In this YouTube Short published by JOLLY, actor Colin Farrell is presented with an archival match program featuring his father and uncle, both of whom played professional football. The clip shows his reaction to seeing the historic record of his family.</summary>
-    <content type="html">&lt;p&gt;In this YouTube Short published by JOLLY, actor Colin Farrell is presented with an archival match program featuring his father and uncle, both of whom played professional football. The clip shows his reaction to seeing the historic record of his family. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;YouTube · JOLLY&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-12-04T18:55:00Z</published>
-    <updated>2026-12-04T18:55:00Z</updated>
-  </entry>
-  <entry>
-    <title>Immigrant Can’t Write Poetry</title>
-    <link rel="alternate" type="text/html" href="https://poets.org/poem/immigrant-cant-write-poetry"/>
-    <id>urn:sha256:68a0f609b451dc8b70b1</id>
-    <summary type="text">This page features the poem Immigrant Can&#x27;t Write Poetry by Wang Ping, published on Poets.org. Readers can read the text of the poem on the Academy of American Poets website.</summary>
-    <content type="html">&lt;p&gt;This page features the poem Immigrant Can&amp;#x27;t Write Poetry by Wang Ping, published on Poets.org. Readers can read the text of the poem on the Academy of American Poets website. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;She walk to table&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Poets.org&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-12-04T18:11:00Z</published>
-    <updated>2026-12-04T18:11:00Z</updated>
   </entry>
 </feed>
