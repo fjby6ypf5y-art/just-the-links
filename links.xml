@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Just the Links</title>
   <id>urn:uuid:7b8d42e7-0792-40a6-a9de-dc6d1d9555d8</id>
-  <updated>2026-12-23T22:50:00Z</updated>
+  <updated>2026-12-23T23:30:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://fjby6ypf5y-art.github.io/just-the-links/links.xml"/>
   <subtitle>Assorted links, one per item.</subtitle>
+  <entry>
+    <title>Some Recent Links From the Inbox</title>
+    <link rel="alternate" type="text/html" href="https://brownstoneatlas.com"/>
+    <id>urn:sha256:5c9f1a933749963f752d</id>
+    <summary type="text">Created by Brownstone Atlas, this interactive website lets users explore every block of New York City from 1901 to 1919. It features over 4,000 detailed historical Sanborn fire insurance maps spanning all five boroughs.</summary>
+    <content type="html">&lt;p&gt;Created by Brownstone Atlas, this interactive website lets users explore every block of New York City from 1901 to 1919. It features over 4,000 detailed historical Sanborn fire insurance maps spanning all five boroughs. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;What was here 120 years ago? Explore every block of old New York (1901–1919) across all five boroughs through 4,084 detailed historical Sanborn maps.&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Brownstone Atlas&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://portal.werchota.ai/sacramento-1894&quot;&gt;portal.werchota.ai&lt;/a&gt;, &lt;a href=&quot;https://krillion.cool/krillion-unlimited&quot;&gt;krillion.cool&lt;/a&gt;, &lt;a href=&quot;https://taza.ae/open-data/dubai-from-space&quot;&gt;taza.ae&lt;/a&gt;, &lt;a href=&quot;https://80days.app/us&quot;&gt;80days.app&lt;/a&gt;, &lt;a href=&quot;https://krillion.io&quot;&gt;krillion.io&lt;/a&gt;&lt;/p&gt;</content>
+    <published>2026-12-23T23:30:00Z</published>
+    <updated>2026-12-23T23:30:00Z</updated>
+  </entry>
   <entry>
     <title>Kirisuto no Haka - Wikipedia</title>
     <link rel="alternate" type="text/html" href="https://en.wikipedia.org/wiki/Kirisuto_no_Haka"/>
@@ -885,14 +894,5 @@
     <content type="html">&lt;p&gt;NASA Science presents early high-resolution imagery captured by the Nancy Grace Roman Space Telescope. Visitors can explore interactive, wide-field views of celestial targets, including nebulae, star-forming regions, and distant galaxy clusters, demonstrating the observatory&amp;#x27;s ability to capture vast expanses of deep space in fine detail. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;Roman took a sneak peek of its upcoming Galactic Plane Survey by viewing a large segment of the Carina Nebula Complex. The billion-pixel image shows how Roman&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;NASA Science&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Also linked: &lt;a href=&quot;https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope&quot;&gt;en.wikipedia.org&lt;/a&gt;, &lt;a href=&quot;https://science.nasa.gov/mission/roman-space-telescope/galactic-bulge-time-domain-survey&quot;&gt;science.nasa.gov&lt;/a&gt;&lt;/p&gt;</content>
     <published>2026-12-07T22:20:00Z</published>
     <updated>2026-12-07T22:20:00Z</updated>
-  </entry>
-  <entry>
-    <title>Translating Dune into Morse Code</title>
-    <link rel="alternate" type="text/html" href="https://www.neatorama.com/2026/12/07/Translating-Dune-into-Morse-Code"/>
-    <id>urn:sha256:5d62331cf9defdda200e</id>
-    <summary type="text">Neatorama highlights an audio project by Pulp Librarian that converts the classic science fiction work Dune into Morse code. The resulting audio translation is expected to span approximately 150 hours.</summary>
-    <content type="html">&lt;p&gt;Neatorama highlights an audio project by Pulp Librarian that converts the classic science fiction work Dune into Morse code. The resulting audio translation is expected to span approximately 150 hours. &lt;small&gt;&lt;em&gt;(paraphrased)&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;&lt;blockquote&gt;My latest project is translating Dune into Morse Code. It should come in at 150 hours long... https://t.co/e0BOQ6eHUF&amp;amp;mdash; Pulp Librarian (@PulpLibrarian) December 6, 2026 I can&amp;#x27;t tell if the always-interesting Pulp Librarian refers to the Frank Herbert novel, the David Lynch adaptation, the John Harrison adaptation, or the Denis Villeneuve adaptation. Although Harrison&amp;#x27;s treatment of the novel is best, more Dune is always good Dune.A sample is above, which may confirm which Dune we are…&lt;/blockquote&gt;&lt;p&gt;&lt;em&gt;Neatorama&lt;/em&gt;&lt;/p&gt;</content>
-    <published>2026-12-07T19:42:07Z</published>
-    <updated>2026-12-07T19:42:07Z</updated>
   </entry>
 </feed>
